@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-11-28 12:08:19 UTC
+Engoo Daily fetch started – 2026-11-29 01:00:33 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 78 articles
+[Business_Politics] already have 81 articles
   candidates found: 6
-  → L6  This Startup Is Trying to Bring Back Twitter 
-  → L6  Human-Written Resumes Beat AI in Job-Hunt Test
-  → L4  Americans Use Less Cash, but Still Carry It
+  → L7  1 in 3 Americans Fake Skills to Get Ahead at Work
+  → L5  Money Worries Affect Two-Thirds of UK Workers
+  → L5  Stores in Japan Lower Prices for Rice-Based Products
 
-[Science_Technology] already have 78 articles
+[Science_Technology] already have 81 articles
   candidates found: 6
-  → L6  70% of Japanese Think They're Safe from Online Scams
-  → L8  Screenshots Are Bad for Your Memory — Here's Why
-  → L8  Ferrari's First EV Sells for Record $40 Million
+  → L7  Crows Can Make Decisions Twice as Fast as Humans
+  → L7  Kids Get More Screen Time When Parents Are Stressed
+  → L5  Driverless Taxis Are Coming to European Cities
 
-[Health_Lifestyle] already have 78 articles
+[Health_Lifestyle] already have 81 articles
   candidates found: 6
-  → L7  Could Paying Attention to Pain Help You Heal?
-  → L7  More Japanese Teens Getting Cosmetic Surgery
-  → L6  E-Scooters More Dangerous than Motorbikes, Bicycles
+  → L6  More Young Men in Japan Are Wearing Make-up
+  → L6  South Koreans Are Eating Less Kimchi
+  → L7  'Clean' Beauty Products May Have Hidden Chemicals
 
-[Culture_Society] already have 78 articles
+[Culture_Society] already have 81 articles
   candidates found: 6
-  → L7  Couples Share Musical Taste More than Personality
-  → L6  'Dopamine Sites' Let You Shop Without Spending Money
-  → L8  Germany to Phase Out Fossil Fuels by 2045
+  → L6  Why Are There So Few Trash Cans in Japan?
+  → L7  Singapore to Fine Bus Passengers for Bad Behavior
+  → L7  6-Year-Old Chinese Girl Sets Rubik's Speed Record
 
-[Travel_Experiences] already have 78 articles
+[Travel_Experiences] already have 81 articles
   candidates found: 6
-  → L6  Asian Travelers Still Plan Trips Despite Rising Costs
-  → L6  S. Korea Cracks Down on Overcharging of Tourists
-  → L7  Is Social Media Ruining the Joy of Travel?
+  → L5  Could _GTA VI_ Give Miami Tourism a Boost?
+  → L6  'New World Wonder' to Be Built in the Netherlands
+  → L5  Who Are Japan's Biggest-Spending Tourists?
 
 ============================================================
 Finished. Added 15 articles. Success=True
