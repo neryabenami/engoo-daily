@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-11-29 01:00:33 UTC
+Engoo Daily fetch started – 2026-11-29 12:21:27 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 81 articles
+[Business_Politics] already have 84 articles
   candidates found: 6
-  → L7  1 in 3 Americans Fake Skills to Get Ahead at Work
-  → L5  Money Worries Affect Two-Thirds of UK Workers
-  → L5  Stores in Japan Lower Prices for Rice-Based Products
+  → L6  Fewer US Teens Are Taking Summer Jobs
+  → L7  Women Build Stronger Workplace Friendships, Study Says 
+  → L6  'Zero-Topping Noodles' Gaining Popularity in Japan
 
-[Science_Technology] already have 81 articles
+[Science_Technology] already have 84 articles
   candidates found: 6
-  → L7  Crows Can Make Decisions Twice as Fast as Humans
-  → L7  Kids Get More Screen Time When Parents Are Stressed
-  → L5  Driverless Taxis Are Coming to European Cities
+  → L7  Short-Distance Electric Flights Coming to Europe
+  → L8  Ultrarare Nintendo Cartridges Found After Years in Storage
+  → L7  Diver Finds 162-Year-Old Guinness That May Be Drinkable
 
-[Health_Lifestyle] already have 81 articles
+[Health_Lifestyle] already have 84 articles
   candidates found: 6
-  → L6  More Young Men in Japan Are Wearing Make-up
-  → L6  South Koreans Are Eating Less Kimchi
-  → L7  'Clean' Beauty Products May Have Hidden Chemicals
+  → L8  Your Birth Order May Affect Your Health
+  → L6  S. Korean Program Rewards People for Exercise
+  → L8  Regular Saunas Could Help Us Cope with Heat Waves
 
-[Culture_Society] already have 81 articles
+[Culture_Society] already have 84 articles
   candidates found: 6
-  → L6  Why Are There So Few Trash Cans in Japan?
-  → L7  Singapore to Fine Bus Passengers for Bad Behavior
-  → L7  6-Year-Old Chinese Girl Sets Rubik's Speed Record
+  → L7  Japan's Asian Games Face Problems with Athlete Housing
+  → L8  How South Korea Solved the Problem of Food Waste
+  → L5  Japan's Vending Machines to Sell Canned Hot Pot
 
-[Travel_Experiences] already have 81 articles
+[Travel_Experiences] already have 84 articles
   candidates found: 6
-  → L5  Could _GTA VI_ Give Miami Tourism a Boost?
-  → L6  'New World Wonder' to Be Built in the Netherlands
-  → L5  Who Are Japan's Biggest-Spending Tourists?
+  → L7  Saudi Arabia Gains Most Tourists Since 2019
+  → L6  Tokyo's Haneda Named World's Third Busiest Airport
+  → L9  Japan's Asuka-Fujiwara Sites Added to UNESCO List
 
 ============================================================
 Finished. Added 15 articles. Success=True

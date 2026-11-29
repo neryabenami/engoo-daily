@@ -1,119 +1,119 @@
 {
-  "started": "2026-11-29 01:00:33 UTC",
+  "started": "2026-11-29 12:21:27 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 81,
+      "existing": 84,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "1 in 3 Americans Fake Skills to Get Ahead at Work",
+          "title": "Fewer US Teens Are Taking Summer Jobs",
+          "level": 6,
+          "file": "Fewer_US_Teens_Are_Taking_Summer_Jobs_level6.txt"
+        },
+        {
+          "title": "Women Build Stronger Workplace Friendships, Study Says ",
           "level": 7,
-          "file": "1_in_3_Americans_Fake_Skills_to_Get_Ahead_at_Work_level7.txt"
+          "file": "Women_Build_Stronger_Workplace_Friendships,_Study_Says_level7.txt"
         },
         {
-          "title": "Money Worries Affect Two-Thirds of UK Workers",
-          "level": 5,
-          "file": "Money_Worries_Affect_Two-Thirds_of_UK_Workers_level5.txt"
-        },
-        {
-          "title": "Stores in Japan Lower Prices for Rice-Based Products",
-          "level": 5,
-          "file": "Stores_in_Japan_Lower_Prices_for_Rice-Based_Products_level5.txt"
+          "title": "'Zero-Topping Noodles' Gaining Popularity in Japan",
+          "level": 6,
+          "file": "'Zero-Topping_Noodles'_Gaining_Popularity_in_Japan_level6.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 81,
+      "existing": 84,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Crows Can Make Decisions Twice as Fast as Humans",
+          "title": "Short-Distance Electric Flights Coming to Europe",
           "level": 7,
-          "file": "Crows_Can_Make_Decisions_Twice_as_Fast_as_Humans_level7.txt"
+          "file": "Short-Distance_Electric_Flights_Coming_to_Europe_level7.txt"
         },
         {
-          "title": "Kids Get More Screen Time When Parents Are Stressed",
-          "level": 7,
-          "file": "Kids_Get_More_Screen_Time_When_Parents_Are_Stressed_level7.txt"
+          "title": "Ultrarare Nintendo Cartridges Found After Years in Storage",
+          "level": 8,
+          "file": "Ultrarare_Nintendo_Cartridges_Found_After_Years_in_Storage_level8.txt"
         },
         {
-          "title": "Driverless Taxis Are Coming to European Cities",
-          "level": 5,
-          "file": "Driverless_Taxis_Are_Coming_to_European_Cities_level5.txt"
+          "title": "Diver Finds 162-Year-Old Guinness That May Be Drinkable",
+          "level": 7,
+          "file": "Diver_Finds_162-Year-Old_Guinness_That_May_Be_Drinkable_level7.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 81,
+      "existing": 84,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "More Young Men in Japan Are Wearing Make-up",
-          "level": 6,
-          "file": "More_Young_Men_in_Japan_Are_Wearing_Make-up_level6.txt"
+          "title": "Your Birth Order May Affect Your Health",
+          "level": 8,
+          "file": "Your_Birth_Order_May_Affect_Your_Health_level8.txt"
         },
         {
-          "title": "South Koreans Are Eating Less Kimchi",
+          "title": "S. Korean Program Rewards People for Exercise",
           "level": 6,
-          "file": "South_Koreans_Are_Eating_Less_Kimchi_level6.txt"
+          "file": "S._Korean_Program_Rewards_People_for_Exercise_level6.txt"
         },
         {
-          "title": "'Clean' Beauty Products May Have Hidden Chemicals",
-          "level": 7,
-          "file": "'Clean'_Beauty_Products_May_Have_Hidden_Chemicals_level7.txt"
+          "title": "Regular Saunas Could Help Us Cope with Heat Waves",
+          "level": 8,
+          "file": "Regular_Saunas_Could_Help_Us_Cope_with_Heat_Waves_level8.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 81,
+      "existing": 84,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Why Are There So Few Trash Cans in Japan?",
-          "level": 6,
-          "file": "Why_Are_There_So_Few_Trash_Cans_in_Japan_level6.txt"
+          "title": "Japan's Asian Games Face Problems with Athlete Housing",
+          "level": 7,
+          "file": "Japan's_Asian_Games_Face_Problems_with_Athlete_Housing_level7.txt"
         },
         {
-          "title": "Singapore to Fine Bus Passengers for Bad Behavior",
-          "level": 7,
-          "file": "Singapore_to_Fine_Bus_Passengers_for_Bad_Behavior_level7.txt"
+          "title": "How South Korea Solved the Problem of Food Waste",
+          "level": 8,
+          "file": "How_South_Korea_Solved_the_Problem_of_Food_Waste_level8.txt"
         },
         {
-          "title": "6-Year-Old Chinese Girl Sets Rubik's Speed Record",
-          "level": 7,
-          "file": "6-Year-Old_Chinese_Girl_Sets_Rubik's_Speed_Record_level7.txt"
+          "title": "Japan's Vending Machines to Sell Canned Hot Pot",
+          "level": 5,
+          "file": "Japan's_Vending_Machines_to_Sell_Canned_Hot_Pot_level5.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 81,
+      "existing": 84,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Could _GTA VI_ Give Miami Tourism a Boost?",
-          "level": 5,
-          "file": "Could__GTA_VI__Give_Miami_Tourism_a_Boost_level5.txt"
+          "title": "Saudi Arabia Gains Most Tourists Since 2019",
+          "level": 7,
+          "file": "Saudi_Arabia_Gains_Most_Tourists_Since_2019_level7.txt"
         },
         {
-          "title": "'New World Wonder' to Be Built in the Netherlands",
+          "title": "Tokyo's Haneda Named World's Third Busiest Airport",
           "level": 6,
-          "file": "'New_World_Wonder'_to_Be_Built_in_the_Netherlands_level6.txt"
+          "file": "Tokyo's_Haneda_Named_World's_Third_Busiest_Airport_level6.txt"
         },
         {
-          "title": "Who Are Japan's Biggest-Spending Tourists?",
-          "level": 5,
-          "file": "Who_Are_Japan's_Biggest-Spending_Tourists_level5.txt"
+          "title": "Japan's Asuka-Fujiwara Sites Added to UNESCO List",
+          "level": 9,
+          "file": "Japan's_Asuka-Fujiwara_Sites_Added_to_UNESCO_List_level9.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-11-29 01:00:52 UTC"
+  "finished": "2026-11-29 12:21:46 UTC"
 }
