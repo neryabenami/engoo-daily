@@ -1,0 +1,28 @@
+Title: New Pixel Phones Betting on AI to Tempt Buyers
+Level: 8
+Date: 2026-08-13
+Fetched: 2026-11-30 14:11:11 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Google has unveiled its latest lineup of Pixel phones, which come with more AI features designed to help users accomplish more with fewer taps and swipes.
+
+With the improvements, the search giant hopes to give users a reason to buy new models and expand the number of people using its AI tools.
+
+US customers can now order the Pixel 11, Pixel 11 Pro and Pixel 11 Pro XL, starting at {{prn:$900|nine hundred dollars}}, {{prn:$1,100|one thousand and one hundred dollars}} and {{prn:$1,300|one thousand and three hundred dollars}}, respectively. The Pixel Pro Fold, meanwhile, starts at {{prn:$1,900|one thousand and nine hundred dollars}}. That's a {{prn:$100|one hundred dollars}} increase for each phone from last year's prices.
+
+Google said in a presentation to reporters last week that the new phones will double the previous storage size, starting at {{prn:256|two hundred and fifty six}} gigabytes, and feature 30 hours of battery life and faster wireless charging.
+
+New features include live translation for videos, podcasts and voice messages. In the Pro models, a tool called HiLight lets you assign a color to your favorite contacts and have the phone light up in that color when they call and your phone is placed face down.
+
+Google is also offering a free six-month subscription to its AI Pro plan to anyone who buys the more expensive Pixel 11 Pro or Pixel 11 Pro XL models. The company is hoping to hook more people on the AI Gemini tool kit, which is meant to compete against OpenAI's ChatGPT.
+
+Camera upgrades include a new mode called Magic Capture, which automatically takes a series of photos and a video with a single tap of the shutter button. Google said the cameras also feature improved light sensitivity and, for Pro models, Instant Night Sight captures shots in dark environments faster, so you don't have to hold your phone still while waiting for exposure.
+
+Google also introduced a tracking device for the first time. Called Pixel Tag, it will cost $30 for one or $100 for a four-pack and is compatible with phones running Android 9 or higher.

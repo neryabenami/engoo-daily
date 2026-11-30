@@ -1,119 +1,119 @@
 {
-  "started": "2026-11-30 01:00:35 UTC",
+  "started": "2026-11-30 14:11:04 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 87,
+      "existing": 90,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Many UK Workers Doing Side Hustles on Company Time",
-          "level": 6,
-          "file": "Many_UK_Workers_Doing_Side_Hustles_on_Company_Time_level6.txt"
+          "title": "'FIRE' Movement Helps People Retire Early",
+          "level": 7,
+          "file": "'FIRE'_Movement_Helps_People_Retire_Early_level7.txt"
         },
         {
-          "title": "56% of US Workers Spend Whole Workday Indoors",
+          "title": "Japanese Workers Tired of Unwritten Office Rules",
           "level": 6,
-          "file": "56%_of_US_Workers_Spend_Whole_Workday_Indoors_level6.txt"
+          "file": "Japanese_Workers_Tired_of_Unwritten_Office_Rules_level6.txt"
         },
         {
-          "title": "US Debt Hits Record $40 Trillion",
-          "level": 8,
-          "file": "US_Debt_Hits_Record_$40_Trillion_level8.txt"
+          "title": "Constantly Searching for Meaning Could Cause Burnout",
+          "level": 7,
+          "file": "Constantly_Searching_for_Meaning_Could_Cause_Burnout_level7.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 87,
+      "existing": 90,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "AI Uptake Remains Slow in Japan",
+          "title": "New Pixel Phones Betting on AI to Tempt Buyers",
           "level": 8,
-          "file": "AI_Uptake_Remains_Slow_in_Japan_level8.txt"
+          "file": "New_Pixel_Phones_Betting_on_AI_to_Tempt_Buyers_level8.txt"
         },
         {
-          "title": "Dogs Can Read Human Emotions, Study Finds",
+          "title": "AI Doctors Share Fake Health Tips on Social Media",
           "level": 7,
-          "file": "Dogs_Can_Read_Human_Emotions,_Study_Finds_level7.txt"
+          "file": "AI_Doctors_Share_Fake_Health_Tips_on_Social_Media_level7.txt"
         },
         {
-          "title": "Robot Chef Cooks Noodles in Just 90 Seconds",
+          "title": "TikTok Videos Are Coming to Disney+",
           "level": 6,
-          "file": "Robot_Chef_Cooks_Noodles_in_Just_90_Seconds_level6.txt"
+          "file": "TikTok_Videos_Are_Coming_to_Disney+_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 87,
+      "existing": 90,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Too Much Sleep Linked with Risk of Early Death",
-          "level": 7,
-          "file": "Too_Much_Sleep_Linked_with_Risk_of_Early_Death_level7.txt"
+          "title": "Why Good Posture Is Important",
+          "level": 4,
+          "file": "Why_Good_Posture_Is_Important_level4.txt"
         },
         {
-          "title": "Green Spaces, Safety Linked to Better Sleep — Study",
-          "level": 6,
-          "file": "Green_Spaces,_Safety_Linked_to_Better_Sleep_—_Study_level6.txt"
+          "title": "Worriers May Find Doing Nothing Distressing, Says Study ",
+          "level": 7,
+          "file": "Worriers_May_Find_Doing_Nothing_Distressing,_Says_Study_level7.txt"
         },
         {
-          "title": "Dog Microbes at Home Keep Babies Healthier — Study",
-          "level": 7,
-          "file": "Dog_Microbes_at_Home_Keep_Babies_Healthier_—_Study_level7.txt"
+          "title": "Research Finds Risks of Eating Too Much Protein",
+          "level": 8,
+          "file": "Research_Finds_Risks_of_Eating_Too_Much_Protein_level8.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 87,
+      "existing": 90,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Post-Party Gossip More Fun than the Party, Americans Say",
-          "level": 7,
-          "file": "Post-Party_Gossip_More_Fun_than_the_Party,_Americans_Say_level7.txt"
-        },
-        {
-          "title": "Kyoto Considers Higher Bus Prices for Tourists",
+          "title": "Kyoto Police 'Overwhelmed' with Lost Items ",
           "level": 5,
-          "file": "Kyoto_Considers_Higher_Bus_Prices_for_Tourists_level5.txt"
+          "file": "Kyoto_Police_'Overwhelmed'_with_Lost_Items_level5.txt"
         },
         {
-          "title": "Winners of Bird Photographer of the Year Revealed",
+          "title": "Japan's Favorite Rice Dish Is _Chahan_ — Survey",
+          "level": 4,
+          "file": "Japan's_Favorite_Rice_Dish_Is__Chahan__—_Survey_level4.txt"
+        },
+        {
+          "title": "Let Kids Try to Solve Their Own Problems, Say Experts ",
           "level": 7,
-          "file": "Winners_of_Bird_Photographer_of_the_Year_Revealed_level7.txt"
+          "file": "Let_Kids_Try_to_Solve_Their_Own_Problems,_Say_Experts_level7.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 87,
+      "existing": 90,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "JR East Introducing 'Hands-Free' Shinkansen Bag Drop",
+          "title": "Nara Park Deer Numbers Hit Record High",
           "level": 6,
-          "file": "JR_East_Introducing_'Hands-Free'_Shinkansen_Bag_Drop_level6.txt"
+          "file": "Nara_Park_Deer_Numbers_Hit_Record_High_level6.txt"
         },
         {
-          "title": "Japan's Summer Plans Change as Costs Rise",
-          "level": 5,
-          "file": "Japan's_Summer_Plans_Change_as_Costs_Rise_level5.txt"
+          "title": "More People Are Using AI to Plan Trips",
+          "level": 6,
+          "file": "More_People_Are_Using_AI_to_Plan_Trips_level6.txt"
         },
         {
-          "title": "Travelers Spend Over $200 on Pre-Trip Pampering",
-          "level": 6,
-          "file": "Travelers_Spend_Over_$200_on_Pre-Trip_Pampering_level6.txt"
+          "title": "United Airlines Announces New Empty Middle Seat Row",
+          "level": 8,
+          "file": "United_Airlines_Announces_New_Empty_Middle_Seat_Row_level8.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-11-30 01:00:53 UTC"
+  "finished": "2026-11-30 14:11:27 UTC"
 }

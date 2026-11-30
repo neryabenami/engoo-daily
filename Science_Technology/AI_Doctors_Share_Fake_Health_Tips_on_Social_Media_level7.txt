@@ -1,0 +1,34 @@
+Title: AI Doctors Share Fake Health Tips on Social Media
+Level: 7
+Date: 2026-08-12
+Fetched: 2026-11-30 14:11:12 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Where do you go for medical advice?
+
+In the past, many people would have asked their doctor first. These days, though, more and more of us are going to social media for health advice. In fact, a 2025 poll in England found that around one in five adults there uses social media to get health advice.
+
+That makes it even more important to know whether the information we're seeing can actually be trusted.
+
+But a new study has shown that accounts with AI-generated doctors are getting millions of views on TikTok by sharing false health advice.
+
+Researchers from Hallam, a UK-based digital marketing agency, found that AI-generated content appeared in 40% of TikTok's most popular health videos. For searches such as "health tips," that number increased to 84%.
+
+Even more worrying, the most popular AI-generated doctor videos received an average of 2.5 million views.
+
+Many of these AI-generated doctors shared health claims that have already been proven false. For example, some said that using deodorant or sleeping next to your phone could cause cancer. However, cancer experts say these claims are not true.
+
+Other videos suggested strange ways to treat health problems, such as mixing Coca-Cola with onion to reduce pain. And some AI-generated doctors even promote products that don't seem to exist.
+
+Health experts say this could be dangerous. The British Medical Association warned that AI-generated accounts sharing false medical advice and "miracle" products could harm people's health. Health experts also said more and more people are visiting their doctors because health misinformation online has left them feeling worried or confused.
+
+However, TikTok disagreed with the study's findings. The company said it removes harmful health misinformation, including AI-generated content, and works with the World Health Organization to provide trusted health information.
+
+Even so, as AI-generated content becomes more common, knowing which health advice to trust is more important than ever.
