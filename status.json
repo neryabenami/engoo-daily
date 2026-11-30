@@ -1,119 +1,119 @@
 {
-  "started": "2026-11-29 12:21:27 UTC",
+  "started": "2026-11-30 01:00:35 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 84,
+      "existing": 87,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Fewer US Teens Are Taking Summer Jobs",
+          "title": "Many UK Workers Doing Side Hustles on Company Time",
           "level": 6,
-          "file": "Fewer_US_Teens_Are_Taking_Summer_Jobs_level6.txt"
+          "file": "Many_UK_Workers_Doing_Side_Hustles_on_Company_Time_level6.txt"
         },
         {
-          "title": "Women Build Stronger Workplace Friendships, Study Says ",
-          "level": 7,
-          "file": "Women_Build_Stronger_Workplace_Friendships,_Study_Says_level7.txt"
+          "title": "56% of US Workers Spend Whole Workday Indoors",
+          "level": 6,
+          "file": "56%_of_US_Workers_Spend_Whole_Workday_Indoors_level6.txt"
         },
         {
-          "title": "'Zero-Topping Noodles' Gaining Popularity in Japan",
-          "level": 6,
-          "file": "'Zero-Topping_Noodles'_Gaining_Popularity_in_Japan_level6.txt"
+          "title": "US Debt Hits Record $40 Trillion",
+          "level": 8,
+          "file": "US_Debt_Hits_Record_$40_Trillion_level8.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 84,
+      "existing": 87,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Short-Distance Electric Flights Coming to Europe",
-          "level": 7,
-          "file": "Short-Distance_Electric_Flights_Coming_to_Europe_level7.txt"
-        },
-        {
-          "title": "Ultrarare Nintendo Cartridges Found After Years in Storage",
+          "title": "AI Uptake Remains Slow in Japan",
           "level": 8,
-          "file": "Ultrarare_Nintendo_Cartridges_Found_After_Years_in_Storage_level8.txt"
+          "file": "AI_Uptake_Remains_Slow_in_Japan_level8.txt"
         },
         {
-          "title": "Diver Finds 162-Year-Old Guinness That May Be Drinkable",
+          "title": "Dogs Can Read Human Emotions, Study Finds",
           "level": 7,
-          "file": "Diver_Finds_162-Year-Old_Guinness_That_May_Be_Drinkable_level7.txt"
+          "file": "Dogs_Can_Read_Human_Emotions,_Study_Finds_level7.txt"
+        },
+        {
+          "title": "Robot Chef Cooks Noodles in Just 90 Seconds",
+          "level": 6,
+          "file": "Robot_Chef_Cooks_Noodles_in_Just_90_Seconds_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 84,
+      "existing": 87,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Your Birth Order May Affect Your Health",
-          "level": 8,
-          "file": "Your_Birth_Order_May_Affect_Your_Health_level8.txt"
+          "title": "Too Much Sleep Linked with Risk of Early Death",
+          "level": 7,
+          "file": "Too_Much_Sleep_Linked_with_Risk_of_Early_Death_level7.txt"
         },
         {
-          "title": "S. Korean Program Rewards People for Exercise",
+          "title": "Green Spaces, Safety Linked to Better Sleep — Study",
           "level": 6,
-          "file": "S._Korean_Program_Rewards_People_for_Exercise_level6.txt"
+          "file": "Green_Spaces,_Safety_Linked_to_Better_Sleep_—_Study_level6.txt"
         },
         {
-          "title": "Regular Saunas Could Help Us Cope with Heat Waves",
-          "level": 8,
-          "file": "Regular_Saunas_Could_Help_Us_Cope_with_Heat_Waves_level8.txt"
+          "title": "Dog Microbes at Home Keep Babies Healthier — Study",
+          "level": 7,
+          "file": "Dog_Microbes_at_Home_Keep_Babies_Healthier_—_Study_level7.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 84,
+      "existing": 87,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Japan's Asian Games Face Problems with Athlete Housing",
+          "title": "Post-Party Gossip More Fun than the Party, Americans Say",
           "level": 7,
-          "file": "Japan's_Asian_Games_Face_Problems_with_Athlete_Housing_level7.txt"
+          "file": "Post-Party_Gossip_More_Fun_than_the_Party,_Americans_Say_level7.txt"
         },
         {
-          "title": "How South Korea Solved the Problem of Food Waste",
-          "level": 8,
-          "file": "How_South_Korea_Solved_the_Problem_of_Food_Waste_level8.txt"
-        },
-        {
-          "title": "Japan's Vending Machines to Sell Canned Hot Pot",
+          "title": "Kyoto Considers Higher Bus Prices for Tourists",
           "level": 5,
-          "file": "Japan's_Vending_Machines_to_Sell_Canned_Hot_Pot_level5.txt"
+          "file": "Kyoto_Considers_Higher_Bus_Prices_for_Tourists_level5.txt"
+        },
+        {
+          "title": "Winners of Bird Photographer of the Year Revealed",
+          "level": 7,
+          "file": "Winners_of_Bird_Photographer_of_the_Year_Revealed_level7.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 84,
+      "existing": 87,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Saudi Arabia Gains Most Tourists Since 2019",
-          "level": 7,
-          "file": "Saudi_Arabia_Gains_Most_Tourists_Since_2019_level7.txt"
-        },
-        {
-          "title": "Tokyo's Haneda Named World's Third Busiest Airport",
+          "title": "JR East Introducing 'Hands-Free' Shinkansen Bag Drop",
           "level": 6,
-          "file": "Tokyo's_Haneda_Named_World's_Third_Busiest_Airport_level6.txt"
+          "file": "JR_East_Introducing_'Hands-Free'_Shinkansen_Bag_Drop_level6.txt"
         },
         {
-          "title": "Japan's Asuka-Fujiwara Sites Added to UNESCO List",
-          "level": 9,
-          "file": "Japan's_Asuka-Fujiwara_Sites_Added_to_UNESCO_List_level9.txt"
+          "title": "Japan's Summer Plans Change as Costs Rise",
+          "level": 5,
+          "file": "Japan's_Summer_Plans_Change_as_Costs_Rise_level5.txt"
+        },
+        {
+          "title": "Travelers Spend Over $200 on Pre-Trip Pampering",
+          "level": 6,
+          "file": "Travelers_Spend_Over_$200_on_Pre-Trip_Pampering_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-11-29 12:21:46 UTC"
+  "finished": "2026-11-30 01:00:53 UTC"
 }

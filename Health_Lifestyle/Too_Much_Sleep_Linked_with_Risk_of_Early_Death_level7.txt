@@ -1,0 +1,32 @@
+Title: Too Much Sleep Linked with Risk of Early Death
+Level: 7
+Date: 2026-11-29
+Fetched: 2026-11-30 01:00:45 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+It's important to get enough sleep. But there may be health risks for some people if they get too much.
+
+A study published in _PLOS One_ has found that adults with heart disease who sleep for nine or more hours a day have a higher risk of early death.
+
+The research used data for almost 3,300 US adults with heart disease who had taken part in the 2004 National Health Interview Survey. Part of this survey asked them how many hours of sleep they got in a normal 24-hour period.
+
+The researchers compared the survey data to US death records to see how many participants died by December 31, 2019, and from what causes.
+
+Almost half of the participants had passed away by the end of 2019 — around 17% died of heart problems, while 33% died from other causes.
+
+Even when the researchers accounted for other factors, such as if someone smoked, their age and other medical conditions, sleep duration was found to have a link with an earlier death.
+
+People who reported sleeping nine hours or more a day had a 53% higher risk of death from heart-related problems, and a 51% higher risk of death by any cause compared with those who slept seven to eight hours a day.
+
+There was no significant association between sleeping less than six hours a day and higher risk of death in the study. But the lowest risk was seen among people who slept between six and seven hours.
+
+The researchers said the study has some limitations, however. It used self-reported sleep durations, which may not be accurate, and it could not track changes in sleep patterns over time.
+
+However, the results still suggest that doctors can look at how long someone tends to sleep to help identify whether they may have other health problems.

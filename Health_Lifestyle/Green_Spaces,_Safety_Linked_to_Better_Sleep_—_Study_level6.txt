@@ -1,0 +1,36 @@
+Title: Green Spaces, Safety Linked to Better Sleep — Study
+Level: 6
+Date: 2026-08-12
+Fetched: 2026-11-30 01:00:45 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Trees and plants do more than make our cities look beautiful — studies have shown that green spaces can help our health in many ways.
+
+And now, researchers say that greener streets may even help us get a better night's sleep!
+
+Researchers in Japan wanted to see how the way a neighborhood looks could affect the sleep of adults who live on the third floor of a building or below.
+
+The study included about {{prn:1,100|one thousand and one hundred}} working adults aged between 40 and 59, who all lived in Tokyo.
+
+The team used AI to look at more than {{prn:200,000|two hundred thousand}} pictures from Google Street View where these people lived, and identified different characteristics that could be seen there, such as trees, tall buildings or street signs.
+
+The AI rated how "green" and "walkable" each area was, as well as how much it was "enclosed" by things like trees and buildings. It also estimated how "safe" each location felt.
+
+The people in the study gave self-reports on their sleep, and these reports were then matched to the different characteristics seen in the Street View pictures.
+
+The researchers found that streets that were more "enclosed" by trees and buildings were linked to better sleep.
+
+They also found that greener areas were rated as safer — and people in safer areas slept longer.
+
+However, perhaps surprisingly, streets that were easier to walk around, with more sidewalks and traffic signs, were linked to shorter sleep times.
+
+The researchers said this may be because these streets are often busier, with more people and traffic. This can make some residents feel less safe or relaxed, which could affect their sleep.
+
+The researchers said the results show how the design of our neighborhoods can affect sleep health. They also said they hope their study could help future research and city planning.

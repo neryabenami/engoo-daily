@@ -1,0 +1,34 @@
+Title: AI Uptake Remains Slow in Japan
+Level: 8
+Date: 2026-08-17
+Fetched: 2026-11-30 01:00:41 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Japan is famous for robots, high-tech toilets and super-fast trains, so you might expect Japanese workplaces to be quick to start using AI.
+
+In reality, though, many companies are taking their time.
+
+Japan has many reasons to embrace AI. The country faces a worker shortage, an aging population and productivity issues, so AI could help companies get more work done with fewer people.
+
+Yet a report from the Organization for Economic Cooperation and Development (OECD) found that only 8% of Japanese workers used AI at work at the end of 2025.
+
+Experts say Japan's cautious business culture is one reason for this. Many companies want to avoid mistakes, especially with customers, so they may not trust AI with important work. So AI is often used for simple tasks like summarizing basic information, while more advanced AI implementation is less common.
+
+But caution isn't the only problem.
+
+Around 60% of Japanese companies have computer systems that are more than 20 years old. And Japan could also be short almost 800,000 IT professionals by 2030, which may make introducing new technology more difficult.
+
+This can be seen in places like Japanese hospitals, where some patient files are still kept on paper. One hospital worker told _BBC News_ that the technology being used for keeping medical information is "like the Stone Age."
+
+The national government is hoping to change things with the AI Promotion Act, which aims to encourage companies to invest in AI. The government believes embracing AI could help improve Japan's productivity — which is less than two-thirds that of the US, when measured in contribution to gross domestic product for each hour worked.
+
+And things may already be changing. While the OECD report looked at AI use among individual workers, a survey from Japan's Ministry of Finance found that 75% of companies now use AI in some form, compared with 11% five years ago. Some employers are also prioritizing hiring workers with "AI literacy."
+
+So Japan isn't saying no to AI. For now, though, many companies are taking things one step at a time.
