@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-01 01:00:34 UTC",
+  "started": "2026-12-01 21:46:31 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 93,
+      "existing": 96,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Why India May Be Producing Too Much Rice ",
-          "level": 8,
-          "file": "Why_India_May_Be_Producing_Too_Much_Rice_level8.txt"
+          "title": "US States Take on Meta in Landmark Trial ",
+          "level": 9,
+          "file": "US_States_Take_on_Meta_in_Landmark_Trial_level9.txt"
         },
         {
-          "title": "Sushiro's US Prices Shock Japanese Customers",
+          "title": "Which Workers Feel the Most Stress?",
+          "level": 6,
+          "file": "Which_Workers_Feel_the_Most_Stress_level6.txt"
+        },
+        {
+          "title": "Ticket Prices Rising at Japan's Amusement Parks",
           "level": 5,
-          "file": "Sushiro's_US_Prices_Shock_Japanese_Customers_level5.txt"
-        },
-        {
-          "title": "Amazon Expands Its Drone Delivery Service",
-          "level": 7,
-          "file": "Amazon_Expands_Its_Drone_Delivery_Service_level7.txt"
+          "file": "Ticket_Prices_Rising_at_Japan's_Amusement_Parks_level5.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 93,
+      "existing": 96,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "This Van Carries a Flying Vehicle Inside",
+          "title": "World's Most Common Passwords Revealed",
           "level": 7,
-          "file": "This_Van_Carries_a_Flying_Vehicle_Inside_level7.txt"
+          "file": "World's_Most_Common_Passwords_Revealed_level7.txt"
         },
         {
-          "title": "Social Media Is Making Parenting Harder — Survey",
-          "level": 6,
-          "file": "Social_Media_Is_Making_Parenting_Harder_—_Survey_level6.txt"
-        },
-        {
-          "title": "Cutting Online Misinformation May Not Change Beliefs ",
+          "title": "Cage-Free Eggs May Have Worse Environmental Impact",
           "level": 8,
-          "file": "Cutting_Online_Misinformation_May_Not_Change_Beliefs_level8.txt"
+          "file": "Cage-Free_Eggs_May_Have_Worse_Environmental_Impact_level8.txt"
+        },
+        {
+          "title": "1 in 4 Japanese Think AI Will Replace Friends ",
+          "level": 5,
+          "file": "1_in_4_Japanese_Think_AI_Will_Replace_Friends_level5.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 93,
+      "existing": 96,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Spicy Food May Mute Intense Pain",
-          "level": 8,
-          "file": "Spicy_Food_May_Mute_Intense_Pain_level8.txt"
+          "title": "Regular — Not Intense — Exercise Protects Mental Health",
+          "level": 7,
+          "file": "Regular_—_Not_Intense_—_Exercise_Protects_Mental_Health_level7.txt"
         },
         {
-          "title": "Timing of Meals May Affect Brain Health",
+          "title": "Swimming Can Improve Low Back Pain — Study ",
           "level": 6,
-          "file": "Timing_of_Meals_May_Affect_Brain_Health_level6.txt"
+          "file": "Swimming_Can_Improve_Low_Back_Pain_—_Study_level6.txt"
         },
         {
-          "title": "Study Finds 'Hidden' Sleep Crisis Among Workers over 50",
+          "title": "Coffee May Protect Your Heart — Energy Drinks Don't",
           "level": 8,
-          "file": "Study_Finds_'Hidden'_Sleep_Crisis_Among_Workers_over_50_level8.txt"
+          "file": "Coffee_May_Protect_Your_Heart_—_Energy_Drinks_Don't_level8.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 93,
+      "existing": 96,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Merriam-Webster Dictionary Adds 1,400 New Words",
-          "level": 7,
-          "file": "Merriam-Webster_Dictionary_Adds_1,400_New_Words_level7.txt"
-        },
-        {
-          "title": "Fewer Than 80% of Japanese Singles Intend to Marry",
-          "level": 6,
-          "file": "Fewer_Than_80%_of_Japanese_Singles_Intend_to_Marry_level6.txt"
-        },
-        {
-          "title": "Americans' Top Priority When Buying Clothes? Price!",
+          "title": "Companies Create Apple Cider to Keep Bears Away",
           "level": 5,
-          "file": "Americans'_Top_Priority_When_Buying_Clothes_Price!_level5.txt"
+          "file": "Companies_Create_Apple_Cider_to_Keep_Bears_Away_level5.txt"
+        },
+        {
+          "title": "British Schoolchildren to Learn Finance Skills ",
+          "level": 7,
+          "file": "British_Schoolchildren_to_Learn_Finance_Skills_level7.txt"
+        },
+        {
+          "title": "Caring for Others? Don't Forget Yourself, Says Study",
+          "level": 8,
+          "file": "Caring_for_Others_Don't_Forget_Yourself,_Says_Study_level8.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 93,
+      "existing": 96,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Why Train Fans Love Japan's 'Shinkansen Kiss'",
-          "level": 4,
-          "file": "Why_Train_Fans_Love_Japan's_'Shinkansen_Kiss'_level4.txt"
-        },
-        {
-          "title": "Cruise Ship Emissions Raise Virus Risks at Ports",
-          "level": 8,
-          "file": "Cruise_Ship_Emissions_Raise_Virus_Risks_at_Ports_level8.txt"
-        },
-        {
-          "title": "Kyoto-to-Shingu Overnight Sightseeing Train Returns",
+          "title": "Food Becoming a Top Reason to Travel — Survey",
           "level": 6,
-          "file": "Kyoto-to-Shingu_Overnight_Sightseeing_Train_Returns_level6.txt"
+          "file": "Food_Becoming_a_Top_Reason_to_Travel_—_Survey_level6.txt"
+        },
+        {
+          "title": "Japan's Hotels Struggle to Find Enough Workers",
+          "level": 6,
+          "file": "Japan's_Hotels_Struggle_to_Find_Enough_Workers_level6.txt"
+        },
+        {
+          "title": "World's Most Expensive Holiday Destinations Revealed",
+          "level": 6,
+          "file": "World's_Most_Expensive_Holiday_Destinations_Revealed_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-01 01:00:58 UTC"
+  "finished": "2026-12-01 21:46:52 UTC"
 }

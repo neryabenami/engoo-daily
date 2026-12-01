@@ -1,0 +1,40 @@
+Title: US States Take on Meta in Landmark Trial 
+Level: 9
+Date: 2026-08-19
+Fetched: 2026-12-01 21:46:34 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+More than half of the US states are taking on Meta in a landmark trial over allegations that the company knowingly designed its platforms to be addictive to young users.
+
+Twenty-nine states are seeking financial damages that could, in theory, total as much as $1.4 trillion, as well as changes to how the company operates Facebook and Instagram.
+
+The lawsuit accuses the social media giant of contributing to the youth mental health crisis by deliberately designing features that get children addicted to its platforms.
+
+It also claims that Meta routinely collects data on children under 13 without their parents' consent, in violation of federal law.
+
+Meta said it disputes the allegations, and that the trial evidence will show its commitment to supporting young people.
+
+Meta has already lost two pivotal cases over harms to children and teens this year. The $1.4 trillion figure, which Meta disclosed in a legal filing, would inevitably force Meta Platforms into bankruptcy and perhaps put the company under state ownership.
+
+However, legal experts say anything close to $1.4 trillion would be unlikely.
+
+"It's not plausible in the sense that Meta doesn't have that much money and could not get it," said James Grimmelmann, a law professor at Cornell Law School.
+
+In other cases that have involved high potential damages for multiple individual offenses, he said courts have stopped short of imposing the maximum penalties.
+
+However, an outcome that leads to changes in how Facebook and Instagram operate could be as consequential as any financial penalty.
+
+Meta has introduced features in recent years designed to protect minors, including age restrictions on some accounts and parental controls.
+
+But safety advocates want Meta to go further, calling for changes to the way its platforms are designed and how young people use them. Proposed measures include stricter age restrictions and an end to "like" counts and endless scrolling.
+
+The states also want Meta to delete algorithms trained on children's data and change the way content is recommended to young users.
+
+The trial began on August 18 in Oakland, California, and could last up to eight weeks.

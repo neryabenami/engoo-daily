@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-01 01:00:34 UTC
+Engoo Daily fetch started – 2026-12-01 21:46:31 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 93 articles
+[Business_Politics] already have 96 articles
   candidates found: 6
-  → L8  Why India May Be Producing Too Much Rice 
-  → L5  Sushiro's US Prices Shock Japanese Customers
-  → L7  Amazon Expands Its Drone Delivery Service
+  → L9  US States Take on Meta in Landmark Trial 
+  → L6  Which Workers Feel the Most Stress?
+  → L5  Ticket Prices Rising at Japan's Amusement Parks
 
-[Science_Technology] already have 93 articles
+[Science_Technology] already have 96 articles
   candidates found: 6
-  → L7  This Van Carries a Flying Vehicle Inside
-  → L6  Social Media Is Making Parenting Harder — Survey
-  → L8  Cutting Online Misinformation May Not Change Beliefs 
+  → L7  World's Most Common Passwords Revealed
+  → L8  Cage-Free Eggs May Have Worse Environmental Impact
+  → L5  1 in 4 Japanese Think AI Will Replace Friends 
 
-[Health_Lifestyle] already have 93 articles
+[Health_Lifestyle] already have 96 articles
   candidates found: 6
-  → L8  Spicy Food May Mute Intense Pain
-  → L6  Timing of Meals May Affect Brain Health
-  → L8  Study Finds 'Hidden' Sleep Crisis Among Workers over 50
+  → L7  Regular — Not Intense — Exercise Protects Mental Health
+  → L6  Swimming Can Improve Low Back Pain — Study 
+  → L8  Coffee May Protect Your Heart — Energy Drinks Don't
 
-[Culture_Society] already have 93 articles
+[Culture_Society] already have 96 articles
   candidates found: 6
-  → L7  Merriam-Webster Dictionary Adds 1,400 New Words
-  → L6  Fewer Than 80% of Japanese Singles Intend to Marry
-  → L5  Americans' Top Priority When Buying Clothes? Price!
+  → L5  Companies Create Apple Cider to Keep Bears Away
+  → L7  British Schoolchildren to Learn Finance Skills 
+  → L8  Caring for Others? Don't Forget Yourself, Says Study
 
-[Travel_Experiences] already have 93 articles
+[Travel_Experiences] already have 96 articles
   candidates found: 6
-  → L4  Why Train Fans Love Japan's 'Shinkansen Kiss'
-  → L8  Cruise Ship Emissions Raise Virus Risks at Ports
-  → L6  Kyoto-to-Shingu Overnight Sightseeing Train Returns
+  → L6  Food Becoming a Top Reason to Travel — Survey
+  → L6  Japan's Hotels Struggle to Find Enough Workers
+  → L6  World's Most Expensive Holiday Destinations Revealed
 
 ============================================================
 Finished. Added 15 articles. Success=True
