@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-11-30 14:11:04 UTC
+Engoo Daily fetch started – 2026-12-01 01:00:34 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 90 articles
+[Business_Politics] already have 93 articles
   candidates found: 6
-  → L7  'FIRE' Movement Helps People Retire Early
-  → L6  Japanese Workers Tired of Unwritten Office Rules
-  → L7  Constantly Searching for Meaning Could Cause Burnout
+  → L8  Why India May Be Producing Too Much Rice 
+  → L5  Sushiro's US Prices Shock Japanese Customers
+  → L7  Amazon Expands Its Drone Delivery Service
 
-[Science_Technology] already have 90 articles
+[Science_Technology] already have 93 articles
   candidates found: 6
-  → L8  New Pixel Phones Betting on AI to Tempt Buyers
-  → L7  AI Doctors Share Fake Health Tips on Social Media
-  → L6  TikTok Videos Are Coming to Disney+
+  → L7  This Van Carries a Flying Vehicle Inside
+  → L6  Social Media Is Making Parenting Harder — Survey
+  → L8  Cutting Online Misinformation May Not Change Beliefs 
 
-[Health_Lifestyle] already have 90 articles
+[Health_Lifestyle] already have 93 articles
   candidates found: 6
-  → L4  Why Good Posture Is Important
-  → L7  Worriers May Find Doing Nothing Distressing, Says Study 
-  → L8  Research Finds Risks of Eating Too Much Protein
+  → L8  Spicy Food May Mute Intense Pain
+  → L6  Timing of Meals May Affect Brain Health
+  → L8  Study Finds 'Hidden' Sleep Crisis Among Workers over 50
 
-[Culture_Society] already have 90 articles
+[Culture_Society] already have 93 articles
   candidates found: 6
-  → L5  Kyoto Police 'Overwhelmed' with Lost Items 
-  → L4  Japan's Favorite Rice Dish Is _Chahan_ — Survey
-  → L7  Let Kids Try to Solve Their Own Problems, Say Experts 
+  → L7  Merriam-Webster Dictionary Adds 1,400 New Words
+  → L6  Fewer Than 80% of Japanese Singles Intend to Marry
+  → L5  Americans' Top Priority When Buying Clothes? Price!
 
-[Travel_Experiences] already have 90 articles
+[Travel_Experiences] already have 93 articles
   candidates found: 6
-  → L6  Nara Park Deer Numbers Hit Record High
-  → L6  More People Are Using AI to Plan Trips
-  → L8  United Airlines Announces New Empty Middle Seat Row
+  → L4  Why Train Fans Love Japan's 'Shinkansen Kiss'
+  → L8  Cruise Ship Emissions Raise Virus Risks at Ports
+  → L6  Kyoto-to-Shingu Overnight Sightseeing Train Returns
 
 ============================================================
 Finished. Added 15 articles. Success=True

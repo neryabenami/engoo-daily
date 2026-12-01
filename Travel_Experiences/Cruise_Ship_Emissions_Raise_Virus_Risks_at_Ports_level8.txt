@@ -1,0 +1,32 @@
+Title: Cruise Ship Emissions Raise Virus Risks at Ports
+Level: 8
+Date: 2026-07-24
+Fetched: 2026-12-01 01:00:57 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+While cruise ships can bring tourism to port cities, they can also have a negative impact on the local environment — and perhaps people's health.
+
+And a new study has found that air pollution emitted by cruise ships could make local populations more vulnerable to viruses like the common cold and COVID-19.
+
+The research, published in _Environment International_, took place in Southampton, a major British port city. In 2025, Southampton welcomed more than 3 million cruise ship passengers.
+
+Researchers sampled air at five sites near the city's port area, including a busy dock gate for cargo trucks, a container ship terminal and a busy terminal for cruise ships. They also took an air sample from a site 5 kilometers from the port for comparison.
+
+Samples were taken in the late spring and early summer, as well as during the winter, so the researchers could also make comparisons between peak cruise season and the cold-weather off-season.
+
+Air near the port was generally higher in three metals — vanadium, nickel and cobalt — compared with the site further away. These levels were highest near the cruise ship dock during the summer.
+
+This may be because, even when they're not at sea, cruise ships continue operating as hotels, and do so for quite a long period at a time. They also use fuel from different parts of the world, which could have an effect on their emissions.
+
+In a laboratory, the researchers exposed lung cells to the different air samples. Air from the cruise ship dock in summer was associated with an increase in inflammation, and a suppressed antiviral response.
+
+Testing the metals separately, it was also found that when lung cells were exposed to both vanadium and the common cold, the cells produced more copies of the virus. Vanadium was also associated with the COVID-19 virus reproducing up to five times faster.
+
+The lung cells were exposed to a much higher concentration of vanadium than they would be in the real world, however. But the results still point to it as a risk to human health.

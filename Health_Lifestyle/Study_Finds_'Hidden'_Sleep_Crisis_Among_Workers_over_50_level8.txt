@@ -1,0 +1,32 @@
+Title: Study Finds 'Hidden' Sleep Crisis Among Workers over 50
+Level: 8
+Date: 2026-08-04
+Fetched: 2026-12-01 01:00:48 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Sleep is essential to our health, and not getting enough can make managing work and life much more difficult.
+
+And now a study published in _Scientific Reports_ has found what researchers describe as a "hidden sleep crisis" among workers aged 50 and over, with this group experiencing more sleep disorders than previously thought.
+
+The research included 45 workers aged 50 to 66 who wore smartwatches that could track their activity levels and sleep. They also answered questionnaires about their sleep, well-being and work stress.
+
+The researchers were able to collect more than {{prn:1,900|one thousand and nine hundred}} self-reports on well-being and work from the participants, as well as over {{prn:5,200|five thousand and two hundred}} days of data from the smartwatches.
+
+They found that 92% of participants met the clinical requirements to be diagnosed with a sleep disorder at least once during the year-long study. Also, nearly 70% of participants experienced persistent sleep problems even though they had no known history of sleep disorders.
+
+Researcher Athanasios Tsanas from The University of Edinburgh said, "Having spent years analysing data from patients with clinical sleep and mental health disorders, I was genuinely surprised by the sheer scale of sleep problems we uncovered in this otherwise undiagnosed group."
+
+While the participants tended to attribute poor sleep to just not sleeping long enough, the device data revealed that frequent sleep disturbances and waking during the night were a bigger problem.
+
+Even though most participants got an average of 6.5 to 8 hours of sleep a night, 90% experienced sleep disturbances. And this disrupted sleep was more likely the reason for many participants to report feeling poorly rested than insufficient sleep duration was.
+
+Experts say sleep among healthy, working adults has been studied far less than sleep among populations with sleep disorder diagnoses, so a lot of these sleep problems might be getting overlooked.
+
+The researchers also said that a lot of the sleep problems found in the study were closely linked with work stress. In their analysis, what happened at work was consistently found to be a key factor affecting sleep, and in turn, overall well-being.

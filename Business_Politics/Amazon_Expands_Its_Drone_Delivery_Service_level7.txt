@@ -1,0 +1,30 @@
+Title: Amazon Expands Its Drone Delivery Service
+Level: 7
+Date: 2026-08-20
+Fetched: 2026-12-01 01:00:39 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Amazon has announced a plan to expand its drone delivery service to almost 500 US cities and towns by the end of the year.
+
+The plan would represent a sixfold expansion of the company's drone delivery operation, and allow millions of customers to receive deliveries in as little as 30 minutes.
+
+The drones can carry small packages of up to {{prn:2.3|two point three}} kilograms and will primarily fly in the suburbs, well away from skyscrapers and large airports, where they could cause or run into problems.
+
+Hundreds of thousands of packages have already been delivered by Amazon drones this year, but even after the expansion, drones will still only handle a small amount of the hundreds of millions of package deliveries each year.
+
+In addition to only being able to carry small packages, Amazon's drones face many challenges — the most obvious being simply finding good drop zones amongst tree cover and landscaping.
+
+Amazon also faces regulatory challenges in every community where it wants to set up operations, as well as concerns over noise.
+
+The goal is not necessarily about cutting costs by replacing drivers and trucks — and drones that can only carry one package at a time would have a hard time doing that.
+
+Instead, companies such as Amazon and Walmart are using drones as one tool to help keep customers happy with quicker deliveries, and hoping that faster delivery systems attract more shoppers.
+
+The new service will be free for Amazon Prime members on orders worth $50 or more, while smaller orders will cost Prime members {{prn:$2.99|two pooint nine nine dollars}}. Non-members will have to pay {{prn:$4.99|four point nine nine dollars}} for drone delivery.

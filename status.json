@@ -1,119 +1,119 @@
 {
-  "started": "2026-11-30 14:11:04 UTC",
+  "started": "2026-12-01 01:00:34 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 90,
+      "existing": 93,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "'FIRE' Movement Helps People Retire Early",
-          "level": 7,
-          "file": "'FIRE'_Movement_Helps_People_Retire_Early_level7.txt"
+          "title": "Why India May Be Producing Too Much Rice ",
+          "level": 8,
+          "file": "Why_India_May_Be_Producing_Too_Much_Rice_level8.txt"
         },
         {
-          "title": "Japanese Workers Tired of Unwritten Office Rules",
-          "level": 6,
-          "file": "Japanese_Workers_Tired_of_Unwritten_Office_Rules_level6.txt"
+          "title": "Sushiro's US Prices Shock Japanese Customers",
+          "level": 5,
+          "file": "Sushiro's_US_Prices_Shock_Japanese_Customers_level5.txt"
         },
         {
-          "title": "Constantly Searching for Meaning Could Cause Burnout",
+          "title": "Amazon Expands Its Drone Delivery Service",
           "level": 7,
-          "file": "Constantly_Searching_for_Meaning_Could_Cause_Burnout_level7.txt"
+          "file": "Amazon_Expands_Its_Drone_Delivery_Service_level7.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 90,
+      "existing": 93,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "New Pixel Phones Betting on AI to Tempt Buyers",
-          "level": 8,
-          "file": "New_Pixel_Phones_Betting_on_AI_to_Tempt_Buyers_level8.txt"
-        },
-        {
-          "title": "AI Doctors Share Fake Health Tips on Social Media",
+          "title": "This Van Carries a Flying Vehicle Inside",
           "level": 7,
-          "file": "AI_Doctors_Share_Fake_Health_Tips_on_Social_Media_level7.txt"
+          "file": "This_Van_Carries_a_Flying_Vehicle_Inside_level7.txt"
         },
         {
-          "title": "TikTok Videos Are Coming to Disney+",
+          "title": "Social Media Is Making Parenting Harder — Survey",
           "level": 6,
-          "file": "TikTok_Videos_Are_Coming_to_Disney+_level6.txt"
+          "file": "Social_Media_Is_Making_Parenting_Harder_—_Survey_level6.txt"
+        },
+        {
+          "title": "Cutting Online Misinformation May Not Change Beliefs ",
+          "level": 8,
+          "file": "Cutting_Online_Misinformation_May_Not_Change_Beliefs_level8.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 90,
+      "existing": 93,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Why Good Posture Is Important",
-          "level": 4,
-          "file": "Why_Good_Posture_Is_Important_level4.txt"
-        },
-        {
-          "title": "Worriers May Find Doing Nothing Distressing, Says Study ",
-          "level": 7,
-          "file": "Worriers_May_Find_Doing_Nothing_Distressing,_Says_Study_level7.txt"
-        },
-        {
-          "title": "Research Finds Risks of Eating Too Much Protein",
+          "title": "Spicy Food May Mute Intense Pain",
           "level": 8,
-          "file": "Research_Finds_Risks_of_Eating_Too_Much_Protein_level8.txt"
+          "file": "Spicy_Food_May_Mute_Intense_Pain_level8.txt"
+        },
+        {
+          "title": "Timing of Meals May Affect Brain Health",
+          "level": 6,
+          "file": "Timing_of_Meals_May_Affect_Brain_Health_level6.txt"
+        },
+        {
+          "title": "Study Finds 'Hidden' Sleep Crisis Among Workers over 50",
+          "level": 8,
+          "file": "Study_Finds_'Hidden'_Sleep_Crisis_Among_Workers_over_50_level8.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 90,
+      "existing": 93,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Kyoto Police 'Overwhelmed' with Lost Items ",
-          "level": 5,
-          "file": "Kyoto_Police_'Overwhelmed'_with_Lost_Items_level5.txt"
-        },
-        {
-          "title": "Japan's Favorite Rice Dish Is _Chahan_ — Survey",
-          "level": 4,
-          "file": "Japan's_Favorite_Rice_Dish_Is__Chahan__—_Survey_level4.txt"
-        },
-        {
-          "title": "Let Kids Try to Solve Their Own Problems, Say Experts ",
+          "title": "Merriam-Webster Dictionary Adds 1,400 New Words",
           "level": 7,
-          "file": "Let_Kids_Try_to_Solve_Their_Own_Problems,_Say_Experts_level7.txt"
+          "file": "Merriam-Webster_Dictionary_Adds_1,400_New_Words_level7.txt"
+        },
+        {
+          "title": "Fewer Than 80% of Japanese Singles Intend to Marry",
+          "level": 6,
+          "file": "Fewer_Than_80%_of_Japanese_Singles_Intend_to_Marry_level6.txt"
+        },
+        {
+          "title": "Americans' Top Priority When Buying Clothes? Price!",
+          "level": 5,
+          "file": "Americans'_Top_Priority_When_Buying_Clothes_Price!_level5.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 90,
+      "existing": 93,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Nara Park Deer Numbers Hit Record High",
-          "level": 6,
-          "file": "Nara_Park_Deer_Numbers_Hit_Record_High_level6.txt"
+          "title": "Why Train Fans Love Japan's 'Shinkansen Kiss'",
+          "level": 4,
+          "file": "Why_Train_Fans_Love_Japan's_'Shinkansen_Kiss'_level4.txt"
         },
         {
-          "title": "More People Are Using AI to Plan Trips",
-          "level": 6,
-          "file": "More_People_Are_Using_AI_to_Plan_Trips_level6.txt"
-        },
-        {
-          "title": "United Airlines Announces New Empty Middle Seat Row",
+          "title": "Cruise Ship Emissions Raise Virus Risks at Ports",
           "level": 8,
-          "file": "United_Airlines_Announces_New_Empty_Middle_Seat_Row_level8.txt"
+          "file": "Cruise_Ship_Emissions_Raise_Virus_Risks_at_Ports_level8.txt"
+        },
+        {
+          "title": "Kyoto-to-Shingu Overnight Sightseeing Train Returns",
+          "level": 6,
+          "file": "Kyoto-to-Shingu_Overnight_Sightseeing_Train_Returns_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-11-30 14:11:27 UTC"
+  "finished": "2026-12-01 01:00:58 UTC"
 }

@@ -1,0 +1,36 @@
+Title: Cutting Online Misinformation May Not Change Beliefs 
+Level: 8
+Date: 2026-08-15
+Fetched: 2026-12-01 01:00:43 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Misinformation spreads quickly on social media, driving concerns about how it affects the way people see the world.
+
+However, a study in _Science Advances_ has challenged how misinformation affects our views. Because when researchers removed misinformation from people's feeds, those people's opinions didn't significantly change.
+
+The research took place in the US in {{prn:2020|twenty twenty}}, around the time of the country's presidential election and the COVID-19 pandemic — two hot button topics that generated a lot of misinformation.
+
+The study was supported by Facebook and Instagram's parent company, {{prn:Meta|ˈmɛta}}.
+
+The researchers first used data from all of Facebook and Instagram's adult users in the US in {{prn:2020|twenty twenty}} to see how much misinformation they saw.
+
+Instead of calculating how many individual pieces of content contained misinformation, they identified untrustworthy sources — those that repeatedly shared inaccurate information — and how often their posts were seen or interacted with.
+
+The researchers found that average users actually saw relatively little content by these untrustworthy sources. However, exposure was highly concentrated — 23% of Facebook users and 11% of Instagram users saw or interacted with nearly 80% of the misinformation.
+
+Then, with around {{prn:16,000|sixteen thousand}} consenting Facebook and Instagram users, the researchers tested what would happen if they saw far less misinformation. The participants included many users who were exposed to a lot of misinformation.
+
+Half were randomly chosen to have untrustworthy sources restricted from their social media feeds for three months, resulting in them seeing around {{prn:70%|seventy percent}} less misinformation.
+
+Participants answered surveys on their political and social beliefs, attitudes and behaviors throughout the study. The surveys included questions on controversial topics and common misinformation at the time.
+
+And when the researchers looked at what participants believed at the end of the experiment, seeing less misinformation seemed to have had no significant effect.
+
+Whether people saw their normal feed or the restricted one, belief in common misinformation about the US election and COVID-19 was about the same. Hostility toward opposing political parties, trust in mainstream news media, and belief in the fairness of the electoral process also showed few differences.
