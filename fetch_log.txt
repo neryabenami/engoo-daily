@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-01 21:46:31 UTC
+Engoo Daily fetch started – 2026-12-02 01:00:33 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 96 articles
+[Business_Politics] already have 99 articles
   candidates found: 6
-  → L9  US States Take on Meta in Landmark Trial 
-  → L6  Which Workers Feel the Most Stress?
-  → L5  Ticket Prices Rising at Japan's Amusement Parks
+  → L8  Hiroshi Okuda, Former Toyota CEO, Dies at 93
+  → L8  More Clothing Brands Offering Repair Services
+  → L5  How South Korea's Foreign Students Work — Survey
 
-[Science_Technology] already have 96 articles
+[Science_Technology] already have 99 articles
   candidates found: 6
-  → L7  World's Most Common Passwords Revealed
-  → L8  Cage-Free Eggs May Have Worse Environmental Impact
-  → L5  1 in 4 Japanese Think AI Will Replace Friends 
+  → L6  The World's Most 'Intelligent' Cities in the AI Age
+  → L7  2050 'Weather Forecast' Predicts Crisis for Japan
+  → L6  AI-Generated Content Must Be Clearly Labeled, Says EU
 
-[Health_Lifestyle] already have 96 articles
+[Health_Lifestyle] already have 99 articles
   candidates found: 6
-  → L7  Regular — Not Intense — Exercise Protects Mental Health
-  → L6  Swimming Can Improve Low Back Pain — Study 
-  → L8  Coffee May Protect Your Heart — Energy Drinks Don't
+  → L8  1 in 3 People Globally Can't Afford a Healthy Diet — UN
+  → L7  Just 10 Minutes of Forest Birdsong May Relieve Stress
+  → L7  Why We Should Still Learn Languages After 60
 
-[Culture_Society] already have 96 articles
+[Culture_Society] already have 99 articles
   candidates found: 6
-  → L5  Companies Create Apple Cider to Keep Bears Away
-  → L7  British Schoolchildren to Learn Finance Skills 
-  → L8  Caring for Others? Don't Forget Yourself, Says Study
+  → L5  You Could Win $14,000 for Sleeping in Tokyo
+  → L7  Singapore Pays People to Read
+  → L6  Parents Today Need a Lot of Help — Survey
 
-[Travel_Experiences] already have 96 articles
+[Travel_Experiences] already have 99 articles
   candidates found: 6
-  → L6  Food Becoming a Top Reason to Travel — Survey
-  → L6  Japan's Hotels Struggle to Find Enough Workers
-  → L6  World's Most Expensive Holiday Destinations Revealed
+  → L6  Taiwan to Pay Tourists to Visit Again
+  → L4  Europe's Passports Named World's Most Powerful
+  → L6  Asia's Cleanest Village Bans Sunday Tourists
 
 ============================================================
 Finished. Added 15 articles. Success=True

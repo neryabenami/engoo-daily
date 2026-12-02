@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-01 21:46:31 UTC",
+  "started": "2026-12-02 01:00:33 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 96,
+      "existing": 99,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "US States Take on Meta in Landmark Trial ",
-          "level": 9,
-          "file": "US_States_Take_on_Meta_in_Landmark_Trial_level9.txt"
+          "title": "Hiroshi Okuda, Former Toyota CEO, Dies at 93",
+          "level": 8,
+          "file": "Hiroshi_Okuda,_Former_Toyota_CEO,_Dies_at_93_level8.txt"
         },
         {
-          "title": "Which Workers Feel the Most Stress?",
-          "level": 6,
-          "file": "Which_Workers_Feel_the_Most_Stress_level6.txt"
+          "title": "More Clothing Brands Offering Repair Services",
+          "level": 8,
+          "file": "More_Clothing_Brands_Offering_Repair_Services_level8.txt"
         },
         {
-          "title": "Ticket Prices Rising at Japan's Amusement Parks",
+          "title": "How South Korea's Foreign Students Work — Survey",
           "level": 5,
-          "file": "Ticket_Prices_Rising_at_Japan's_Amusement_Parks_level5.txt"
+          "file": "How_South_Korea's_Foreign_Students_Work_—_Survey_level5.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 96,
+      "existing": 99,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "World's Most Common Passwords Revealed",
+          "title": "The World's Most 'Intelligent' Cities in the AI Age",
+          "level": 6,
+          "file": "The_World's_Most_'Intelligent'_Cities_in_the_AI_Age_level6.txt"
+        },
+        {
+          "title": "2050 'Weather Forecast' Predicts Crisis for Japan",
           "level": 7,
-          "file": "World's_Most_Common_Passwords_Revealed_level7.txt"
+          "file": "2050_'Weather_Forecast'_Predicts_Crisis_for_Japan_level7.txt"
         },
         {
-          "title": "Cage-Free Eggs May Have Worse Environmental Impact",
-          "level": 8,
-          "file": "Cage-Free_Eggs_May_Have_Worse_Environmental_Impact_level8.txt"
-        },
-        {
-          "title": "1 in 4 Japanese Think AI Will Replace Friends ",
-          "level": 5,
-          "file": "1_in_4_Japanese_Think_AI_Will_Replace_Friends_level5.txt"
+          "title": "AI-Generated Content Must Be Clearly Labeled, Says EU",
+          "level": 6,
+          "file": "AI-Generated_Content_Must_Be_Clearly_Labeled,_Says_EU_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 96,
+      "existing": 99,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Regular — Not Intense — Exercise Protects Mental Health",
-          "level": 7,
-          "file": "Regular_—_Not_Intense_—_Exercise_Protects_Mental_Health_level7.txt"
-        },
-        {
-          "title": "Swimming Can Improve Low Back Pain — Study ",
-          "level": 6,
-          "file": "Swimming_Can_Improve_Low_Back_Pain_—_Study_level6.txt"
-        },
-        {
-          "title": "Coffee May Protect Your Heart — Energy Drinks Don't",
+          "title": "1 in 3 People Globally Can't Afford a Healthy Diet — UN",
           "level": 8,
-          "file": "Coffee_May_Protect_Your_Heart_—_Energy_Drinks_Don't_level8.txt"
+          "file": "1_in_3_People_Globally_Can't_Afford_a_Healthy_Diet_—_UN_level8.txt"
+        },
+        {
+          "title": "Just 10 Minutes of Forest Birdsong May Relieve Stress",
+          "level": 7,
+          "file": "Just_10_Minutes_of_Forest_Birdsong_May_Relieve_Stress_level7.txt"
+        },
+        {
+          "title": "Why We Should Still Learn Languages After 60",
+          "level": 7,
+          "file": "Why_We_Should_Still_Learn_Languages_After_60_level7.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 96,
+      "existing": 99,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Companies Create Apple Cider to Keep Bears Away",
+          "title": "You Could Win $14,000 for Sleeping in Tokyo",
           "level": 5,
-          "file": "Companies_Create_Apple_Cider_to_Keep_Bears_Away_level5.txt"
+          "file": "You_Could_Win_$14,000_for_Sleeping_in_Tokyo_level5.txt"
         },
         {
-          "title": "British Schoolchildren to Learn Finance Skills ",
+          "title": "Singapore Pays People to Read",
           "level": 7,
-          "file": "British_Schoolchildren_to_Learn_Finance_Skills_level7.txt"
+          "file": "Singapore_Pays_People_to_Read_level7.txt"
         },
         {
-          "title": "Caring for Others? Don't Forget Yourself, Says Study",
-          "level": 8,
-          "file": "Caring_for_Others_Don't_Forget_Yourself,_Says_Study_level8.txt"
+          "title": "Parents Today Need a Lot of Help — Survey",
+          "level": 6,
+          "file": "Parents_Today_Need_a_Lot_of_Help_—_Survey_level6.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 96,
+      "existing": 99,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Food Becoming a Top Reason to Travel — Survey",
+          "title": "Taiwan to Pay Tourists to Visit Again",
           "level": 6,
-          "file": "Food_Becoming_a_Top_Reason_to_Travel_—_Survey_level6.txt"
+          "file": "Taiwan_to_Pay_Tourists_to_Visit_Again_level6.txt"
         },
         {
-          "title": "Japan's Hotels Struggle to Find Enough Workers",
-          "level": 6,
-          "file": "Japan's_Hotels_Struggle_to_Find_Enough_Workers_level6.txt"
+          "title": "Europe's Passports Named World's Most Powerful",
+          "level": 4,
+          "file": "Europe's_Passports_Named_World's_Most_Powerful_level4.txt"
         },
         {
-          "title": "World's Most Expensive Holiday Destinations Revealed",
+          "title": "Asia's Cleanest Village Bans Sunday Tourists",
           "level": 6,
-          "file": "World's_Most_Expensive_Holiday_Destinations_Revealed_level6.txt"
+          "file": "Asia's_Cleanest_Village_Bans_Sunday_Tourists_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-01 21:46:52 UTC"
+  "finished": "2026-12-02 01:00:56 UTC"
 }

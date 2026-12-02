@@ -1,0 +1,36 @@
+Title: AI-Generated Content Must Be Clearly Labeled, Says EU
+Level: 6
+Date: 2026-08-06
+Fetched: 2026-12-02 01:00:42 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+AI is being used to make everything from funny animal pictures to videos of politicians talking about important issues. And it's getting harder and harder to know what's real and what isn't.
+
+But new rules in the European Union (EU) might make it a bit easier.
+
+Under the new rules, which took effect on August 2, companies that use AI for their content must clearly label it as such.
+
+The aim is to make sure that people immediately know whether what they are looking at is real or fake.
+
+For example, if a picture or video looks like a real person, place or event, users must be told that AI was used to make it. They must also be told if AI was used to write news without being checked by a human.
+
+Users must also be told if they're speaking to an AI chatbot instead of a real person.
+
+The EU has created a set of icons that companies can use to mark any AI-generated content.
+
+Companies found with unlabeled AI-generated content may be fined up to about {{prn: $17 million|seventeen million dollars}}.
+
+The new rules are part of the EU's Landmark AI Act, which was introduced in August 2024 to make AI safer for users in the EU's 27 member countries.
+
+Some social media companies have already had AI labels on their platforms for some time.
+
+TikTok has asked content creators to label AI-generated pictures, audio and videos for several years. The company says more than 3 billion pieces of content have already been labeled.
+
+Meta also introduced a "Made with AI" label for Instagram and Facebook in 2024. In 2026, it changed this to an "AI Info" button that users can click for more information — though they have to click through a few screens before they can see exactly how AI was used.
