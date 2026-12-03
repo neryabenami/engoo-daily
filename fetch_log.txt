@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-02 01:00:33 UTC
+Engoo Daily fetch started – 2026-12-03 01:00:33 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 99 articles
+[Business_Politics] already have 102 articles
   candidates found: 6
-  → L8  Hiroshi Okuda, Former Toyota CEO, Dies at 93
-  → L8  More Clothing Brands Offering Repair Services
-  → L5  How South Korea's Foreign Students Work — Survey
+  → L6  Politics Takes a Toll on Politicians' Mental Health — Survey
+  → L8  Kellogg to Remove Artificial Colors from Its Cereals
+  → L8  Food Tax Cut Approved by Japanese Cabinet
 
-[Science_Technology] already have 99 articles
+[Science_Technology] already have 102 articles
   candidates found: 6
-  → L6  The World's Most 'Intelligent' Cities in the AI Age
-  → L7  2050 'Weather Forecast' Predicts Crisis for Japan
-  → L6  AI-Generated Content Must Be Clearly Labeled, Says EU
+  → L7  Men Can Multitask — They Just Talk Less Doing It 
+  → L7  AI Diet Apps Count Calories Wrong — Study
+  → L7  New Flip Phone Made to Do 'as Little as Possible'
 
-[Health_Lifestyle] already have 99 articles
+[Health_Lifestyle] already have 102 articles
   candidates found: 6
-  → L8  1 in 3 People Globally Can't Afford a Healthy Diet — UN
-  → L7  Just 10 Minutes of Forest Birdsong May Relieve Stress
-  → L7  Why We Should Still Learn Languages After 60
+  → L6  How Eating Too Much Fat and Sugar Affects Memory
+  → L8  People Now Spend 14.5% of Their Lives in Poor Health
+  → L6  Drinking Water with Meals Could Make You Eat More
 
-[Culture_Society] already have 99 articles
+[Culture_Society] already have 102 articles
   candidates found: 6
-  → L5  You Could Win $14,000 for Sleeping in Tokyo
-  → L7  Singapore Pays People to Read
-  → L6  Parents Today Need a Lot of Help — Survey
+  → L5  NorCal to SoCal: A Guide to Californian Slang 
+  → L7  England Bans Deep-Fried Food from School Lunches
+  → L5  Japanese City Ends Traditional School Club System
 
-[Travel_Experiences] already have 99 articles
+[Travel_Experiences] already have 102 articles
   candidates found: 6
-  → L6  Taiwan to Pay Tourists to Visit Again
-  → L4  Europe's Passports Named World's Most Powerful
-  → L6  Asia's Cleanest Village Bans Sunday Tourists
+  → L6  Hikers Get Lost in UK Mountains Using Google Maps
+  → L7  Shanghai Named World's Best City for Shopping
+  → L7  Tourists Report Rise in Online Travel Scams
 
 ============================================================
 Finished. Added 15 articles. Success=True

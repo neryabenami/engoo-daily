@@ -1,0 +1,32 @@
+Title: People Now Spend 14.5% of Their Lives in Poor Health
+Level: 8
+Date: 2026-07-30
+Fetched: 2026-12-03 01:00:47 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Between 1990 and 2023, global life expectancy went from around 65 years to 74 years — a significant increase in a relatively short time.
+
+A longer lifespan doesn't mean overall better health, though.
+
+And according to a study published in _The Lancet_, people may be living longer, but they are spending more time in poor health.
+
+The study looked at health and morbidity data from 204 countries and territories. It found that in 1990, the average global citizen could expect to spend 13.6% of their life in poor health. In 2023, that had risen to 14.5%.
+
+The gap between the number of years people spend in good health and the number they spend living is called the "morbidity gap." And years spent in poor health don't only have to be at the end of life.
+
+The pattern of higher morbidity gaps was seen across the world, though the exact figures varied, and high-income countries had the largest gaps.
+
+The US had the largest morbidity gap, with 14 years spent in poor health on average in 2023, up from 12 in 1990. This was followed very closely by Australia with 13.9 years in poor health, and Canada with 13.7 — increasing from 11 and 11.4 in 1990, respectively.
+
+The gap has widened in countries like Japan and South Korea too, both places known for their long life expectancies. Japan's {{prn:2023|twenty twenty three}} morbidity gap was 11.8 years, up from 10.2 in 1990. For South Korea, it rose to 11.6 years from  9.4.
+
+The biggest contributors to higher morbidity gaps were musculoskeletal disorders like lower back pain. These were followed by mental health problems like depression and anxiety, as well as sensory issues like age-related hearing loss. Other contributors included falls and other accidental injuries, and non-communicable, chronic diseases.
+
+Senior author Christopher Murray from the University of Washington School of Medicine called for greater investment in disease prevention and management, saying, "Our findings suggest that future gains in population health will come not only from helping people live longer, but from helping them live healthier."

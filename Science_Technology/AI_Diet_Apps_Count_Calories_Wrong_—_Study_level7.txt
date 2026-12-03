@@ -1,0 +1,32 @@
+Title: AI Diet Apps Count Calories Wrong — Study
+Level: 7
+Date: 2026-08-04
+Fetched: 2026-12-03 01:00:42 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+People who are trying to manage their weight often keep track of the calories they eat each day. And in recent years, AI food tracking apps have made this much easier.
+
+Instead of writing down everything they eat or drink, users can just take a photo of their meal, and the app then estimates how many calories and nutrients it contains using AI.
+
+However, a new study has found that these estimates aren't very accurate.
+
+Researchers tested four popular AI food tracking apps using photos of {{prn:102|one hundred and two}} meals. Every ingredient was carefully weighed, which meant the researchers knew the exact number of calories and nutrients in each meal, making it possible to compare the apps' estimates with the actual values.
+
+On average, the apps estimated between 250 and 345 fewer calories than the meals actually contained. Adults are generally recommended to eat around {{prn:2,000|two thousand}} to {{prn:2,500|two thousand and five hundred}} calories a day, so this means the apps missed around 10% to 17% of a day's recommended calories.
+
+The apps also underestimated the amount of fat by about 30 grams.
+
+The apps usually gave the most accurate results for carbohydrates.
+
+After the first test, the researchers looked at more than 200 additional meals to find out what might affect the apps' accuracy.
+
+Early results suggest that, perhaps as expected, meals that are low in carbohydrates and high in fat are harder for the apps to measure. The apps often estimated less fat than these meals actually contained.
+
+Looking at the results, the researchers say people who are watching their calories shouldn't rely on AI tracking apps alone. So while taking a quick photo may save time, if you're watching your calories, checking your food carefully may still be the best idea!
