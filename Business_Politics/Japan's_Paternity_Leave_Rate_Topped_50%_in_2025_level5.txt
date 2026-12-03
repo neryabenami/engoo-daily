@@ -1,0 +1,32 @@
+Title: Japan's Paternity Leave Rate Topped 50% in 2025
+Level: 5
+Date: 2026-08-07
+Fetched: 2026-12-03 02:53:38 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 5 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Over 50% of Japanese working fathers took paternity leave in 2025, according to the results of a government survey released on July 31. This was the first time the paternity leave rate went over 50%.
+
+Almost {{prn:3,300|three thousand and three hundred}} companies with five or more employees took part in the government survey.
+
+According to the data, the rate of men taking paternity leave rose by  {{prn:10.4|ten point four}} percentage points in 2025 to {{prn:50.9%|fifty point nine percent}} — passing the government's target rate of 50% by 2025. The rate has now been increasing for 13 years in a row.
+
+The government believes there are a number of reasons for the increase, including changes in the attitudes of young people.
+
+It may also partly be because companies are now required to explain the childcare leave system to employees who are expecting children.
+
+And smaller companies are also now required to publish their paternity leave rates. Previously, only companies with over {{prn:1,000|one thousand}} employees had to do this.
+
+However, although the number of fathers taking paternity leave is increasing, the rate is still far lower than that of women who take maternity leave, which is at {{prn:88.3%|eighty eight point three percent}}.
+
+Women typically also take more time off than men.
+
+Women most commonly took between 12 and 18 months of leave, while men most commonly took between one and three months.
+
+The government wants to raise the rate of paternity leave to {{prn:85%|eighty five percent}} by the year 2030.

@@ -1,0 +1,36 @@
+Title: Japan Leads OECD in Reading, Math and Science
+Level: 7
+Date: 2026-09-11
+Fetched: 2026-12-03 02:53:52 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Since the year 2000, the Program for International Student Assessment (PISA) has tested 15-year-olds in reading, math and science.
+
+Rather than just test what they have memorized, however, PISA asks students to do things like evaluate whether a piece of writing has achieved its goal, use math to solve complicated real-world problems, or explain natural phenomena using their knowledge of science.
+
+The latest test results put Japan at the top in all three subjects among the 38 members of the Organization for Economic Cooperation and Development (OECD), a group of countries that work together on issues such as the economy, education and society.
+
+It's the first time Japan has taken the OECD's top spot in all three subjects.
+
+Japan's high rankings don't mean its scores have improved, however.
+
+In fact, its scores fell in all three subjects compared with 2022, when the test was last held, with reading seeing the biggest drop. But scores have fallen across many OECD countries over the last 10 years — Japan just didn't fall as much.
+
+Around 760,000 students from 91 countries took part in the most recent assessment. About {{prn:6,500|six thousand and five hundred}} students participated in Japan.
+
+Globally, China had the top scores in math and science, while Singapore had the top score in reading. Japan came fourth overall in reading, and fifth overall in math and science.
+
+PISA also included a separate test of how students solve problems using digital technology. Japan did well on this test, coming first among OECD members and fourth overall.
+
+However, Japanese students said they used generative AI in class less often than students in any other OECD country. Just 7% said they used it for learning every day or almost every day, compared with an OECD average of 19%.
+
+Interestingly, students who made moderate use of AI for schoolwork got higher science scores across the OECD.
+
+The Japanese government says it plans to teach students more about digital technology, including generative AI.

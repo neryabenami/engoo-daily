@@ -1,0 +1,32 @@
+Title: Apple Launches Rental Program for Its Products
+Level: 6
+Date: 2026-08-01
+Fetched: 2026-12-03 02:53:43 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Whether it's because of a better camera or new AI features, some people can't resist buying a new phone when the latest model is released.
+
+However, always buying the newest model can be very expensive. But what if you were able to rent that new phone instead of buying it?
+
+Apple customers in the US will soon be able to rent iPhones, iPads, Macs and other Apple products, as part of a new program being launched by the tech giant.
+
+The program, called Apple Upgrade, lets people rent an Apple product for a monthly fee.
+
+Customers can choose a one- or two-year lease for iPhones and Apple Watches, or a two- or three-year lease for Macs and iPads. Prices start at {{prn:$11.99|eleven point ninety nine dollars}} a month for iPhones, Apple Watches and iPads, and {{prn:$24.99|twenty four point ninety nine dollars}} a month for Macs.
+
+But prices are higher for more expensive products — the iPhone 17 Pro will cost {{prn:$31.99|thirty one point ninety nine dollars}} a month for two years, or {{prn:$45.99|forty five point ninety nine dollars}} for one year.
+
+Apple previously offered a program that let customers trade in their iPhones after making 12 monthly payments. However, the new plan will include more Apple products and offer more payment options.
+
+At the end of the leasing period, customers can either give the product back to Apple, or pay the difference to keep it.
+
+For many people, it's probably cheaper to rent a phone than buy one, even if the full price is paid slowly over time. For example, renting an iPhone 17e costs {{prn:$17.99|seventeen point ninety nine dollars}} a month, but buying it at full price would cost {{prn:$24.95|twenty four point ninety five dollars}} a month over two years.
+
+This program may become popular, since Apple, like other tech companies, has increased the price of several products over the last few months because of a worldwide memory chip shortage. It's thought that iPhone prices will increase in September as well.

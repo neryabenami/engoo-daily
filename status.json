@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-03 01:00:33 UTC",
+  "started": "2026-12-03 02:53:36 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 102,
+      "existing": 105,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Politics Takes a Toll on Politicians' Mental Health — Survey",
+          "title": "Japan's Paternity Leave Rate Topped 50% in 2025",
+          "level": 5,
+          "file": "Japan's_Paternity_Leave_Rate_Topped_50%_in_2025_level5.txt"
+        },
+        {
+          "title": "South Korean Talent Eases Japan's Labor Shortage ",
+          "level": 7,
+          "file": "South_Korean_Talent_Eases_Japan's_Labor_Shortage_level7.txt"
+        },
+        {
+          "title": "Many Japanese Workers Consider Quitting Their Jobs",
           "level": 6,
-          "file": "Politics_Takes_a_Toll_on_Politicians'_Mental_Health_—_Survey_level6.txt"
-        },
-        {
-          "title": "Kellogg to Remove Artificial Colors from Its Cereals",
-          "level": 8,
-          "file": "Kellogg_to_Remove_Artificial_Colors_from_Its_Cereals_level8.txt"
-        },
-        {
-          "title": "Food Tax Cut Approved by Japanese Cabinet",
-          "level": 8,
-          "file": "Food_Tax_Cut_Approved_by_Japanese_Cabinet_level8.txt"
+          "file": "Many_Japanese_Workers_Consider_Quitting_Their_Jobs_level6.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 102,
+      "existing": 105,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Men Can Multitask — They Just Talk Less Doing It ",
-          "level": 7,
-          "file": "Men_Can_Multitask_—_They_Just_Talk_Less_Doing_It_level7.txt"
+          "title": "Human Refrigerators Keep People Cool in Japan",
+          "level": 6,
+          "file": "Human_Refrigerators_Keep_People_Cool_in_Japan_level6.txt"
         },
         {
-          "title": "AI Diet Apps Count Calories Wrong — Study",
-          "level": 7,
-          "file": "AI_Diet_Apps_Count_Calories_Wrong_—_Study_level7.txt"
+          "title": "Apple Launches Rental Program for Its Products",
+          "level": 6,
+          "file": "Apple_Launches_Rental_Program_for_Its_Products_level6.txt"
         },
         {
-          "title": "New Flip Phone Made to Do 'as Little as Possible'",
-          "level": 7,
-          "file": "New_Flip_Phone_Made_to_Do_'as_Little_as_Possible'_level7.txt"
+          "title": "AI App Helps Tokyo Singles Find Love and Marriage",
+          "level": 6,
+          "file": "AI_App_Helps_Tokyo_Singles_Find_Love_and_Marriage_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 102,
+      "existing": 105,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "How Eating Too Much Fat and Sugar Affects Memory",
+          "title": "S. Korean Life Expectancy Up 12 Years Since 1990",
           "level": 6,
-          "file": "How_Eating_Too_Much_Fat_and_Sugar_Affects_Memory_level6.txt"
+          "file": "S._Korean_Life_Expectancy_Up_12_Years_Since_1990_level6.txt"
         },
         {
-          "title": "People Now Spend 14.5% of Their Lives in Poor Health",
+          "title": "What Is the 'Placebo Effect'?",
           "level": 8,
-          "file": "People_Now_Spend_14.5%_of_Their_Lives_in_Poor_Health_level8.txt"
+          "file": "What_Is_the_'Placebo_Effect'_level8.txt"
         },
         {
-          "title": "Drinking Water with Meals Could Make You Eat More",
-          "level": 6,
-          "file": "Drinking_Water_with_Meals_Could_Make_You_Eat_More_level6.txt"
+          "title": "Watching Too Much TV May Shrink Your Brain",
+          "level": 7,
+          "file": "Watching_Too_Much_TV_May_Shrink_Your_Brain_level7.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 102,
+      "existing": 105,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "NorCal to SoCal: A Guide to Californian Slang ",
-          "level": 5,
-          "file": "NorCal_to_SoCal_A_Guide_to_Californian_Slang_level5.txt"
+          "title": "From Tires to Food: The History of the Michelin Guide",
+          "level": 6,
+          "file": "From_Tires_to_Food_The_History_of_the_Michelin_Guide_level6.txt"
         },
         {
-          "title": "England Bans Deep-Fried Food from School Lunches",
+          "title": "One Side or Both? S. Korea Rethinks Escalator Rules",
+          "level": 6,
+          "file": "One_Side_or_Both_S._Korea_Rethinks_Escalator_Rules_level6.txt"
+        },
+        {
+          "title": "Japan Leads OECD in Reading, Math and Science",
           "level": 7,
-          "file": "England_Bans_Deep-Fried_Food_from_School_Lunches_level7.txt"
-        },
-        {
-          "title": "Japanese City Ends Traditional School Club System",
-          "level": 5,
-          "file": "Japanese_City_Ends_Traditional_School_Club_System_level5.txt"
+          "file": "Japan_Leads_OECD_in_Reading,_Math_and_Science_level7.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 102,
+      "existing": 105,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Hikers Get Lost in UK Mountains Using Google Maps",
+          "title": "World's 'Most Traveled People' Share Must-Visit Places",
           "level": 6,
-          "file": "Hikers_Get_Lost_in_UK_Mountains_Using_Google_Maps_level6.txt"
+          "file": "World's_'Most_Traveled_People'_Share_Must-Visit_Places_level6.txt"
         },
         {
-          "title": "Shanghai Named World's Best City for Shopping",
-          "level": 7,
-          "file": "Shanghai_Named_World's_Best_City_for_Shopping_level7.txt"
+          "title": "Japan's 'Snow Monkey Park' to Limit Visitor Numbers",
+          "level": 5,
+          "file": "Japan's_'Snow_Monkey_Park'_to_Limit_Visitor_Numbers_level5.txt"
         },
         {
-          "title": "Tourists Report Rise in Online Travel Scams",
-          "level": 7,
-          "file": "Tourists_Report_Rise_in_Online_Travel_Scams_level7.txt"
+          "title": "How to Plan a Holiday That's Better for the Planet",
+          "level": 6,
+          "file": "How_to_Plan_a_Holiday_That's_Better_for_the_Planet_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-03 01:00:58 UTC"
+  "finished": "2026-12-03 02:53:56 UTC"
 }

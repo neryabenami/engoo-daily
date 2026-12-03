@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-03 01:00:33 UTC
+Engoo Daily fetch started – 2026-12-03 02:53:36 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 102 articles
+[Business_Politics] already have 105 articles
   candidates found: 6
-  → L6  Politics Takes a Toll on Politicians' Mental Health — Survey
-  → L8  Kellogg to Remove Artificial Colors from Its Cereals
-  → L8  Food Tax Cut Approved by Japanese Cabinet
+  → L5  Japan's Paternity Leave Rate Topped 50% in 2025
+  → L7  South Korean Talent Eases Japan's Labor Shortage 
+  → L6  Many Japanese Workers Consider Quitting Their Jobs
 
-[Science_Technology] already have 102 articles
+[Science_Technology] already have 105 articles
   candidates found: 6
-  → L7  Men Can Multitask — They Just Talk Less Doing It 
-  → L7  AI Diet Apps Count Calories Wrong — Study
-  → L7  New Flip Phone Made to Do 'as Little as Possible'
+  → L6  Human Refrigerators Keep People Cool in Japan
+  → L6  Apple Launches Rental Program for Its Products
+  → L6  AI App Helps Tokyo Singles Find Love and Marriage
 
-[Health_Lifestyle] already have 102 articles
+[Health_Lifestyle] already have 105 articles
   candidates found: 6
-  → L6  How Eating Too Much Fat and Sugar Affects Memory
-  → L8  People Now Spend 14.5% of Their Lives in Poor Health
-  → L6  Drinking Water with Meals Could Make You Eat More
+  → L6  S. Korean Life Expectancy Up 12 Years Since 1990
+  → L8  What Is the 'Placebo Effect'?
+  → L7  Watching Too Much TV May Shrink Your Brain
 
-[Culture_Society] already have 102 articles
+[Culture_Society] already have 105 articles
   candidates found: 6
-  → L5  NorCal to SoCal: A Guide to Californian Slang 
-  → L7  England Bans Deep-Fried Food from School Lunches
-  → L5  Japanese City Ends Traditional School Club System
+  → L6  From Tires to Food: The History of the Michelin Guide
+  → L6  One Side or Both? S. Korea Rethinks Escalator Rules
+  → L7  Japan Leads OECD in Reading, Math and Science
 
-[Travel_Experiences] already have 102 articles
+[Travel_Experiences] already have 105 articles
   candidates found: 6
-  → L6  Hikers Get Lost in UK Mountains Using Google Maps
-  → L7  Shanghai Named World's Best City for Shopping
-  → L7  Tourists Report Rise in Online Travel Scams
+  → L6  World's 'Most Traveled People' Share Must-Visit Places
+  → L5  Japan's 'Snow Monkey Park' to Limit Visitor Numbers
+  → L6  How to Plan a Holiday That's Better for the Planet
 
 ============================================================
 Finished. Added 15 articles. Success=True
