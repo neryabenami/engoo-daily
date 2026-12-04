@@ -1,0 +1,30 @@
+Title: Japan Airport Customs to Be 100% Digital by 2030
+Level: 7
+Date: 2026-06-24
+Fetched: 2026-12-04 04:41:22 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Japan plans to completely digitalize its airport customs system by 2030, according to _The Japan Times_. The plan is designed to make entry processes more efficient as the number of foreign visitors to the country continues to rise.
+
+The number of foreign visitors went over {{prn:40 million|forty million}} for the first time in {{prn:2025|twenty twenty-five}}, and the government has set a goal of reaching {{prn:60 million|sixty million}} visitors a year by {{prn:2030|twenty thirty}}.
+
+At the moment, everybody entering Japan has to fill out and hand in a customs declaration at the airport. This is true for both Japanese people and foreigners. Until fairly recently, this was always a paper form that was handed out on the arriving plane.
+
+But in 2021, a digital version of this form was introduced, which can be found at Visit Japan Web. The government wants this digital form to be used more widely, but paper forms are still available on many flights.
+
+By 2030, the government plans to get rid of these paper forms completely so that only digital customs forms can be used. The government believes this will make the customs process more secure and more efficient.
+
+Because the volume of air cargo is also expected to increase, there are also plans to create special inspection centers at major airports where goods that pass through customs can be properly screened without delaying deliveries.
+
+The government also says the use of AI and other advanced technology will help strengthen border security, despite possible staff shortages as the country's population continues to fall.
+
+Minister of Finance Satsuki Katayama said the new plans will be good for the economy, as they will help both people and goods pass through customs faster, while improving the border inspection process.
+
+The government says it will release the full details of its plans for the modernization of customs procedures by the end of June.

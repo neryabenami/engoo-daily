@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-04 01:00:54 UTC",
+  "started": "2026-12-04 04:41:01 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 108,
+      "existing": 111,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Step-by-Step Slides Better for Understanding — Study",
-          "level": 7,
-          "file": "Step-by-Step_Slides_Better_for_Understanding_—_Study_level7.txt"
+          "title": "The Best Ways to Politely Correct Someone",
+          "level": 4,
+          "file": "The_Best_Ways_to_Politely_Correct_Someone_level4.txt"
         },
         {
-          "title": "How to Make Time for 'Deep Work' ",
+          "title": "Accept Uncertainty for Job Satisfaction, Says Study",
           "level": 7,
-          "file": "How_to_Make_Time_for_'Deep_Work'_level7.txt"
+          "file": "Accept_Uncertainty_for_Job_Satisfaction,_Says_Study_level7.txt"
         },
         {
-          "title": "Japan's Farming Population Continues to Decline",
+          "title": "S. Korean Students Dream of Becoming Athletes",
           "level": 5,
-          "file": "Japan's_Farming_Population_Continues_to_Decline_level5.txt"
+          "file": "S._Korean_Students_Dream_of_Becoming_Athletes_level5.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 108,
+      "existing": 111,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Sony Releases Three New Versions of Its Iconic Walkman",
-          "level": 6,
-          "file": "Sony_Releases_Three_New_Versions_of_Its_Iconic_Walkman_level6.txt"
-        },
-        {
-          "title": "Why Forgetting Your Phone Might Help Your Memory",
+          "title": "Too Much AI May Harm Student Confidence — Study",
           "level": 7,
-          "file": "Why_Forgetting_Your_Phone_Might_Help_Your_Memory_level7.txt"
+          "file": "Too_Much_AI_May_Harm_Student_Confidence_—_Study_level7.txt"
         },
         {
-          "title": "74% of US Consumers Have Used AI to Shop",
+          "title": "Parents Report Losing Sleep to 'Techxiety'",
           "level": 6,
-          "file": "74%_of_US_Consumers_Have_Used_AI_to_Shop_level6.txt"
+          "file": "Parents_Report_Losing_Sleep_to_'Techxiety'_level6.txt"
+        },
+        {
+          "title": "Japan's Companies Rank Lowest for AI Satisfaction",
+          "level": 6,
+          "file": "Japan's_Companies_Rank_Lowest_for_AI_Satisfaction_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 108,
+      "existing": 111,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Commuting by Car May Be Hard on Your Heart — Study",
+          "title": "45% of Dementia Risk Could Be Prevented or Delayed",
           "level": 7,
-          "file": "Commuting_by_Car_May_Be_Hard_on_Your_Heart_—_Study_level7.txt"
+          "file": "45%_of_Dementia_Risk_Could_Be_Prevented_or_Delayed_level7.txt"
         },
         {
-          "title": "Many Young People Following Health Influencers",
-          "level": 6,
-          "file": "Many_Young_People_Following_Health_Influencers_level6.txt"
+          "title": "Cut UPFs to Prevent Heart Disease, Says Study",
+          "level": 8,
+          "file": "Cut_UPFs_to_Prevent_Heart_Disease,_Says_Study_level8.txt"
         },
         {
-          "title": "Working from Home May Increase Obesity Risk",
+          "title": "Four Easy Tricks to Help You Eat Better",
           "level": 6,
-          "file": "Working_from_Home_May_Increase_Obesity_Risk_level6.txt"
+          "file": "Four_Easy_Tricks_to_Help_You_Eat_Better_level6.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 108,
+      "existing": 111,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Americans Find the Holiday Season Exhausting — Survey",
-          "level": 5,
-          "file": "Americans_Find_the_Holiday_Season_Exhausting_—_Survey_level5.txt"
+          "title": "The Love Story of the Taj Mahal",
+          "level": 6,
+          "file": "The_Love_Story_of_the_Taj_Mahal_level6.txt"
         },
         {
-          "title": "Bad Bunny Is Spotify's Most-Streamed Artist of 2026",
+          "title": "UN Endorses Map Showing Africa's True Size",
           "level": 8,
-          "file": "Bad_Bunny_Is_Spotify's_Most-Streamed_Artist_of_2026_level8.txt"
+          "file": "UN_Endorses_Map_Showing_Africa's_True_Size_level8.txt"
         },
         {
-          "title": "The Top Signs That You're in Control of Your Life",
+          "title": "Influencers Cause Tennis Etiquette Debate at US Open ",
           "level": 7,
-          "file": "The_Top_Signs_That_You're_in_Control_of_Your_Life_level7.txt"
+          "file": "Influencers_Cause_Tennis_Etiquette_Debate_at_US_Open_level7.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 108,
+      "existing": 111,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Mount Fuji Climbing Season Opens",
+          "title": "What Are the Best Countries for Expats?",
+          "level": 6,
+          "file": "What_Are_the_Best_Countries_for_Expats_level6.txt"
+        },
+        {
+          "title": "Japan Airport Customs to Be 100% Digital by 2030",
           "level": 7,
-          "file": "Mount_Fuji_Climbing_Season_Opens_level7.txt"
+          "file": "Japan_Airport_Customs_to_Be_100%_Digital_by_2030_level7.txt"
         },
         {
-          "title": "Seoul to Offer Free Bus Rides for the Elderly",
+          "title": "New Sleeper Train Connects Tokyo to Aomori",
           "level": 5,
-          "file": "Seoul_to_Offer_Free_Bus_Rides_for_the_Elderly_level5.txt"
-        },
-        {
-          "title": "Osaka Itami Named Asia's Best Airport",
-          "level": 5,
-          "file": "Osaka_Itami_Named_Asia's_Best_Airport_level5.txt"
+          "file": "New_Sleeper_Train_Connects_Tokyo_to_Aomori_level5.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-04 01:01:18 UTC"
+  "finished": "2026-12-04 04:41:23 UTC"
 }

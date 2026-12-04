@@ -1,0 +1,30 @@
+Title: Cut UPFs to Prevent Heart Disease, Says Study
+Level: 8
+Date: 2026-07-24
+Fetched: 2026-12-04 04:41:13 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Ultra-processed foods (UPFs), like fast food, frozen meals, sugary breakfast cereals and fizzy drinks, are consumed regularly by people around the world. And in countries like the US and UK, UPFs make up over 50% of the average diet.
+
+However, UPFs are often low in vitamins, minerals and fiber while having a lot of added sugar, salt and fat. And diets that are high in UPFs have been linked to a range of chronic health problems.
+
+A study from Canada even suggests that reducing UPFs in people's diets could save thousands of lives in the country.
+
+The study, led by a research team at the University of Montreal, looked at data on the eating habits of Canadian adults in 2015, and found that UPFs made up an average of 43% of their daily diet.
+
+The researchers used previous research on the links between UPFs and heart disease to calculate the level of risk in UPF consumption, and from this they created a risk assessment model. They then looked at data on the actual incidence of heart disease across the country in 2019.
+
+Using their risk assessment model, they found that UPF consumption probably caused between 23% and 38% of all new heart disease cases and heart disease deaths in Canada.
+
+The researchers further estimated that a 20% reduction in UPF consumption would prevent {{prn:16,800|sixteen thousand eight hundred}} new cases of heart disease and 3,100 deaths in the country. And a 50% reduction in UPF consumption could prevent 45,900 new cases and 8,300 deaths.
+
+Although this study was focused on Canada, the researchers said that reducing UPFs in other high-income countries would likely produce similar results.
+
+They suggested that a number of measures could be introduced to help reduce UPF consumption, such as warning labels on food packages, the use of food taxes to raise the prices of UPFs, restrictions on marketing for UPFs, and stricter government guidelines on ingredients.

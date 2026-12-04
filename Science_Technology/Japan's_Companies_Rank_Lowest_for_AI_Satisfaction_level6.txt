@@ -1,0 +1,36 @@
+Title: Japan's Companies Rank Lowest for AI Satisfaction
+Level: 6
+Date: 2026-07-24
+Fetched: 2026-12-04 04:41:10 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Generative AI has become an important tool for many businesses around the world. But not everyone feels the same way about it.
+
+PwC Japan Group surveyed managers in six countries about their companies' use of generative AI.
+
+According to the survey, managers in the US are happiest with their results from generative AI, with 81% saying it's working as well as they expected, or even better.
+
+Three-quarters of managers in China and the UK are also happy with AI's results, as are seven in 10 managers in Germany and South Korea.
+
+But in Japan, just 56% of managers say AI is working as well as they expected or better.
+
+And while in the US, 38% of managers say AI has far exceeded their expectations, only 9% of managers in Japan say so — the lowest of all six countries.
+
+The survey included more than 3,000 managers working for companies with sales of about {{prn:$310 million|three-hundred and ten million dollars}} or more.
+
+It also found that managers in the US and the UK are most likely to say that AI has brought clear benefits for both customers and workers, with about three-quarters saying so. That falls to 69% in China, 64% in Germany, and just 56% in South Korea.
+
+But in Japan, only 40% of managers say AI has brought clear benefits — the lowest percentage in the survey.
+
+These differences in opinion could result from the ways managers in different countries are using AI.
+
+The survey found that Japanese companies mostly use AI for simple office tasks, such as writing reports and emails. They are less likely than companies in the other countries to use AI to create videos, audio or computer code.
+
+PwC's Shimpei Miyoshi also said that companies need to look at their goals and consider if using AI fits with what they want to achieve.

@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-04 01:00:54 UTC
+Engoo Daily fetch started – 2026-12-04 04:41:01 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 108 articles
+[Business_Politics] already have 111 articles
   candidates found: 6
-  → L7  Step-by-Step Slides Better for Understanding — Study
-  → L7  How to Make Time for 'Deep Work' 
-  → L5  Japan's Farming Population Continues to Decline
+  → L4  The Best Ways to Politely Correct Someone
+  → L7  Accept Uncertainty for Job Satisfaction, Says Study
+  → L5  S. Korean Students Dream of Becoming Athletes
 
-[Science_Technology] already have 108 articles
+[Science_Technology] already have 111 articles
   candidates found: 6
-  → L6  Sony Releases Three New Versions of Its Iconic Walkman
-  → L7  Why Forgetting Your Phone Might Help Your Memory
-  → L6  74% of US Consumers Have Used AI to Shop
+  → L7  Too Much AI May Harm Student Confidence — Study
+  → L6  Parents Report Losing Sleep to 'Techxiety'
+  → L6  Japan's Companies Rank Lowest for AI Satisfaction
 
-[Health_Lifestyle] already have 108 articles
+[Health_Lifestyle] already have 111 articles
   candidates found: 6
-  → L7  Commuting by Car May Be Hard on Your Heart — Study
-  → L6  Many Young People Following Health Influencers
-  → L6  Working from Home May Increase Obesity Risk
+  → L7  45% of Dementia Risk Could Be Prevented or Delayed
+  → L8  Cut UPFs to Prevent Heart Disease, Says Study
+  → L6  Four Easy Tricks to Help You Eat Better
 
-[Culture_Society] already have 108 articles
+[Culture_Society] already have 111 articles
   candidates found: 6
-  → L5  Americans Find the Holiday Season Exhausting — Survey
-  → L8  Bad Bunny Is Spotify's Most-Streamed Artist of 2026
-  → L7  The Top Signs That You're in Control of Your Life
+  → L6  The Love Story of the Taj Mahal
+  → L8  UN Endorses Map Showing Africa's True Size
+  → L7  Influencers Cause Tennis Etiquette Debate at US Open 
 
-[Travel_Experiences] already have 108 articles
+[Travel_Experiences] already have 111 articles
   candidates found: 6
-  → L7  Mount Fuji Climbing Season Opens
-  → L5  Seoul to Offer Free Bus Rides for the Elderly
-  → L5  Osaka Itami Named Asia's Best Airport
+  → L6  What Are the Best Countries for Expats?
+  → L7  Japan Airport Customs to Be 100% Digital by 2030
+  → L5  New Sleeper Train Connects Tokyo to Aomori
 
 ============================================================
 Finished. Added 15 articles. Success=True
