@@ -1,0 +1,32 @@
+Title: Step-by-Step Slides Better for Understanding — Study
+Level: 7
+Date: 2026-12-03
+Fetched: 2026-12-04 01:00:58 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Have you ever had to sit through a presentation where every slide had lines and lines of text on it — and you couldn't really follow the speaker's points?
+
+Don't worry: it's not just you that has trouble with this type of presentation, according to a new study from Japan.
+
+Two researchers from the Tokyo University of Science have found that a "cumulative presentation" method is much easier to focus on and remember than other formats.
+
+Cumulative presentation involves revealing visuals step-by-step instead of all at once. Individual visual elements are shown one by one in time with the speaker's explanation, remaining on screen as new parts are added, allowing people to see how all the pieces fit together.
+
+For example, with a series of bullet points, instead of having them all visible right away, they would appear one by one in time with the explanation.
+
+Or for a graph, the data lines might move across the chart bit by bit as the speaker explains their progress.
+
+To test the impact of this method, the researchers tracked the eye movements of 40 university students who watched a 20-minute recorded biology slideshow presented in either a cumulative or whole-slide format.
+
+The data showed that cumulative viewers looked at relevant visual items much faster, taking just 1 second on average compared to nearly 6 seconds for the whole-slide group. Cumulative viewers also focused on relevant visual items for longer, averaging 7.4 minutes compared to 5.4 minutes in the whole-slide group.
+
+Tests taken before and after the presentation showed that cumulative viewers had a significantly higher increase in understanding compared to the whole-slide group.
+
+Both groups also rated the presentation's level of difficulty similarly, suggesting that the cumulative method improved learning without making the presentation feel harder.

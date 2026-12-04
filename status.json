@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-03 02:53:36 UTC",
+  "started": "2026-12-04 01:00:54 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 105,
+      "existing": 108,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Japan's Paternity Leave Rate Topped 50% in 2025",
-          "level": 5,
-          "file": "Japan's_Paternity_Leave_Rate_Topped_50%_in_2025_level5.txt"
-        },
-        {
-          "title": "South Korean Talent Eases Japan's Labor Shortage ",
+          "title": "Step-by-Step Slides Better for Understanding — Study",
           "level": 7,
-          "file": "South_Korean_Talent_Eases_Japan's_Labor_Shortage_level7.txt"
+          "file": "Step-by-Step_Slides_Better_for_Understanding_—_Study_level7.txt"
         },
         {
-          "title": "Many Japanese Workers Consider Quitting Their Jobs",
-          "level": 6,
-          "file": "Many_Japanese_Workers_Consider_Quitting_Their_Jobs_level6.txt"
+          "title": "How to Make Time for 'Deep Work' ",
+          "level": 7,
+          "file": "How_to_Make_Time_for_'Deep_Work'_level7.txt"
+        },
+        {
+          "title": "Japan's Farming Population Continues to Decline",
+          "level": 5,
+          "file": "Japan's_Farming_Population_Continues_to_Decline_level5.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 105,
+      "existing": 108,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Human Refrigerators Keep People Cool in Japan",
+          "title": "Sony Releases Three New Versions of Its Iconic Walkman",
           "level": 6,
-          "file": "Human_Refrigerators_Keep_People_Cool_in_Japan_level6.txt"
+          "file": "Sony_Releases_Three_New_Versions_of_Its_Iconic_Walkman_level6.txt"
         },
         {
-          "title": "Apple Launches Rental Program for Its Products",
-          "level": 6,
-          "file": "Apple_Launches_Rental_Program_for_Its_Products_level6.txt"
+          "title": "Why Forgetting Your Phone Might Help Your Memory",
+          "level": 7,
+          "file": "Why_Forgetting_Your_Phone_Might_Help_Your_Memory_level7.txt"
         },
         {
-          "title": "AI App Helps Tokyo Singles Find Love and Marriage",
+          "title": "74% of US Consumers Have Used AI to Shop",
           "level": 6,
-          "file": "AI_App_Helps_Tokyo_Singles_Find_Love_and_Marriage_level6.txt"
+          "file": "74%_of_US_Consumers_Have_Used_AI_to_Shop_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 105,
+      "existing": 108,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "S. Korean Life Expectancy Up 12 Years Since 1990",
-          "level": 6,
-          "file": "S._Korean_Life_Expectancy_Up_12_Years_Since_1990_level6.txt"
-        },
-        {
-          "title": "What Is the 'Placebo Effect'?",
-          "level": 8,
-          "file": "What_Is_the_'Placebo_Effect'_level8.txt"
-        },
-        {
-          "title": "Watching Too Much TV May Shrink Your Brain",
+          "title": "Commuting by Car May Be Hard on Your Heart — Study",
           "level": 7,
-          "file": "Watching_Too_Much_TV_May_Shrink_Your_Brain_level7.txt"
+          "file": "Commuting_by_Car_May_Be_Hard_on_Your_Heart_—_Study_level7.txt"
+        },
+        {
+          "title": "Many Young People Following Health Influencers",
+          "level": 6,
+          "file": "Many_Young_People_Following_Health_Influencers_level6.txt"
+        },
+        {
+          "title": "Working from Home May Increase Obesity Risk",
+          "level": 6,
+          "file": "Working_from_Home_May_Increase_Obesity_Risk_level6.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 105,
+      "existing": 108,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "From Tires to Food: The History of the Michelin Guide",
-          "level": 6,
-          "file": "From_Tires_to_Food_The_History_of_the_Michelin_Guide_level6.txt"
+          "title": "Americans Find the Holiday Season Exhausting — Survey",
+          "level": 5,
+          "file": "Americans_Find_the_Holiday_Season_Exhausting_—_Survey_level5.txt"
         },
         {
-          "title": "One Side or Both? S. Korea Rethinks Escalator Rules",
-          "level": 6,
-          "file": "One_Side_or_Both_S._Korea_Rethinks_Escalator_Rules_level6.txt"
+          "title": "Bad Bunny Is Spotify's Most-Streamed Artist of 2026",
+          "level": 8,
+          "file": "Bad_Bunny_Is_Spotify's_Most-Streamed_Artist_of_2026_level8.txt"
         },
         {
-          "title": "Japan Leads OECD in Reading, Math and Science",
+          "title": "The Top Signs That You're in Control of Your Life",
           "level": 7,
-          "file": "Japan_Leads_OECD_in_Reading,_Math_and_Science_level7.txt"
+          "file": "The_Top_Signs_That_You're_in_Control_of_Your_Life_level7.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 105,
+      "existing": 108,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "World's 'Most Traveled People' Share Must-Visit Places",
-          "level": 6,
-          "file": "World's_'Most_Traveled_People'_Share_Must-Visit_Places_level6.txt"
+          "title": "Mount Fuji Climbing Season Opens",
+          "level": 7,
+          "file": "Mount_Fuji_Climbing_Season_Opens_level7.txt"
         },
         {
-          "title": "Japan's 'Snow Monkey Park' to Limit Visitor Numbers",
+          "title": "Seoul to Offer Free Bus Rides for the Elderly",
           "level": 5,
-          "file": "Japan's_'Snow_Monkey_Park'_to_Limit_Visitor_Numbers_level5.txt"
+          "file": "Seoul_to_Offer_Free_Bus_Rides_for_the_Elderly_level5.txt"
         },
         {
-          "title": "How to Plan a Holiday That's Better for the Planet",
-          "level": 6,
-          "file": "How_to_Plan_a_Holiday_That's_Better_for_the_Planet_level6.txt"
+          "title": "Osaka Itami Named Asia's Best Airport",
+          "level": 5,
+          "file": "Osaka_Itami_Named_Asia's_Best_Airport_level5.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-03 02:53:56 UTC"
+  "finished": "2026-12-04 01:01:18 UTC"
 }

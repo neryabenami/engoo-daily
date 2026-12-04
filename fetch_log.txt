@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-03 02:53:36 UTC
+Engoo Daily fetch started – 2026-12-04 01:00:54 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 105 articles
+[Business_Politics] already have 108 articles
   candidates found: 6
-  → L5  Japan's Paternity Leave Rate Topped 50% in 2025
-  → L7  South Korean Talent Eases Japan's Labor Shortage 
-  → L6  Many Japanese Workers Consider Quitting Their Jobs
+  → L7  Step-by-Step Slides Better for Understanding — Study
+  → L7  How to Make Time for 'Deep Work' 
+  → L5  Japan's Farming Population Continues to Decline
 
-[Science_Technology] already have 105 articles
+[Science_Technology] already have 108 articles
   candidates found: 6
-  → L6  Human Refrigerators Keep People Cool in Japan
-  → L6  Apple Launches Rental Program for Its Products
-  → L6  AI App Helps Tokyo Singles Find Love and Marriage
+  → L6  Sony Releases Three New Versions of Its Iconic Walkman
+  → L7  Why Forgetting Your Phone Might Help Your Memory
+  → L6  74% of US Consumers Have Used AI to Shop
 
-[Health_Lifestyle] already have 105 articles
+[Health_Lifestyle] already have 108 articles
   candidates found: 6
-  → L6  S. Korean Life Expectancy Up 12 Years Since 1990
-  → L8  What Is the 'Placebo Effect'?
-  → L7  Watching Too Much TV May Shrink Your Brain
+  → L7  Commuting by Car May Be Hard on Your Heart — Study
+  → L6  Many Young People Following Health Influencers
+  → L6  Working from Home May Increase Obesity Risk
 
-[Culture_Society] already have 105 articles
+[Culture_Society] already have 108 articles
   candidates found: 6
-  → L6  From Tires to Food: The History of the Michelin Guide
-  → L6  One Side or Both? S. Korea Rethinks Escalator Rules
-  → L7  Japan Leads OECD in Reading, Math and Science
+  → L5  Americans Find the Holiday Season Exhausting — Survey
+  → L8  Bad Bunny Is Spotify's Most-Streamed Artist of 2026
+  → L7  The Top Signs That You're in Control of Your Life
 
-[Travel_Experiences] already have 105 articles
+[Travel_Experiences] already have 108 articles
   candidates found: 6
-  → L6  World's 'Most Traveled People' Share Must-Visit Places
-  → L5  Japan's 'Snow Monkey Park' to Limit Visitor Numbers
-  → L6  How to Plan a Holiday That's Better for the Planet
+  → L7  Mount Fuji Climbing Season Opens
+  → L5  Seoul to Offer Free Bus Rides for the Elderly
+  → L5  Osaka Itami Named Asia's Best Airport
 
 ============================================================
 Finished. Added 15 articles. Success=True

@@ -1,0 +1,38 @@
+Title: Working from Home May Increase Obesity Risk
+Level: 6
+Date: 2026-07-25
+Fetched: 2026-12-04 01:01:08 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Working from home could increase our risk of obesity, according to a new study.
+
+Remote work has become more common in many countries in recent years, especially since the coronavirus pandemic.
+
+But the new study, written by Opoku Adabor, a researcher in Melbourne, Australia, found that working from home could lead to an increase in body mass index (BMI) over time.
+
+He used data that looked at the work habits and health of around 17,000 Australians over a 15-year period until {{prn:2021|twenty twenty-one}}.
+
+Adabor compared the number of hours that people worked from home with their BMI, a measurement that uses height and weight to estimate body fat.
+
+By 2021, people worked an average of 20.6 hours per week from home. The study found that every extra hour people worked from home each week was associated with an increase in BMI.
+
+This increase was equivalent to {{prn:170|one hundred and seventy}} to {{prn:210|two hundred and ten}} grams for a typical woman, and {{prn:200|two hundred}} to {{prn:250|two hundred and fifty}} grams for a man.
+
+Each additional hour people worked at home increased the likelihood of obesity by between 7.5% and 9.1%.
+
+There are a number of possible reasons for this, Adabor said.
+
+A major one is that it's a lot harder to control poor eating habits at home compared to the office.
+
+Easy access to the kitchen when working from home can often mean more frequent snacking, or eating out of boredom, Adabor said.
+
+People working from home may also move less because they don't have to commute.
+
+The study said it's a good idea for remote workers to plan their meal times, and to avoid having high-calorie snacks in their homes. They should also find time to get out for a walk or take short breaks for physical activity.
