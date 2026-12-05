@@ -1,0 +1,32 @@
+Title: Monitoring Employees Doesn't Improve Performance
+Level: 7
+Date: 2026-07-26
+Fetched: 2026-12-05 12:25:30 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+More than 200 years ago, English philosopher Jeremy Bentham came up with the idea of the "panopticon" — a prison where people could be monitored at any time. The idea was simple: if people believed they were being watched, they might change the way they behaved.
+
+Although the panopticon wasn't designed for workplaces, a similar idea has become more common among modern companies in recent years.
+
+As more people work from home or in hybrid roles, many companies have started using software to track how employees spend their working day. These tools can record activity in web browsers, messaging apps and other workplace software.
+
+Companies say this information can help them understand workloads, improve staffing and manage team performance.
+
+However, researchers say tracking employees doesn't always lead to better performance. This is because the software can measure activity, but not the quality of someone's work.
+
+For example, an employee who appears to have little digital activity may actually be thinking about how to solve a difficult problem, or may be helping a colleague. At the same time, someone who appears busy all day may not be doing anything especially important or valuable.
+
+Many jobs also depend on creativity, judgment and problem-solving. But these skills are difficult to measure with digital records. As a result, companies may end up measuring what's easiest to count instead of what matters most.
+
+In fact, a 2022 review of 94 studies involving more than 23,000 people found no link between electronic monitoring and better performance. Workplace monitoring has also been linked to higher levels of stress and lower levels of job satisfaction and trust.
+
+Experts say that, before employers introduce monitoring software, they should first figure out the problem they're trying to solve. In some cases, performance issues may actually be caused by heavy workloads, limited resources or poorly designed systems.
+
+If that's the case, monitoring employees' online activity may do little to improve performance.

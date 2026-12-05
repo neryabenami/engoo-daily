@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-05 01:00:32 UTC
+Engoo Daily fetch started – 2026-12-05 12:25:27 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 114 articles
-  candidates found: 6
-  → L8  Number of Billionaires Passes 3,000 for First Time
-  → L7  Hong Kong Companies Investing in AI Skills Training
-  → L4  What Makes Japanese Customer Service Unique
+[Business_Politics] already have 117 articles
+  candidates found: 3
+  → L7  Monitoring Employees Doesn't Improve Performance
+  → L8  Women Less Likely to Use a Job Offer to Negotiate a Raise
+  → L6  Japanese Workers Pay Services to Ask for Leave
 
-[Science_Technology] already have 114 articles
-  candidates found: 6
-  → L8  OpenAI Agent Hacks Startup On Its Own 
-  → L7  Why Air Conditioning Isn't Enough to Adapt to High Heat 
-  → L6  Speeding Costs More, Saves Just 54 Seconds — Study
+[Science_Technology] already have 117 articles
+  candidates found: 3
+  → L5  Sharks Are Smarter — and Friendlier — Than You Think
+  → L7  Multilingualism May Slow Brain Aging by 13 Years
+  → L4  Many Americans Judge People by Their Phone Wallpaper
 
-[Health_Lifestyle] already have 114 articles
-  candidates found: 6
-  → L7  Just 80 Minutes Less Sleep Could Cause Weight Gain
-  → L7  Fast Walkers See Slower Cognitive Decline
-  → L6  Many Young Americans Don't Visit the Doctor
+[Health_Lifestyle] already have 117 articles
+  candidates found: 3
+  → L6  Study Links Sunlight Exposure to Better Sleep
+  → L8  Why Do We Get Grumpy in Hot Weather?
+  → L6  England to Reward People for Going for a Walk
 
-[Culture_Society] already have 114 articles
-  candidates found: 6
-  → L6  Japan's Top Buzzwords of 2026 Announced
-  → L7  British Public Names Fish and Chips as National Dish
-  → L6  Should Young Children Spend More Time at School?
+[Culture_Society] already have 117 articles
+  candidates found: 4
+  → L6  Museums in Japan Host 'Plushie Sleepovers'
+  → L7  Choice Is the Key to Life Satisfaction — Study 
+  → L6  Japan's Births Increase for First Time in 11 Years
 
-[Travel_Experiences] already have 114 articles
-  candidates found: 6
-  → L6  Winter City Breaks on the Rise Among UK Travelers
-  → L6  'Save A Life, Not A Bag,' Says Air Travel Campaign
-  → L6  Tour Company Shares Top Cities for Solo Travel
+[Travel_Experiences] already have 117 articles
+  candidates found: 3
+  → L6  The World's Best Food Cities in 2026
+  → L5  Train Discounts for Tourists Upsets Locals in Japan
+  → L7  Beach Umbrella Ban Sparks Outrage in Italy
 
 ============================================================
 Finished. Added 15 articles. Success=True
