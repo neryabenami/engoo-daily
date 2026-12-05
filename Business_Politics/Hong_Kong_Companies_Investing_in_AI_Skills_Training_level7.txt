@@ -1,0 +1,34 @@
+Title: Hong Kong Companies Investing in AI Skills Training
+Level: 7
+Date: 2026-07-30
+Fetched: 2026-12-05 01:00:36 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 5 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Businesses in Hong Kong are spending more time training employees in order to build their AI skills — but they're also focusing on soft skills.
+
+A survey by the Hong Kong Institute of Human Resource Management found that average annual training hours per employee rose to {{prn:19.4|nineteen point four}} in 2025, up from {{prn:18.1|eighteen point one}} hours per year in 2024.
+
+This is also the largest amount of time businesses spent training employees since {{prn:2011|twenty eleven}}, when the average was {{prn:19.9|nineteen point nine}} hours.
+
+The results are based on data from {{prn:127|one hundred and twenty seven}} companies with a shared total of over {{prn:80,000|eighty thousand}} full-time employees. Much of the increase in training time is linked with companies building their employees' AI capabilities.
+
+AI tools are becoming a larger part of work life in Hong Kong, as {{prn:82%|eighty two percent}} of companies said they let their staff use them at work, compared with {{prn:73%|seventy three percent}} in {{prn:2024|twenty twenty-four}}.
+
+Chester Tsang from the Hong Kong Institute of Human Resource Management said, "Companies are no longer passively responding to AI — they are beginning to actively lead AI-driven change."
+
+Tsang added that Hong Kong has seen a continuous rise in training hours, but that what businesses are prioritizing is changing.
+
+As well as AI, the survey found that training in soft skills was still very important. Which of these skills were prioritized depended on employees' position within a company.
+
+For example, {{prn:51%|fifty one percent}} of survey participants in senior management roles said change management was an important area of training. Half said strategic thinking skills were a priority and {{prn:44%|forty four percent}} named business innovation as one.
+
+Middle management staff were more focused on team-building skills. For {{prn:44%|forty four percent}}, coaching and performance management training was a priority, while both problem solving and interpersonal skills were named by {{prn:43%|forty three percent}}.
+
+Half of those in junior roles said developing communication skills was a priority, and customer service training was important for {{prn:43%|forty three percent}}. Health and safety training was also a priority for {{prn:43%|forty three percent}} of junior staff.

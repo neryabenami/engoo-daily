@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-04 04:41:01 UTC",
+  "started": "2026-12-05 01:00:32 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 111,
+      "existing": 114,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "The Best Ways to Politely Correct Someone",
-          "level": 4,
-          "file": "The_Best_Ways_to_Politely_Correct_Someone_level4.txt"
+          "title": "Number of Billionaires Passes 3,000 for First Time",
+          "level": 8,
+          "file": "Number_of_Billionaires_Passes_3,000_for_First_Time_level8.txt"
         },
         {
-          "title": "Accept Uncertainty for Job Satisfaction, Says Study",
+          "title": "Hong Kong Companies Investing in AI Skills Training",
           "level": 7,
-          "file": "Accept_Uncertainty_for_Job_Satisfaction,_Says_Study_level7.txt"
+          "file": "Hong_Kong_Companies_Investing_in_AI_Skills_Training_level7.txt"
         },
         {
-          "title": "S. Korean Students Dream of Becoming Athletes",
-          "level": 5,
-          "file": "S._Korean_Students_Dream_of_Becoming_Athletes_level5.txt"
+          "title": "What Makes Japanese Customer Service Unique",
+          "level": 4,
+          "file": "What_Makes_Japanese_Customer_Service_Unique_level4.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 111,
+      "existing": 114,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Too Much AI May Harm Student Confidence — Study",
+          "title": "OpenAI Agent Hacks Startup On Its Own ",
+          "level": 8,
+          "file": "OpenAI_Agent_Hacks_Startup_On_Its_Own_level8.txt"
+        },
+        {
+          "title": "Why Air Conditioning Isn't Enough to Adapt to High Heat ",
           "level": 7,
-          "file": "Too_Much_AI_May_Harm_Student_Confidence_—_Study_level7.txt"
+          "file": "Why_Air_Conditioning_Isn't_Enough_to_Adapt_to_High_Heat_level7.txt"
         },
         {
-          "title": "Parents Report Losing Sleep to 'Techxiety'",
+          "title": "Speeding Costs More, Saves Just 54 Seconds — Study",
           "level": 6,
-          "file": "Parents_Report_Losing_Sleep_to_'Techxiety'_level6.txt"
-        },
-        {
-          "title": "Japan's Companies Rank Lowest for AI Satisfaction",
-          "level": 6,
-          "file": "Japan's_Companies_Rank_Lowest_for_AI_Satisfaction_level6.txt"
+          "file": "Speeding_Costs_More,_Saves_Just_54_Seconds_—_Study_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 111,
+      "existing": 114,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "45% of Dementia Risk Could Be Prevented or Delayed",
+          "title": "Just 80 Minutes Less Sleep Could Cause Weight Gain",
           "level": 7,
-          "file": "45%_of_Dementia_Risk_Could_Be_Prevented_or_Delayed_level7.txt"
+          "file": "Just_80_Minutes_Less_Sleep_Could_Cause_Weight_Gain_level7.txt"
         },
         {
-          "title": "Cut UPFs to Prevent Heart Disease, Says Study",
-          "level": 8,
-          "file": "Cut_UPFs_to_Prevent_Heart_Disease,_Says_Study_level8.txt"
+          "title": "Fast Walkers See Slower Cognitive Decline",
+          "level": 7,
+          "file": "Fast_Walkers_See_Slower_Cognitive_Decline_level7.txt"
         },
         {
-          "title": "Four Easy Tricks to Help You Eat Better",
+          "title": "Many Young Americans Don't Visit the Doctor",
           "level": 6,
-          "file": "Four_Easy_Tricks_to_Help_You_Eat_Better_level6.txt"
+          "file": "Many_Young_Americans_Don't_Visit_the_Doctor_level6.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 111,
+      "existing": 114,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "The Love Story of the Taj Mahal",
+          "title": "Japan's Top Buzzwords of 2026 Announced",
           "level": 6,
-          "file": "The_Love_Story_of_the_Taj_Mahal_level6.txt"
+          "file": "Japan's_Top_Buzzwords_of_2026_Announced_level6.txt"
         },
         {
-          "title": "UN Endorses Map Showing Africa's True Size",
-          "level": 8,
-          "file": "UN_Endorses_Map_Showing_Africa's_True_Size_level8.txt"
-        },
-        {
-          "title": "Influencers Cause Tennis Etiquette Debate at US Open ",
+          "title": "British Public Names Fish and Chips as National Dish",
           "level": 7,
-          "file": "Influencers_Cause_Tennis_Etiquette_Debate_at_US_Open_level7.txt"
+          "file": "British_Public_Names_Fish_and_Chips_as_National_Dish_level7.txt"
+        },
+        {
+          "title": "Should Young Children Spend More Time at School?",
+          "level": 6,
+          "file": "Should_Young_Children_Spend_More_Time_at_School_level6.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 111,
+      "existing": 114,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "What Are the Best Countries for Expats?",
+          "title": "Winter City Breaks on the Rise Among UK Travelers",
           "level": 6,
-          "file": "What_Are_the_Best_Countries_for_Expats_level6.txt"
+          "file": "Winter_City_Breaks_on_the_Rise_Among_UK_Travelers_level6.txt"
         },
         {
-          "title": "Japan Airport Customs to Be 100% Digital by 2030",
-          "level": 7,
-          "file": "Japan_Airport_Customs_to_Be_100%_Digital_by_2030_level7.txt"
+          "title": "'Save A Life, Not A Bag,' Says Air Travel Campaign",
+          "level": 6,
+          "file": "'Save_A_Life,_Not_A_Bag,'_Says_Air_Travel_Campaign_level6.txt"
         },
         {
-          "title": "New Sleeper Train Connects Tokyo to Aomori",
-          "level": 5,
-          "file": "New_Sleeper_Train_Connects_Tokyo_to_Aomori_level5.txt"
+          "title": "Tour Company Shares Top Cities for Solo Travel",
+          "level": 6,
+          "file": "Tour_Company_Shares_Top_Cities_for_Solo_Travel_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-04 04:41:23 UTC"
+  "finished": "2026-12-05 01:00:55 UTC"
 }

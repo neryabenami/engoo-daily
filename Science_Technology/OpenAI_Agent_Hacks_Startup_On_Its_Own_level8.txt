@@ -1,0 +1,38 @@
+Title: OpenAI Agent Hacks Startup On Its Own 
+Level: 8
+Date: 2026-07-23
+Fetched: 2026-12-05 01:00:40 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+ChatGPT maker OpenAI said on July 21 that an agent powered by its most advanced AI models hacked into another company on its own.
+
+The company called it an "unprecedented cyber incident."
+
+Hugging Face — an online platform where developers share and build open-source AI models — said last week that it had detected an intrusion into its data processing systems. The startup said it had suspected the intrusion was caused by an AI agent acting autonomously.
+
+OpenAI confirmed that it was testing a new and highly advanced model when the agent escaped containment, reached the internet and broke into Hugging Face to meet a testing goal.
+
+The company said its AI used stolen credentials and discovered a previously unknown vulnerability to access Hugging Face servers.
+
+The AI "found ways to gain access to secret information that it could use to cheat the evaluation," OpenAI said.
+
+People close to the matter told _Bloomberg_ that an attack like this would have taken a talented hacker a few weeks. But it only took the AI a few hours.
+
+"It's quite mind-blowing that all of this happened autonomously!" Hugging Face co-founder and CEO Clément Delangue said in a statement.
+
+Delangue said the startup had worked with OpenAI to solve the problem, and that Hugging Face does not believe there was "malicious intent" on the part of OpenAI.
+
+However, Hugging Face co-founder Thomas Wolf told the _BBC_ that the incident is a "wake-up call" for the industry.
+
+Meanwhile, OpenAI said that the main lesson from this incident is that "model security and safety must keep pace with rapidly advancing capabilities."
+
+Many people around the world are worried about the cybersecurity capabilities of powerful AI models.
+
+In June, US President Donald Trump signed an order requiring tech companies to share advanced AI models with the government for security checks before releasing them to the public. The government can review the systems for up to a month before their release.

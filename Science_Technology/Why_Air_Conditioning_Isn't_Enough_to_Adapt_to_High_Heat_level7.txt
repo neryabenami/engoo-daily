@@ -1,0 +1,36 @@
+Title: Why Air Conditioning Isn't Enough to Adapt to High Heat 
+Level: 7
+Date: 2026-07-22
+Fetched: 2026-12-05 01:00:40 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+As the world becomes hotter, our cities are being hit especially hard. All their concrete holds onto heat from the sun, and they're filled with cars and other machines that release even more heat of their own.
+
+Air conditioning can help fight the heat —  but it can't be the only solution. Rather, we need building designs that include passive cooling technologies that can lower the temperature even without air conditioning.
+
+These were some of the findings of a review published in _Nature Reviews Clean Technology_.
+
+"We cannot air condition our way out of climate change," said researcher Mat Santamouris from Australia's University of New South Wales.
+
+"If every building depends entirely on mechanical cooling, we create enormous pressure on electricity systems while adding even more heat to our cities," he explained.
+
+According to the review, 10% of the world's electricity is now used for cooling, and demand is growing. Around 10 new air conditioners are sold every second — and billions of people in hot countries can't access affordable cooling.
+
+Passive cooling technologies can make buildings safer and more comfortable for everyone while reducing energy demand. In fact, passive cooling technologies could lower peak temperature in cities by up to 4.5 degrees Celsius, the review says.
+
+So, what are these technologies?
+
+They include simple things like using better ventilation to reduce heat. For example, a separate study found that angled roofs encourage much better air flow than flat roofs.
+
+The review also suggested using heat reflective and cooling materials for buildings — which can be as simple as using heat reflective paint.
+
+Buildings could also benefit from using more advanced shading systems, which might include using sensors to automatically open and close blinds based on occupancy and environmental conditions.
+
+The researchers didn't argue that air conditioners should be replaced completely, though. Instead, they said that passive cooling should be our first defense against rising temperatures, with air conditioning offering extra help when needed.

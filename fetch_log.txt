@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-04 04:41:01 UTC
+Engoo Daily fetch started – 2026-12-05 01:00:32 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 111 articles
+[Business_Politics] already have 114 articles
   candidates found: 6
-  → L4  The Best Ways to Politely Correct Someone
-  → L7  Accept Uncertainty for Job Satisfaction, Says Study
-  → L5  S. Korean Students Dream of Becoming Athletes
+  → L8  Number of Billionaires Passes 3,000 for First Time
+  → L7  Hong Kong Companies Investing in AI Skills Training
+  → L4  What Makes Japanese Customer Service Unique
 
-[Science_Technology] already have 111 articles
+[Science_Technology] already have 114 articles
   candidates found: 6
-  → L7  Too Much AI May Harm Student Confidence — Study
-  → L6  Parents Report Losing Sleep to 'Techxiety'
-  → L6  Japan's Companies Rank Lowest for AI Satisfaction
+  → L8  OpenAI Agent Hacks Startup On Its Own 
+  → L7  Why Air Conditioning Isn't Enough to Adapt to High Heat 
+  → L6  Speeding Costs More, Saves Just 54 Seconds — Study
 
-[Health_Lifestyle] already have 111 articles
+[Health_Lifestyle] already have 114 articles
   candidates found: 6
-  → L7  45% of Dementia Risk Could Be Prevented or Delayed
-  → L8  Cut UPFs to Prevent Heart Disease, Says Study
-  → L6  Four Easy Tricks to Help You Eat Better
+  → L7  Just 80 Minutes Less Sleep Could Cause Weight Gain
+  → L7  Fast Walkers See Slower Cognitive Decline
+  → L6  Many Young Americans Don't Visit the Doctor
 
-[Culture_Society] already have 111 articles
+[Culture_Society] already have 114 articles
   candidates found: 6
-  → L6  The Love Story of the Taj Mahal
-  → L8  UN Endorses Map Showing Africa's True Size
-  → L7  Influencers Cause Tennis Etiquette Debate at US Open 
+  → L6  Japan's Top Buzzwords of 2026 Announced
+  → L7  British Public Names Fish and Chips as National Dish
+  → L6  Should Young Children Spend More Time at School?
 
-[Travel_Experiences] already have 111 articles
+[Travel_Experiences] already have 114 articles
   candidates found: 6
-  → L6  What Are the Best Countries for Expats?
-  → L7  Japan Airport Customs to Be 100% Digital by 2030
-  → L5  New Sleeper Train Connects Tokyo to Aomori
+  → L6  Winter City Breaks on the Rise Among UK Travelers
+  → L6  'Save A Life, Not A Bag,' Says Air Travel Campaign
+  → L6  Tour Company Shares Top Cities for Solo Travel
 
 ============================================================
 Finished. Added 15 articles. Success=True
