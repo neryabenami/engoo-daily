@@ -1,0 +1,32 @@
+Title: The Brain Learns Speech via Sound, Not Mouth Movement
+Level: 7
+Date: 2026-07-12
+Fetched: 2026-12-06 12:21:39 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Learning a language takes practice — you need to read it, write it and speak it. But even just listening might be helping you more than you realize!
+
+This is because a new study has found that learning to speak a language depends more on the areas of your brain that process sound than on the parts that control your mouth when you talk. Until now, neuroscientists had generally believed the opposite.
+
+The study was done by researchers at McGill University and Yale School of Medicine, and was based on data from 60 young adults.
+
+The participants read fake short words like "dep" and "bep" while wearing headphones that let them hear themselves.
+
+However, the researchers altered the audio so the vowels sounded different, which led the participants to change the way they read the words until they sounded "right" through the headphones. As a result, their brains "learned" to say these vowels in a new way when they read the fake words.
+
+The researchers then used magnets to disrupt the activity in different parts of the participants' brains — either in the parts connected to listening, or in the parts connected to controlling their mouths to make sounds.
+
+The next day, the participants were tested on which newly learned vowel sounds they could still get to sound "correct" through the headphones.
+
+The researchers found that disrupting the parts of the brain associated with listening made those participants struggle more to produce the new vowel sounds. However, disrupting the parts of the brain linked with controlling the mouth had no effect.
+
+This suggests that, when our brain is learning to make sounds, our brain's memory of the movement of the mouth may not actually matter — but our listening does.
+
+It has been suggested that these results could help with designing better technologies for helping people speak a new language, or helping people regain their ability to speak after brain injuries.

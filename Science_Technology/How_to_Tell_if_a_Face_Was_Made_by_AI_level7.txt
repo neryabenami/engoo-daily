@@ -1,0 +1,32 @@
+Title: How to Tell if a Face Was Made by AI
+Level: 7
+Date: 2026-07-11
+Fetched: 2026-12-06 12:21:40 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Have you ever looked at a picture of a face and thought, "Something doesn't look right"? The face looks almost human, but something still feels wrong.
+
+This strange, unsettling feeling is called the "uncanny valley." People often experience it when they see robots or computer-generated faces that look very realistic, but still have small details that seem wrong.
+
+A few years ago, AI-generated faces often caused this feeling because they had obvious mistakes, such as skin that looked too smooth, eyes that didn't look quite right, or even an extra ear or two.
+
+However, AI technology has improved quickly, and many AI-generated faces now look so realistic that they're much more difficult to tell apart from real ones. This makes it easier to fool people into thinking, for example, that a famous person said something they never really said — or that a politician did something that they never actually did.
+
+Researchers at the Australian National University wanted to find a better way to help people spot AI-generated faces. But instead of teaching people to look for small mistakes, they trained them to look at the whole face.
+
+The researchers found that faces made using AI tend to be more symmetrical, more balanced, and more attractive than average real faces.
+
+However, they are also often less expressive and memorable, and look more similar to other AI-generated faces.
+
+Participants learned to look for these features instead of searching for small mistakes. And even after a short training session, they became much better at spotting AI-generated faces. In fact, their ability to identify AI-generated faces almost doubled!
+
+The researchers say AI technology is improving very quickly, so old ways of spotting AI-generated faces may no longer work. Instead of looking for mistakes, people will now have more success by looking for faces that seem a little "too" perfect or "too" average.
+
+And knowing what to look for may protect you from being fooled!

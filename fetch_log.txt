@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-06 01:00:31 UTC
+Engoo Daily fetch started – 2026-12-06 12:21:29 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 120 articles
+[Business_Politics] already have 123 articles
   candidates found: 6
-  → L7  South Korea Moves to Raise Retirement Age to 65
-  → L7  Declining Population Could Mean a Better Economy
-  → L6  Nissin Releases Cold Water Instant Noodles 
+  → L7  From Practical to Fashionable: Casio's 'Cheap Watches'
+  → L6  15% of Doctors in Japan Work Beyond Overtime Limits
+  → L9  Japan Relaxes Succession Rules, but Male-Only Law Remains
 
-[Science_Technology] already have 120 articles
+[Science_Technology] already have 123 articles
   candidates found: 6
-  → L5  Human Teachers Still Better than AI at Helping You Learn
-  → L7  What's Blocking Your Wi-Fi — and How to Fix It
-  → L7  EV Batteries Lasting Longer than Expected
+  → L8  Japan's First Reusable Rocket Passes Flight Test
+  → L7  The Brain Learns Speech via Sound, Not Mouth Movement
+  → L7  How to Tell if a Face Was Made by AI
 
-[Health_Lifestyle] already have 120 articles
+[Health_Lifestyle] already have 123 articles
   candidates found: 6
-  → L5  Young Japanese Are Bringing Journaling Back
-  → L7  Scent of Chocolate Might Make Workouts Easier
-  → L7  Why Music Could Keep Your Mind Sharp in Old Age
+  → L7  Does UV Protective Clothing Really Work? 
+  → L6  Research Says Sunday Is the Best Night for Sleep
+  → L8  Human Brain May Not Be Ready for Modern Life — Study 
 
-[Culture_Society] already have 120 articles
+[Culture_Society] already have 123 articles
   candidates found: 6
-  → L7  Half of Japanese Households Unprepared for Disasters
-  → L6  Why Are New Zealanders Called Kiwis?
-  → L6  FamilyMart Introduces New Dress Code for Workers 
+  → L7  Japan Lowers Speed Limit on Residential Roads
+  → L7  Gaming Addiction Rises Among Japan's Youth
+  → L9  Beijing Restaurant Serves Food Fit for Emperors
 
-[Travel_Experiences] already have 120 articles
+[Travel_Experiences] already have 123 articles
   candidates found: 6
-  → L7  Japan's Wild Vegetables Are Making a Comeback
-  → L6  S. Korea's Jeju to Correct Mistranslated Signs
-  → L7  Rafting? Shark Diving? 'Darecations' Are Trending!
+  → L7  Finland Launches Treasure Hunt for Hidden Gold
+  → L6  Fewer Japanese Students Studying Abroad
+  → L5  The Mistakes Travelers Make When Visiting Japan
 
 ============================================================
 Finished. Added 15 articles. Success=True

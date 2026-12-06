@@ -1,0 +1,34 @@
+Title: 15% of Doctors in Japan Work Beyond Overtime Limits
+Level: 6
+Date: 2026-07-17
+Fetched: 2026-12-06 12:21:34 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Doctors work hard every day to help people stay healthy — but some doctors work so hard they might not be keeping themselves healthy.
+
+In Japan, the health ministry surveyed over {{prn:13,200|thirteen thousand two hundred}} full-time hospital doctors and found that {{prn:15%|fifteen percent}} work over the legal limit of {{prn:960 hours|nine hundred sixty hours}} of overtime per year.
+
+This percentage is actually a drop from 39.2% in 2016 and 21.2% in 2022. But it's still a lot higher than in other professions — and it's despite years of efforts to try to reduce overwork among doctors and create healthier working environments.
+
+Many studies have shown the negative impacts of overwork on a person's health and well-being.
+
+For doctors in some fields, the situation is even worse. The survey found that {{prn:20%|twenty percent}} of doctors who work in surgery, emergency, and women's reproductive health do more than {{prn:960 hours|nine hundred sixty hours}} of overtime.
+
+And in fact, some doctors are exempt from the {{prn:960-hour|nine hundred sixty-hour}} limit, which was introduced in {{prn:2024|twenty twenty-four}}.
+
+Doctors who are receiving specialized training or those working at certain hospitals are allowed to work {{prn:1,860 hours|one thousand eight hundred sixty hours}} of overtime a year.
+
+The higher limit was created to help hospitals in smaller areas, which often rely on doctors coming to them from bigger hospitals.
+
+The survey also found that university hospital doctors work an average of {{prn:52.2 hours|fifty-two point two hours}} of overtime per week, while the average at other hospitals was {{prn:44.3 hours|forty-four point three hours}} of overtime.
+
+The health ministry is now looking for ways to further reduce doctors' workloads.
+
+Ideas include giving some of their tasks to other staff, such as nurses, and using AI to make hospital work easier.

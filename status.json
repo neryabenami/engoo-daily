@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-06 01:00:31 UTC",
+  "started": "2026-12-06 12:21:29 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 120,
+      "existing": 123,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "South Korea Moves to Raise Retirement Age to 65",
+          "title": "From Practical to Fashionable: Casio's 'Cheap Watches'",
           "level": 7,
-          "file": "South_Korea_Moves_to_Raise_Retirement_Age_to_65_level7.txt"
+          "file": "From_Practical_to_Fashionable_Casio's_'Cheap_Watches'_level7.txt"
         },
         {
-          "title": "Declining Population Could Mean a Better Economy",
-          "level": 7,
-          "file": "Declining_Population_Could_Mean_a_Better_Economy_level7.txt"
-        },
-        {
-          "title": "Nissin Releases Cold Water Instant Noodles ",
+          "title": "15% of Doctors in Japan Work Beyond Overtime Limits",
           "level": 6,
-          "file": "Nissin_Releases_Cold_Water_Instant_Noodles_level6.txt"
+          "file": "15%_of_Doctors_in_Japan_Work_Beyond_Overtime_Limits_level6.txt"
+        },
+        {
+          "title": "Japan Relaxes Succession Rules, but Male-Only Law Remains",
+          "level": 9,
+          "file": "Japan_Relaxes_Succession_Rules,_but_Male-Only_Law_Remains_level9.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 120,
+      "existing": 123,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Human Teachers Still Better than AI at Helping You Learn",
-          "level": 5,
-          "file": "Human_Teachers_Still_Better_than_AI_at_Helping_You_Learn_level5.txt"
+          "title": "Japan's First Reusable Rocket Passes Flight Test",
+          "level": 8,
+          "file": "Japan's_First_Reusable_Rocket_Passes_Flight_Test_level8.txt"
         },
         {
-          "title": "What's Blocking Your Wi-Fi — and How to Fix It",
+          "title": "The Brain Learns Speech via Sound, Not Mouth Movement",
           "level": 7,
-          "file": "What's_Blocking_Your_Wi-Fi_—_and_How_to_Fix_It_level7.txt"
+          "file": "The_Brain_Learns_Speech_via_Sound,_Not_Mouth_Movement_level7.txt"
         },
         {
-          "title": "EV Batteries Lasting Longer than Expected",
+          "title": "How to Tell if a Face Was Made by AI",
           "level": 7,
-          "file": "EV_Batteries_Lasting_Longer_than_Expected_level7.txt"
+          "file": "How_to_Tell_if_a_Face_Was_Made_by_AI_level7.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 120,
+      "existing": 123,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Young Japanese Are Bringing Journaling Back",
-          "level": 5,
-          "file": "Young_Japanese_Are_Bringing_Journaling_Back_level5.txt"
+          "title": "Does UV Protective Clothing Really Work? ",
+          "level": 7,
+          "file": "Does_UV_Protective_Clothing_Really_Work_level7.txt"
         },
         {
-          "title": "Scent of Chocolate Might Make Workouts Easier",
-          "level": 7,
-          "file": "Scent_of_Chocolate_Might_Make_Workouts_Easier_level7.txt"
+          "title": "Research Says Sunday Is the Best Night for Sleep",
+          "level": 6,
+          "file": "Research_Says_Sunday_Is_the_Best_Night_for_Sleep_level6.txt"
         },
         {
-          "title": "Why Music Could Keep Your Mind Sharp in Old Age",
-          "level": 7,
-          "file": "Why_Music_Could_Keep_Your_Mind_Sharp_in_Old_Age_level7.txt"
+          "title": "Human Brain May Not Be Ready for Modern Life — Study ",
+          "level": 8,
+          "file": "Human_Brain_May_Not_Be_Ready_for_Modern_Life_—_Study_level8.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 120,
+      "existing": 123,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Half of Japanese Households Unprepared for Disasters",
+          "title": "Japan Lowers Speed Limit on Residential Roads",
           "level": 7,
-          "file": "Half_of_Japanese_Households_Unprepared_for_Disasters_level7.txt"
+          "file": "Japan_Lowers_Speed_Limit_on_Residential_Roads_level7.txt"
         },
         {
-          "title": "Why Are New Zealanders Called Kiwis?",
-          "level": 6,
-          "file": "Why_Are_New_Zealanders_Called_Kiwis_level6.txt"
+          "title": "Gaming Addiction Rises Among Japan's Youth",
+          "level": 7,
+          "file": "Gaming_Addiction_Rises_Among_Japan's_Youth_level7.txt"
         },
         {
-          "title": "FamilyMart Introduces New Dress Code for Workers ",
-          "level": 6,
-          "file": "FamilyMart_Introduces_New_Dress_Code_for_Workers_level6.txt"
+          "title": "Beijing Restaurant Serves Food Fit for Emperors",
+          "level": 9,
+          "file": "Beijing_Restaurant_Serves_Food_Fit_for_Emperors_level9.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 120,
+      "existing": 123,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Japan's Wild Vegetables Are Making a Comeback",
+          "title": "Finland Launches Treasure Hunt for Hidden Gold",
           "level": 7,
-          "file": "Japan's_Wild_Vegetables_Are_Making_a_Comeback_level7.txt"
+          "file": "Finland_Launches_Treasure_Hunt_for_Hidden_Gold_level7.txt"
         },
         {
-          "title": "S. Korea's Jeju to Correct Mistranslated Signs",
+          "title": "Fewer Japanese Students Studying Abroad",
           "level": 6,
-          "file": "S._Korea's_Jeju_to_Correct_Mistranslated_Signs_level6.txt"
+          "file": "Fewer_Japanese_Students_Studying_Abroad_level6.txt"
         },
         {
-          "title": "Rafting? Shark Diving? 'Darecations' Are Trending!",
-          "level": 7,
-          "file": "Rafting_Shark_Diving_'Darecations'_Are_Trending!_level7.txt"
+          "title": "The Mistakes Travelers Make When Visiting Japan",
+          "level": 5,
+          "file": "The_Mistakes_Travelers_Make_When_Visiting_Japan_level5.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-06 01:00:57 UTC"
+  "finished": "2026-12-06 12:21:56 UTC"
 }

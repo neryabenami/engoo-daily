@@ -1,0 +1,32 @@
+Title: Japan's First Reusable Rocket Passes Flight Test
+Level: 8
+Date: 2026-07-13
+Fetched: 2026-12-06 12:21:38 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Japan's experimental reusable rocket took off and safely landed in a first test flight on July 11. The cost-cutting technology is seen as key to competing in the global space market that is currently dominated by SpaceX.
+
+The RV-X rocket lifted off, hovered and moved horizontally before landing during its less than one-minute flight at the Japan Aerospace Exploration Agency's (JAXA's) Noshiro Testing Center in northeastern Japan.
+
+In an online briefing from the test center, Takashi Ito, JAXA's reusable rocket project manager, explained that the rocket had flown as planned, rising 11 meters and moving horizontally 16 meters while keeping its upright position before landing.
+
+JAXA is aiming to catch up with the technology that SpaceX has been using for several years to cut the launch costs of delivering payloads into space.
+
+The test flight is a step forward for Japan in achieving the technology needed to develop a lower cost successor to the country's current single-use H3 series.
+
+The H3 rocket was designed to be more cost effective than the previous H-2A series, which had a near-perfect success record, but still needs further cost cuts to compete in the global space market.
+
+The Japanese government says a stable, commercially competitive transport capability is key to the country's space program and national security.
+
+JAXA and Mitsubishi Heavy Industries have been co-developing the RV-X, which is 1.8 meters wide and 7.3 meters long.
+
+It's equipped with a more durable engine that has so far withstood 165 combustion tests, Ito said.
+
+JAXA, which is jointly developing reusable rockets with France and Germany, plans to send the RV-X rocket to a higher altitude of about 100 meters in future test flights.
