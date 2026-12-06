@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-05 12:25:27 UTC
+Engoo Daily fetch started – 2026-12-06 01:00:31 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 117 articles
-  candidates found: 3
-  → L7  Monitoring Employees Doesn't Improve Performance
-  → L8  Women Less Likely to Use a Job Offer to Negotiate a Raise
-  → L6  Japanese Workers Pay Services to Ask for Leave
+[Business_Politics] already have 120 articles
+  candidates found: 6
+  → L7  South Korea Moves to Raise Retirement Age to 65
+  → L7  Declining Population Could Mean a Better Economy
+  → L6  Nissin Releases Cold Water Instant Noodles 
 
-[Science_Technology] already have 117 articles
-  candidates found: 3
-  → L5  Sharks Are Smarter — and Friendlier — Than You Think
-  → L7  Multilingualism May Slow Brain Aging by 13 Years
-  → L4  Many Americans Judge People by Their Phone Wallpaper
+[Science_Technology] already have 120 articles
+  candidates found: 6
+  → L5  Human Teachers Still Better than AI at Helping You Learn
+  → L7  What's Blocking Your Wi-Fi — and How to Fix It
+  → L7  EV Batteries Lasting Longer than Expected
 
-[Health_Lifestyle] already have 117 articles
-  candidates found: 3
-  → L6  Study Links Sunlight Exposure to Better Sleep
-  → L8  Why Do We Get Grumpy in Hot Weather?
-  → L6  England to Reward People for Going for a Walk
+[Health_Lifestyle] already have 120 articles
+  candidates found: 6
+  → L5  Young Japanese Are Bringing Journaling Back
+  → L7  Scent of Chocolate Might Make Workouts Easier
+  → L7  Why Music Could Keep Your Mind Sharp in Old Age
 
-[Culture_Society] already have 117 articles
-  candidates found: 4
-  → L6  Museums in Japan Host 'Plushie Sleepovers'
-  → L7  Choice Is the Key to Life Satisfaction — Study 
-  → L6  Japan's Births Increase for First Time in 11 Years
+[Culture_Society] already have 120 articles
+  candidates found: 6
+  → L7  Half of Japanese Households Unprepared for Disasters
+  → L6  Why Are New Zealanders Called Kiwis?
+  → L6  FamilyMart Introduces New Dress Code for Workers 
 
-[Travel_Experiences] already have 117 articles
-  candidates found: 3
-  → L6  The World's Best Food Cities in 2026
-  → L5  Train Discounts for Tourists Upsets Locals in Japan
-  → L7  Beach Umbrella Ban Sparks Outrage in Italy
+[Travel_Experiences] already have 120 articles
+  candidates found: 6
+  → L7  Japan's Wild Vegetables Are Making a Comeback
+  → L6  S. Korea's Jeju to Correct Mistranslated Signs
+  → L7  Rafting? Shark Diving? 'Darecations' Are Trending!
 
 ============================================================
 Finished. Added 15 articles. Success=True

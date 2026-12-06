@@ -1,0 +1,34 @@
+Title: Declining Population Could Mean a Better Economy
+Level: 7
+Date: 2026-07-21
+Fetched: 2026-12-06 01:00:36 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+A lot of developed countries around the world are worried about declining birth rates and aging populations. However, population decline may actually be good for a country's economy — because it's good for innovation.
+
+A research paper led by Daron Acemoglu, winner of the 2024 Nobel Prize in Economic Sciences, found that lower birth rates are linked with higher GDP growth per working-age adult.
+
+The paper looked at 70 years of data from almost every country with a population over 1 million to see how population decline could be impacting global economies.
+
+It noted that birth rates have significantly declined around the world. The global rate has gone from {{prn:3.78|three point seventy-eight}} births per 100 people in 1950 to just {{prn:1.71|one point seventy-one}} in 2025.
+
+However, rather than weakening the economy, each percentage-point drop in a country's birth rate was linked with a 26.8% increase in GDP per worker — enough to make up for any losses to total GDP resulting from a lower population.
+
+And declining populations also seem to be good for innovation.
+
+The researchers wrote that countries with declining populations use more labor-saving technology — perhaps to make up for having a smaller labor force. And employment figures in industries where there's a lot of research and development were also found to be higher in countries with low birth rates.
+
+It's this increase in high-tech activity and innovation that may be driving higher GDP per worker in countries seeing a falling birth rate.
+
+The researchers also considered how other social changes linked with low birth rates could help the economy, though.
+
+For example, lower birth rates often allow women to work more. Fewer births also make it easier for agricultural economies to become manufacturing ones, as farming becomes less important with fewer people to feed.
+
+However, the researchers found that these could not explain increases in productivity and GDP growth — the growth could only be explained by increased investment in innovation.

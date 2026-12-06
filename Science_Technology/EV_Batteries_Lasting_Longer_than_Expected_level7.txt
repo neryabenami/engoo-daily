@@ -1,0 +1,32 @@
+Title: EV Batteries Lasting Longer than Expected
+Level: 7
+Date: 2026-07-14
+Fetched: 2026-12-06 01:00:42 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Electric vehicle (EV) batteries may be lasting longer than expected, according to new data.
+
+The US battery data company Recurrent has found that the average EV keeps 97% of its original driving range after three years of use, and 95% after five years.
+
+In fact, some EVs have no range loss over their first three years.
+
+Recurrent also found that some Ford and Hyundai EVs even saw increased range over time, as software updates allowed these cars to more accurately calculate battery use, and to use those batteries more efficiently.
+
+However, Recurrent warns that this doesn't mean those batteries aren't actually getting older. Rather, carmakers may be allowing their vehicles to use more of their battery's emergency "reserve" charge, as well as using software updates, to maintain range over time.
+
+Still, industry experts hope increasing evidence of the long-term life of EV batteries will help US sales grow in the future. Twenty-six percent of US consumers say worries about the cost of replacing a battery are stopping them from buying an EV, according to a 2024 survey from accounting and consulting company EY.
+
+America's EV uptake has been slow. According to the International Energy Agency, while 25% of new cars sold globally in 2025 were electric, that figure was below 10% in the US — and US sales data from 2026 has been even lower.
+
+Even as gas prices rise, huge tariffs are keeping cheap Chinese EVs out of reach for many Americans — so in the US, an average EV costs about $10,000 more than a similar gas-powered car. EV insurance is also more expensive, and because the batteries lose range over time, EVs are worth less used, too.
+
+Some Americans also just worry about the safety of EVs — and that they won't have anywhere to charge them.
+
+But industry experts say some of those worries are misplaced — and US consumers should have more confidence in EVs.

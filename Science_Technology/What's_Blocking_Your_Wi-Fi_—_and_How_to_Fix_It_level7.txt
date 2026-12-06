@@ -1,0 +1,36 @@
+Title: What's Blocking Your Wi-Fi — and How to Fix It
+Level: 7
+Date: 2026-07-18
+Fetched: 2026-12-06 01:00:41 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Do you ever find that your Wi-Fi isn't working — and you just can't figure out why?
+
+It can be quite annoying, especially if you're trying to watch a movie or you're in the middle of an important meeting!
+
+But knowing what's causing the problem might just help you fix it, so here are a few things to look out for.
+
+A common cause of Wi-Fi interference is your neighbors' Wi-Fi networks. Wi-Fi routers usually have a 2.4 and a 5 gigahertz radio frequency band. The 2.4 GHz waves are able to pass through walls more easily, so if you live in a dense area, you might experience interference from your neighbors' Wi-Fi on this band.
+
+Microwave ovens also use the 2.4 gigahertz frequency, so you might also get some interference when heating up some food!
+
+The solution to both problems is pretty simple: make sure your router can switch to 5 GHz — and if it can't, update it! These waves can't pass through walls as easily, so you won't have to fight your neighbors — or throw out your microwave — to get a good connection!
+
+However, other causes of interference may require you to rearrange your home interior.
+
+For example, water absorbs Wi-Fi signals, so if you have a large fish tank near your router it could weaken your connection.
+
+Mirrors can also be an issue. Just as a mirror reflects light, it can also reflect your Wi-Fi signal. Smaller mirrors are not such a problem, but a large mirror between your device and your router could cause interference.
+
+Where you keep your router is also important. Many people keep their router in a cupboard or behind the TV. But Wi-Fi works best with fewer barriers. The best place for your router is in the center of your home and in a high and open location.
+
+Even if you do that, thick concrete walls between rooms could still weaken your connection.
+
+If that's the case, consider using either a Wi-Fi extender or a mesh network to get Wi-Fi to every corner of your home.
