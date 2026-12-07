@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-06 12:21:29 UTC
+Engoo Daily fetch started – 2026-12-07 01:00:34 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 123 articles
+[Business_Politics] already have 126 articles
   candidates found: 6
-  → L7  From Practical to Fashionable: Casio's 'Cheap Watches'
-  → L6  15% of Doctors in Japan Work Beyond Overtime Limits
-  → L9  Japan Relaxes Succession Rules, but Male-Only Law Remains
+  → L6  89% of Employers Have Rejected Candidates over AI Fears
+  → L6  Japanese City Announces Vacant Property Tax
+  → L7  Impact of Nichirei Cyberattack Hits KFC Japan
 
-[Science_Technology] already have 123 articles
+[Science_Technology] already have 126 articles
   candidates found: 6
-  → L8  Japan's First Reusable Rocket Passes Flight Test
-  → L7  The Brain Learns Speech via Sound, Not Mouth Movement
-  → L7  How to Tell if a Face Was Made by AI
+  → L6  Sony to Stop Selling PlayStation Discs from 2028
+  → L6  98% of S. Korean Parents Want Smartphone Limits
+  → L6  Fujifilm Launches New Disposable Cameras
 
-[Health_Lifestyle] already have 123 articles
+[Health_Lifestyle] already have 126 articles
   candidates found: 6
-  → L7  Does UV Protective Clothing Really Work? 
-  → L6  Research Says Sunday Is the Best Night for Sleep
-  → L8  Human Brain May Not Be Ready for Modern Life — Study 
+  → L8  Cognitive Decline Starts Later Among Newer Generations
+  → L6  Christmas Songs Could Help You Save a Life
+  → L6  Eating Eggs Linked to Lower Alzheimer's Risk
 
-[Culture_Society] already have 123 articles
+[Culture_Society] already have 126 articles
   candidates found: 6
-  → L7  Japan Lowers Speed Limit on Residential Roads
-  → L7  Gaming Addiction Rises Among Japan's Youth
-  → L9  Beijing Restaurant Serves Food Fit for Emperors
+  → L8  Study Links Personality and Number of Children
+  → L7  Japan's Shoe Etiquette Can Delay Paramedics
+  → L7  From Japan to the World: Matcha Goes Mainstream
 
-[Travel_Experiences] already have 123 articles
+[Travel_Experiences] already have 126 articles
   candidates found: 6
-  → L7  Finland Launches Treasure Hunt for Hidden Gold
-  → L6  Fewer Japanese Students Studying Abroad
-  → L5  The Mistakes Travelers Make When Visiting Japan
+  → L6  Swiss Bus Has No Destination, Just Conversation
+  → L5  Should Restaurants Have 'Adults Only' Areas?
+  → L7  Uzbekistan Tops Japan Travel Ranking
 
 ============================================================
 Finished. Added 15 articles. Success=True

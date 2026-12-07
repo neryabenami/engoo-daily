@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-06 12:21:29 UTC",
+  "started": "2026-12-07 01:00:34 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 123,
+      "existing": 126,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "From Practical to Fashionable: Casio's 'Cheap Watches'",
-          "level": 7,
-          "file": "From_Practical_to_Fashionable_Casio's_'Cheap_Watches'_level7.txt"
-        },
-        {
-          "title": "15% of Doctors in Japan Work Beyond Overtime Limits",
+          "title": "89% of Employers Have Rejected Candidates over AI Fears",
           "level": 6,
-          "file": "15%_of_Doctors_in_Japan_Work_Beyond_Overtime_Limits_level6.txt"
+          "file": "89%_of_Employers_Have_Rejected_Candidates_over_AI_Fears_level6.txt"
         },
         {
-          "title": "Japan Relaxes Succession Rules, but Male-Only Law Remains",
-          "level": 9,
-          "file": "Japan_Relaxes_Succession_Rules,_but_Male-Only_Law_Remains_level9.txt"
+          "title": "Japanese City Announces Vacant Property Tax",
+          "level": 6,
+          "file": "Japanese_City_Announces_Vacant_Property_Tax_level6.txt"
+        },
+        {
+          "title": "Impact of Nichirei Cyberattack Hits KFC Japan",
+          "level": 7,
+          "file": "Impact_of_Nichirei_Cyberattack_Hits_KFC_Japan_level7.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 123,
+      "existing": 126,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Japan's First Reusable Rocket Passes Flight Test",
-          "level": 8,
-          "file": "Japan's_First_Reusable_Rocket_Passes_Flight_Test_level8.txt"
+          "title": "Sony to Stop Selling PlayStation Discs from 2028",
+          "level": 6,
+          "file": "Sony_to_Stop_Selling_PlayStation_Discs_from_2028_level6.txt"
         },
         {
-          "title": "The Brain Learns Speech via Sound, Not Mouth Movement",
-          "level": 7,
-          "file": "The_Brain_Learns_Speech_via_Sound,_Not_Mouth_Movement_level7.txt"
+          "title": "98% of S. Korean Parents Want Smartphone Limits",
+          "level": 6,
+          "file": "98%_of_S._Korean_Parents_Want_Smartphone_Limits_level6.txt"
         },
         {
-          "title": "How to Tell if a Face Was Made by AI",
-          "level": 7,
-          "file": "How_to_Tell_if_a_Face_Was_Made_by_AI_level7.txt"
+          "title": "Fujifilm Launches New Disposable Cameras",
+          "level": 6,
+          "file": "Fujifilm_Launches_New_Disposable_Cameras_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 123,
+      "existing": 126,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Does UV Protective Clothing Really Work? ",
-          "level": 7,
-          "file": "Does_UV_Protective_Clothing_Really_Work_level7.txt"
-        },
-        {
-          "title": "Research Says Sunday Is the Best Night for Sleep",
-          "level": 6,
-          "file": "Research_Says_Sunday_Is_the_Best_Night_for_Sleep_level6.txt"
-        },
-        {
-          "title": "Human Brain May Not Be Ready for Modern Life — Study ",
+          "title": "Cognitive Decline Starts Later Among Newer Generations",
           "level": 8,
-          "file": "Human_Brain_May_Not_Be_Ready_for_Modern_Life_—_Study_level8.txt"
+          "file": "Cognitive_Decline_Starts_Later_Among_Newer_Generations_level8.txt"
+        },
+        {
+          "title": "Christmas Songs Could Help You Save a Life",
+          "level": 6,
+          "file": "Christmas_Songs_Could_Help_You_Save_a_Life_level6.txt"
+        },
+        {
+          "title": "Eating Eggs Linked to Lower Alzheimer's Risk",
+          "level": 6,
+          "file": "Eating_Eggs_Linked_to_Lower_Alzheimer's_Risk_level6.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 123,
+      "existing": 126,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Japan Lowers Speed Limit on Residential Roads",
-          "level": 7,
-          "file": "Japan_Lowers_Speed_Limit_on_Residential_Roads_level7.txt"
+          "title": "Study Links Personality and Number of Children",
+          "level": 8,
+          "file": "Study_Links_Personality_and_Number_of_Children_level8.txt"
         },
         {
-          "title": "Gaming Addiction Rises Among Japan's Youth",
+          "title": "Japan's Shoe Etiquette Can Delay Paramedics",
           "level": 7,
-          "file": "Gaming_Addiction_Rises_Among_Japan's_Youth_level7.txt"
+          "file": "Japan's_Shoe_Etiquette_Can_Delay_Paramedics_level7.txt"
         },
         {
-          "title": "Beijing Restaurant Serves Food Fit for Emperors",
-          "level": 9,
-          "file": "Beijing_Restaurant_Serves_Food_Fit_for_Emperors_level9.txt"
+          "title": "From Japan to the World: Matcha Goes Mainstream",
+          "level": 7,
+          "file": "From_Japan_to_the_World_Matcha_Goes_Mainstream_level7.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 123,
+      "existing": 126,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Finland Launches Treasure Hunt for Hidden Gold",
-          "level": 7,
-          "file": "Finland_Launches_Treasure_Hunt_for_Hidden_Gold_level7.txt"
-        },
-        {
-          "title": "Fewer Japanese Students Studying Abroad",
+          "title": "Swiss Bus Has No Destination, Just Conversation",
           "level": 6,
-          "file": "Fewer_Japanese_Students_Studying_Abroad_level6.txt"
+          "file": "Swiss_Bus_Has_No_Destination,_Just_Conversation_level6.txt"
         },
         {
-          "title": "The Mistakes Travelers Make When Visiting Japan",
+          "title": "Should Restaurants Have 'Adults Only' Areas?",
           "level": 5,
-          "file": "The_Mistakes_Travelers_Make_When_Visiting_Japan_level5.txt"
+          "file": "Should_Restaurants_Have_'Adults_Only'_Areas_level5.txt"
+        },
+        {
+          "title": "Uzbekistan Tops Japan Travel Ranking",
+          "level": 7,
+          "file": "Uzbekistan_Tops_Japan_Travel_Ranking_level7.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-06 12:21:56 UTC"
+  "finished": "2026-12-07 01:01:01 UTC"
 }
