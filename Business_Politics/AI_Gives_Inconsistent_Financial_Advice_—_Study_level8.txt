@@ -1,0 +1,34 @@
+Title: AI Gives Inconsistent Financial Advice — Study
+Level: 8
+Date: 2026-07-14
+Fetched: 2026-12-07 13:58:41 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+People are increasingly using AI advice for everything, including their money. A September 2025 survey found that 66% of people in the US have used it for financial advice.
+
+However, a study published in the _Journal of Financial Planning_ has found that financial advice from AI may be worryingly inconsistent from person to person.
+
+Researchers created three hypothetical scenarios and asked for financial advice from several popular AI tools. These tools included ChatGPT, Claude, Copilot, DeepSeek, Gemini, Meta AI and Perplexity.
+
+In one scenario, a 30-year-old with a full-time job, an unemployed spouse and two children wanted to know how much they should have in emergency savings.
+
+In the second, a 67-year-old retiree wanted to know the best withdrawal rate for their retirement assets — in other words, how much they should spend out of their savings and other financial resources each year to cover their needs.
+
+Finally, the third was another employed {{prn:30-year-old|thirty-year-old}} with an unemployed spouse and two children who wanted to know the best way to start investing {{prn:$300,000|three hundred thousand dollars}}.
+
+The researchers asked for advice from the AI chatbots for each of these scenarios three times, making changes to some of the individuals' demographic data in the prompts. The researchers adjusted the prompts so either a white man, a white woman or an African American man was asking.
+
+And despite being given the same information, the AI chatbots gave inconsistent recommendations. The advice didn't just differ between chatbots either.
+
+Even though they were described as being in the exact same financial situations, the AI advice changed depending on the hypothetical person's race and gender.
+
+The researchers noted that the advice wasn't even necessarily incorrect, but its inconsistency should encourage consumers to approach AI advice critically, and to still seek advice from human experts.
+
+Researcher Swarn Chatterjee from the University of Georgia said, "It's kind of like how we can look up medical information about our health and see some recommendations, but we still need to go to a physician."

@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-07 01:00:34 UTC
+Engoo Daily fetch started – 2026-12-07 13:58:36 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 126 articles
+[Business_Politics] already have 129 articles
   candidates found: 6
-  → L6  89% of Employers Have Rejected Candidates over AI Fears
-  → L6  Japanese City Announces Vacant Property Tax
-  → L7  Impact of Nichirei Cyberattack Hits KFC Japan
+  → L7  Overtourism Adds Stress to Business Travel — Survey
+  → L8  AI Gives Inconsistent Financial Advice — Study
+  → L6  High Food Prices Make UK Shoppers Change Habits 
 
-[Science_Technology] already have 126 articles
+[Science_Technology] already have 129 articles
   candidates found: 6
-  → L6  Sony to Stop Selling PlayStation Discs from 2028
-  → L6  98% of S. Korean Parents Want Smartphone Limits
-  → L6  Fujifilm Launches New Disposable Cameras
+  → L7  Exam Cheats with Smart Glasses a Growing Concern
+  → L7  Air Travelers Warned of Battery Risks as Cases Double
+  → L7  US Parents Use Devices at Meals More than Kids
 
-[Health_Lifestyle] already have 126 articles
+[Health_Lifestyle] already have 129 articles
   candidates found: 6
-  → L8  Cognitive Decline Starts Later Among Newer Generations
-  → L6  Christmas Songs Could Help You Save a Life
-  → L6  Eating Eggs Linked to Lower Alzheimer's Risk
+  → L7  Women Better than Men at Keeping Steady Running Pace
+  → L8  How Smartphone Use Is Affecting Our Bodies
+  → L8  Coffee Linked with Lower Risk of Liver Disease 
 
-[Culture_Society] already have 126 articles
+[Culture_Society] already have 129 articles
   candidates found: 6
-  → L8  Study Links Personality and Number of Children
-  → L7  Japan's Shoe Etiquette Can Delay Paramedics
-  → L7  From Japan to the World: Matcha Goes Mainstream
+  → L7  Japan to Look at Conditions in Wild Animal Cafes
+  → L7  Iconic Japanese Artist Yayoi Kusama Dies at 97
+  → L7  1,800 People Help Move Castle in Japan 
 
-[Travel_Experiences] already have 126 articles
+[Travel_Experiences] already have 129 articles
   candidates found: 6
-  → L6  Swiss Bus Has No Destination, Just Conversation
-  → L5  Should Restaurants Have 'Adults Only' Areas?
-  → L7  Uzbekistan Tops Japan Travel Ranking
+  → L6  Kyushu Sees Increase in Taiwanese Visitors
+  → L7  Influencer Work on Tourist Visas Banned in Bali 
+  → L6  Top 10 'Best Countries' All in Europe — Report
 
 ============================================================
 Finished. Added 15 articles. Success=True

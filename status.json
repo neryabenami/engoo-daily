@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-07 01:00:34 UTC",
+  "started": "2026-12-07 13:58:36 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 126,
+      "existing": 129,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "89% of Employers Have Rejected Candidates over AI Fears",
-          "level": 6,
-          "file": "89%_of_Employers_Have_Rejected_Candidates_over_AI_Fears_level6.txt"
-        },
-        {
-          "title": "Japanese City Announces Vacant Property Tax",
-          "level": 6,
-          "file": "Japanese_City_Announces_Vacant_Property_Tax_level6.txt"
-        },
-        {
-          "title": "Impact of Nichirei Cyberattack Hits KFC Japan",
+          "title": "Overtourism Adds Stress to Business Travel — Survey",
           "level": 7,
-          "file": "Impact_of_Nichirei_Cyberattack_Hits_KFC_Japan_level7.txt"
+          "file": "Overtourism_Adds_Stress_to_Business_Travel_—_Survey_level7.txt"
+        },
+        {
+          "title": "AI Gives Inconsistent Financial Advice — Study",
+          "level": 8,
+          "file": "AI_Gives_Inconsistent_Financial_Advice_—_Study_level8.txt"
+        },
+        {
+          "title": "High Food Prices Make UK Shoppers Change Habits ",
+          "level": 6,
+          "file": "High_Food_Prices_Make_UK_Shoppers_Change_Habits_level6.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 126,
+      "existing": 129,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Sony to Stop Selling PlayStation Discs from 2028",
-          "level": 6,
-          "file": "Sony_to_Stop_Selling_PlayStation_Discs_from_2028_level6.txt"
+          "title": "Exam Cheats with Smart Glasses a Growing Concern",
+          "level": 7,
+          "file": "Exam_Cheats_with_Smart_Glasses_a_Growing_Concern_level7.txt"
         },
         {
-          "title": "98% of S. Korean Parents Want Smartphone Limits",
-          "level": 6,
-          "file": "98%_of_S._Korean_Parents_Want_Smartphone_Limits_level6.txt"
+          "title": "Air Travelers Warned of Battery Risks as Cases Double",
+          "level": 7,
+          "file": "Air_Travelers_Warned_of_Battery_Risks_as_Cases_Double_level7.txt"
         },
         {
-          "title": "Fujifilm Launches New Disposable Cameras",
-          "level": 6,
-          "file": "Fujifilm_Launches_New_Disposable_Cameras_level6.txt"
+          "title": "US Parents Use Devices at Meals More than Kids",
+          "level": 7,
+          "file": "US_Parents_Use_Devices_at_Meals_More_than_Kids_level7.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 126,
+      "existing": 129,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Cognitive Decline Starts Later Among Newer Generations",
+          "title": "Women Better than Men at Keeping Steady Running Pace",
+          "level": 7,
+          "file": "Women_Better_than_Men_at_Keeping_Steady_Running_Pace_level7.txt"
+        },
+        {
+          "title": "How Smartphone Use Is Affecting Our Bodies",
           "level": 8,
-          "file": "Cognitive_Decline_Starts_Later_Among_Newer_Generations_level8.txt"
+          "file": "How_Smartphone_Use_Is_Affecting_Our_Bodies_level8.txt"
         },
         {
-          "title": "Christmas Songs Could Help You Save a Life",
-          "level": 6,
-          "file": "Christmas_Songs_Could_Help_You_Save_a_Life_level6.txt"
-        },
-        {
-          "title": "Eating Eggs Linked to Lower Alzheimer's Risk",
-          "level": 6,
-          "file": "Eating_Eggs_Linked_to_Lower_Alzheimer's_Risk_level6.txt"
+          "title": "Coffee Linked with Lower Risk of Liver Disease ",
+          "level": 8,
+          "file": "Coffee_Linked_with_Lower_Risk_of_Liver_Disease_level8.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 126,
+      "existing": 129,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Study Links Personality and Number of Children",
-          "level": 8,
-          "file": "Study_Links_Personality_and_Number_of_Children_level8.txt"
+          "title": "Japan to Look at Conditions in Wild Animal Cafes",
+          "level": 7,
+          "file": "Japan_to_Look_at_Conditions_in_Wild_Animal_Cafes_level7.txt"
         },
         {
-          "title": "Japan's Shoe Etiquette Can Delay Paramedics",
+          "title": "Iconic Japanese Artist Yayoi Kusama Dies at 97",
           "level": 7,
-          "file": "Japan's_Shoe_Etiquette_Can_Delay_Paramedics_level7.txt"
+          "file": "Iconic_Japanese_Artist_Yayoi_Kusama_Dies_at_97_level7.txt"
         },
         {
-          "title": "From Japan to the World: Matcha Goes Mainstream",
+          "title": "1,800 People Help Move Castle in Japan ",
           "level": 7,
-          "file": "From_Japan_to_the_World_Matcha_Goes_Mainstream_level7.txt"
+          "file": "1,800_People_Help_Move_Castle_in_Japan_level7.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 126,
+      "existing": 129,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Swiss Bus Has No Destination, Just Conversation",
+          "title": "Kyushu Sees Increase in Taiwanese Visitors",
           "level": 6,
-          "file": "Swiss_Bus_Has_No_Destination,_Just_Conversation_level6.txt"
+          "file": "Kyushu_Sees_Increase_in_Taiwanese_Visitors_level6.txt"
         },
         {
-          "title": "Should Restaurants Have 'Adults Only' Areas?",
-          "level": 5,
-          "file": "Should_Restaurants_Have_'Adults_Only'_Areas_level5.txt"
-        },
-        {
-          "title": "Uzbekistan Tops Japan Travel Ranking",
+          "title": "Influencer Work on Tourist Visas Banned in Bali ",
           "level": 7,
-          "file": "Uzbekistan_Tops_Japan_Travel_Ranking_level7.txt"
+          "file": "Influencer_Work_on_Tourist_Visas_Banned_in_Bali_level7.txt"
+        },
+        {
+          "title": "Top 10 'Best Countries' All in Europe — Report",
+          "level": 6,
+          "file": "Top_10_'Best_Countries'_All_in_Europe_—_Report_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-07 01:01:01 UTC"
+  "finished": "2026-12-07 13:59:03 UTC"
 }
