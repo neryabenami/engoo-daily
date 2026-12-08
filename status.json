@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-07 13:58:36 UTC",
+  "started": "2026-12-08 01:00:33 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 129,
+      "existing": 132,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Overtourism Adds Stress to Business Travel — Survey",
-          "level": 7,
-          "file": "Overtourism_Adds_Stress_to_Business_Travel_—_Survey_level7.txt"
-        },
-        {
-          "title": "AI Gives Inconsistent Financial Advice — Study",
+          "title": "Study Finds How Workaholics Affect Workplace Culture",
           "level": 8,
-          "file": "AI_Gives_Inconsistent_Financial_Advice_—_Study_level8.txt"
+          "file": "Study_Finds_How_Workaholics_Affect_Workplace_Culture_level8.txt"
         },
         {
-          "title": "High Food Prices Make UK Shoppers Change Habits ",
-          "level": 6,
-          "file": "High_Food_Prices_Make_UK_Shoppers_Change_Habits_level6.txt"
+          "title": "Capsule Toy Sales Reaching New Heights in Japan",
+          "level": 4,
+          "file": "Capsule_Toy_Sales_Reaching_New_Heights_in_Japan_level4.txt"
+        },
+        {
+          "title": "US Remote Work Increased in 2025",
+          "level": 5,
+          "file": "US_Remote_Work_Increased_in_2025_level5.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 129,
+      "existing": 132,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Exam Cheats with Smart Glasses a Growing Concern",
-          "level": 7,
-          "file": "Exam_Cheats_with_Smart_Glasses_a_Growing_Concern_level7.txt"
+          "title": "Kyoto Scooters Stop Automatically in No-Ride Zones",
+          "level": 6,
+          "file": "Kyoto_Scooters_Stop_Automatically_in_No-Ride_Zones_level6.txt"
         },
         {
-          "title": "Air Travelers Warned of Battery Risks as Cases Double",
+          "title": "Coffee Cup Texture May Change What You Taste",
           "level": 7,
-          "file": "Air_Travelers_Warned_of_Battery_Risks_as_Cases_Double_level7.txt"
+          "file": "Coffee_Cup_Texture_May_Change_What_You_Taste_level7.txt"
         },
         {
-          "title": "US Parents Use Devices at Meals More than Kids",
-          "level": 7,
-          "file": "US_Parents_Use_Devices_at_Meals_More_than_Kids_level7.txt"
+          "title": "Americans Are Tired of AI and Don't Trust It — Survey",
+          "level": 6,
+          "file": "Americans_Are_Tired_of_AI_and_Don't_Trust_It_—_Survey_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 129,
+      "existing": 132,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Women Better than Men at Keeping Steady Running Pace",
+          "title": "Why Climbing Is Great for the Body and Mind",
           "level": 7,
-          "file": "Women_Better_than_Men_at_Keeping_Steady_Running_Pace_level7.txt"
+          "file": "Why_Climbing_Is_Great_for_the_Body_and_Mind_level7.txt"
         },
         {
-          "title": "How Smartphone Use Is Affecting Our Bodies",
-          "level": 8,
-          "file": "How_Smartphone_Use_Is_Affecting_Our_Bodies_level8.txt"
+          "title": "Where in Japan Do People Walk the Most — And Why?",
+          "level": 6,
+          "file": "Where_in_Japan_Do_People_Walk_the_Most_—_And_Why_level6.txt"
         },
         {
-          "title": "Coffee Linked with Lower Risk of Liver Disease ",
-          "level": 8,
-          "file": "Coffee_Linked_with_Lower_Risk_of_Liver_Disease_level8.txt"
+          "title": "How to Exercise More Safely in Hot Weather",
+          "level": 7,
+          "file": "How_to_Exercise_More_Safely_in_Hot_Weather_level7.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 129,
+      "existing": 132,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Japan to Look at Conditions in Wild Animal Cafes",
-          "level": 7,
-          "file": "Japan_to_Look_at_Conditions_in_Wild_Animal_Cafes_level7.txt"
+          "title": "New Online Groups Help Strangers Pay Debts",
+          "level": 6,
+          "file": "New_Online_Groups_Help_Strangers_Pay_Debts_level6.txt"
         },
         {
-          "title": "Iconic Japanese Artist Yayoi Kusama Dies at 97",
-          "level": 7,
-          "file": "Iconic_Japanese_Artist_Yayoi_Kusama_Dies_at_97_level7.txt"
+          "title": "Italian Mayor Bans Bikes After Being Hit by One",
+          "level": 6,
+          "file": "Italian_Mayor_Bans_Bikes_After_Being_Hit_by_One_level6.txt"
         },
         {
-          "title": "1,800 People Help Move Castle in Japan ",
-          "level": 7,
-          "file": "1,800_People_Help_Move_Castle_in_Japan_level7.txt"
+          "title": "Dolly Parton, Queen of Country Music, Dies at 80",
+          "level": 9,
+          "file": "Dolly_Parton,_Queen_of_Country_Music,_Dies_at_80_level9.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 129,
+      "existing": 132,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Kyushu Sees Increase in Taiwanese Visitors",
-          "level": 6,
-          "file": "Kyushu_Sees_Increase_in_Taiwanese_Visitors_level6.txt"
-        },
-        {
-          "title": "Influencer Work on Tourist Visas Banned in Bali ",
+          "title": "Table for One: The Growing Trend of Solo Dining",
           "level": 7,
-          "file": "Influencer_Work_on_Tourist_Visas_Banned_in_Bali_level7.txt"
+          "file": "Table_for_One_The_Growing_Trend_of_Solo_Dining_level7.txt"
         },
         {
-          "title": "Top 10 'Best Countries' All in Europe — Report",
+          "title": "Finnish Airport Lets You Drop Your 'Emotional Baggage'",
           "level": 6,
-          "file": "Top_10_'Best_Countries'_All_in_Europe_—_Report_level6.txt"
+          "file": "Finnish_Airport_Lets_You_Drop_Your_'Emotional_Baggage'_level6.txt"
+        },
+        {
+          "title": "S. Korea's National Parks Offer Free Safety Equipment",
+          "level": 5,
+          "file": "S._Korea's_National_Parks_Offer_Free_Safety_Equipment_level5.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-07 13:59:03 UTC"
+  "finished": "2026-12-08 01:00:58 UTC"
 }

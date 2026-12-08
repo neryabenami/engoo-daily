@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-07 13:58:36 UTC
+Engoo Daily fetch started – 2026-12-08 01:00:33 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 129 articles
+[Business_Politics] already have 132 articles
   candidates found: 6
-  → L7  Overtourism Adds Stress to Business Travel — Survey
-  → L8  AI Gives Inconsistent Financial Advice — Study
-  → L6  High Food Prices Make UK Shoppers Change Habits 
+  → L8  Study Finds How Workaholics Affect Workplace Culture
+  → L4  Capsule Toy Sales Reaching New Heights in Japan
+  → L5  US Remote Work Increased in 2025
 
-[Science_Technology] already have 129 articles
+[Science_Technology] already have 132 articles
   candidates found: 6
-  → L7  Exam Cheats with Smart Glasses a Growing Concern
-  → L7  Air Travelers Warned of Battery Risks as Cases Double
-  → L7  US Parents Use Devices at Meals More than Kids
+  → L6  Kyoto Scooters Stop Automatically in No-Ride Zones
+  → L7  Coffee Cup Texture May Change What You Taste
+  → L6  Americans Are Tired of AI and Don't Trust It — Survey
 
-[Health_Lifestyle] already have 129 articles
+[Health_Lifestyle] already have 132 articles
   candidates found: 6
-  → L7  Women Better than Men at Keeping Steady Running Pace
-  → L8  How Smartphone Use Is Affecting Our Bodies
-  → L8  Coffee Linked with Lower Risk of Liver Disease 
+  → L7  Why Climbing Is Great for the Body and Mind
+  → L6  Where in Japan Do People Walk the Most — And Why?
+  → L7  How to Exercise More Safely in Hot Weather
 
-[Culture_Society] already have 129 articles
+[Culture_Society] already have 132 articles
   candidates found: 6
-  → L7  Japan to Look at Conditions in Wild Animal Cafes
-  → L7  Iconic Japanese Artist Yayoi Kusama Dies at 97
-  → L7  1,800 People Help Move Castle in Japan 
+  → L6  New Online Groups Help Strangers Pay Debts
+  → L6  Italian Mayor Bans Bikes After Being Hit by One
+  → L9  Dolly Parton, Queen of Country Music, Dies at 80
 
-[Travel_Experiences] already have 129 articles
+[Travel_Experiences] already have 132 articles
   candidates found: 6
-  → L6  Kyushu Sees Increase in Taiwanese Visitors
-  → L7  Influencer Work on Tourist Visas Banned in Bali 
-  → L6  Top 10 'Best Countries' All in Europe — Report
+  → L7  Table for One: The Growing Trend of Solo Dining
+  → L6  Finnish Airport Lets You Drop Your 'Emotional Baggage'
+  → L5  S. Korea's National Parks Offer Free Safety Equipment
 
 ============================================================
 Finished. Added 15 articles. Success=True
