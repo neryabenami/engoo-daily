@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-08 01:00:33 UTC
+Engoo Daily fetch started – 2026-12-08 14:46:07 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 132 articles
+[Business_Politics] already have 135 articles
   candidates found: 6
-  → L8  Study Finds How Workaholics Affect Workplace Culture
-  → L4  Capsule Toy Sales Reaching New Heights in Japan
-  → L5  US Remote Work Increased in 2025
+  → L6  Germany to Make It Harder for Workers to Call in Sick
+  → L7  Japan's First Ramen Shop Reopens in Asakusa
+  → L8  French Fast Fashion Bill Targets Shein, Temu
 
-[Science_Technology] already have 132 articles
+[Science_Technology] already have 135 articles
   candidates found: 6
-  → L6  Kyoto Scooters Stop Automatically in No-Ride Zones
-  → L7  Coffee Cup Texture May Change What You Taste
-  → L6  Americans Are Tired of AI and Don't Trust It — Survey
+  → L7  Cars Are Getting Bigger and More Dangerous
+  → L6  Why Walking and Using Your Phone Is So Dangerous
+  → L6  Snapchat Unveils $2,200 AR Smart Glasses
 
-[Health_Lifestyle] already have 132 articles
+[Health_Lifestyle] already have 135 articles
   candidates found: 6
-  → L7  Why Climbing Is Great for the Body and Mind
-  → L6  Where in Japan Do People Walk the Most — And Why?
-  → L7  How to Exercise More Safely in Hot Weather
+  → L6  Forget Detox Diets — Let the Body Detox Itself 
+  → L8  Three Fun, Tasty Ways to Get More Miso in Your Life!
+  → L5  How Children's Sleep Schedules Vary Around World
 
-[Culture_Society] already have 132 articles
+[Culture_Society] already have 135 articles
   candidates found: 6
-  → L6  New Online Groups Help Strangers Pay Debts
-  → L6  Italian Mayor Bans Bikes After Being Hit by One
-  → L9  Dolly Parton, Queen of Country Music, Dies at 80
+  → L5  Burger King Japan's All-You-Can-Eat Challenge Is Back
+  → L7  UFO News Makes More Americans Believe in Aliens
+  → L6  Seoul to Introduce 'Right to Walk in Shade'
 
-[Travel_Experiences] already have 132 articles
+[Travel_Experiences] already have 135 articles
   candidates found: 6
-  → L7  Table for One: The Growing Trend of Solo Dining
-  → L6  Finnish Airport Lets You Drop Your 'Emotional Baggage'
-  → L5  S. Korea's National Parks Offer Free Safety Equipment
+  → L6  How to Travel Last Minute for Less
+  → L5  Which European Countries Are Most Popular with Tourists?
+  → L7  Sensay: The Country Ruled by AI
 
 ============================================================
 Finished. Added 15 articles. Success=True

@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-08 01:00:33 UTC",
+  "started": "2026-12-08 14:46:07 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 132,
+      "existing": 135,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Study Finds How Workaholics Affect Workplace Culture",
+          "title": "Germany to Make It Harder for Workers to Call in Sick",
+          "level": 6,
+          "file": "Germany_to_Make_It_Harder_for_Workers_to_Call_in_Sick_level6.txt"
+        },
+        {
+          "title": "Japan's First Ramen Shop Reopens in Asakusa",
+          "level": 7,
+          "file": "Japan's_First_Ramen_Shop_Reopens_in_Asakusa_level7.txt"
+        },
+        {
+          "title": "French Fast Fashion Bill Targets Shein, Temu",
           "level": 8,
-          "file": "Study_Finds_How_Workaholics_Affect_Workplace_Culture_level8.txt"
-        },
-        {
-          "title": "Capsule Toy Sales Reaching New Heights in Japan",
-          "level": 4,
-          "file": "Capsule_Toy_Sales_Reaching_New_Heights_in_Japan_level4.txt"
-        },
-        {
-          "title": "US Remote Work Increased in 2025",
-          "level": 5,
-          "file": "US_Remote_Work_Increased_in_2025_level5.txt"
+          "file": "French_Fast_Fashion_Bill_Targets_Shein,_Temu_level8.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 132,
+      "existing": 135,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Kyoto Scooters Stop Automatically in No-Ride Zones",
-          "level": 6,
-          "file": "Kyoto_Scooters_Stop_Automatically_in_No-Ride_Zones_level6.txt"
-        },
-        {
-          "title": "Coffee Cup Texture May Change What You Taste",
+          "title": "Cars Are Getting Bigger and More Dangerous",
           "level": 7,
-          "file": "Coffee_Cup_Texture_May_Change_What_You_Taste_level7.txt"
+          "file": "Cars_Are_Getting_Bigger_and_More_Dangerous_level7.txt"
         },
         {
-          "title": "Americans Are Tired of AI and Don't Trust It — Survey",
+          "title": "Why Walking and Using Your Phone Is So Dangerous",
           "level": 6,
-          "file": "Americans_Are_Tired_of_AI_and_Don't_Trust_It_—_Survey_level6.txt"
+          "file": "Why_Walking_and_Using_Your_Phone_Is_So_Dangerous_level6.txt"
+        },
+        {
+          "title": "Snapchat Unveils $2,200 AR Smart Glasses",
+          "level": 6,
+          "file": "Snapchat_Unveils_$2,200_AR_Smart_Glasses_level6.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 132,
+      "existing": 135,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Why Climbing Is Great for the Body and Mind",
-          "level": 7,
-          "file": "Why_Climbing_Is_Great_for_the_Body_and_Mind_level7.txt"
-        },
-        {
-          "title": "Where in Japan Do People Walk the Most — And Why?",
+          "title": "Forget Detox Diets — Let the Body Detox Itself ",
           "level": 6,
-          "file": "Where_in_Japan_Do_People_Walk_the_Most_—_And_Why_level6.txt"
+          "file": "Forget_Detox_Diets_—_Let_the_Body_Detox_Itself_level6.txt"
         },
         {
-          "title": "How to Exercise More Safely in Hot Weather",
-          "level": 7,
-          "file": "How_to_Exercise_More_Safely_in_Hot_Weather_level7.txt"
+          "title": "Three Fun, Tasty Ways to Get More Miso in Your Life!",
+          "level": 8,
+          "file": "Three_Fun,_Tasty_Ways_to_Get_More_Miso_in_Your_Life!_level8.txt"
+        },
+        {
+          "title": "How Children's Sleep Schedules Vary Around World",
+          "level": 5,
+          "file": "How_Children's_Sleep_Schedules_Vary_Around_World_level5.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 132,
+      "existing": 135,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "New Online Groups Help Strangers Pay Debts",
-          "level": 6,
-          "file": "New_Online_Groups_Help_Strangers_Pay_Debts_level6.txt"
+          "title": "Burger King Japan's All-You-Can-Eat Challenge Is Back",
+          "level": 5,
+          "file": "Burger_King_Japan's_All-You-Can-Eat_Challenge_Is_Back_level5.txt"
         },
         {
-          "title": "Italian Mayor Bans Bikes After Being Hit by One",
-          "level": 6,
-          "file": "Italian_Mayor_Bans_Bikes_After_Being_Hit_by_One_level6.txt"
+          "title": "UFO News Makes More Americans Believe in Aliens",
+          "level": 7,
+          "file": "UFO_News_Makes_More_Americans_Believe_in_Aliens_level7.txt"
         },
         {
-          "title": "Dolly Parton, Queen of Country Music, Dies at 80",
-          "level": 9,
-          "file": "Dolly_Parton,_Queen_of_Country_Music,_Dies_at_80_level9.txt"
+          "title": "Seoul to Introduce 'Right to Walk in Shade'",
+          "level": 6,
+          "file": "Seoul_to_Introduce_'Right_to_Walk_in_Shade'_level6.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 132,
+      "existing": 135,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Table for One: The Growing Trend of Solo Dining",
-          "level": 7,
-          "file": "Table_for_One_The_Growing_Trend_of_Solo_Dining_level7.txt"
-        },
-        {
-          "title": "Finnish Airport Lets You Drop Your 'Emotional Baggage'",
+          "title": "How to Travel Last Minute for Less",
           "level": 6,
-          "file": "Finnish_Airport_Lets_You_Drop_Your_'Emotional_Baggage'_level6.txt"
+          "file": "How_to_Travel_Last_Minute_for_Less_level6.txt"
         },
         {
-          "title": "S. Korea's National Parks Offer Free Safety Equipment",
+          "title": "Which European Countries Are Most Popular with Tourists?",
           "level": 5,
-          "file": "S._Korea's_National_Parks_Offer_Free_Safety_Equipment_level5.txt"
+          "file": "Which_European_Countries_Are_Most_Popular_with_Tourists_level5.txt"
+        },
+        {
+          "title": "Sensay: The Country Ruled by AI",
+          "level": 7,
+          "file": "Sensay_The_Country_Ruled_by_AI_level7.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-08 01:00:58 UTC"
+  "finished": "2026-12-08 14:46:32 UTC"
 }

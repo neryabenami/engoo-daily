@@ -1,0 +1,34 @@
+Title: Snapchat Unveils $2,200 AR Smart Glasses
+Level: 6
+Date: 2026-06-27
+Fetched: 2026-12-08 14:46:17 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Snap, the company that owns the social media app Snapchat, has unveiled new smart glasses.
+
+The augmented reality (AR) glasses, called Specs, will be released later in {{prn:2026|twenty twenty-six}} at a price of just under {{prn:$2,200|two thousand two hundred dollars}}.
+
+AR lets users see digital information and graphics overlaid on the view in front of them. Users of Snap's Specs can then use their fingers to reach out and interact with the graphics.
+
+Snap's Specs can also listen to questions and display things like directions to a place you want to visit, or even show you how to do something you don't know how to do — like how to change the oil in a car you're looking at.
+
+Or, you can just use them to watch a movie!
+
+Snap said the glasses will help people work, create and have fun. It added that any place can become a workspace because you always have a computer in front of your eyes.
+
+However, the company said it hopes the glasses will help users get information while still being able to engage with the people and places around them.
+
+"Too often, we find ourselves looking down at a screen instead of looking at the people we're with," it said.
+
+The glasses have a four-hour battery, and they don't need to be connected to a phone or a computer to work. They can transition from clear lenses to sunglasses in 10 seconds, the company said.
+
+These aren't Snap's first smart glasses, though — the company released its Spectacles in {{prn:2016|twenty sixteen}}, at a price of {{prn:$129|one hundred twenty-nine dollars}}. But those underperformed, with unsold Spectacles costing the company {{prn:$40 million|forty million dollars}}, the _BBC_ reported in 2017.
+
+Snap's Specs aren't the only smart glasses on the market. The cheapest Meta smart glasses are {{prn:$299|two hundred ninety-nine dollars}}, although they don't have AR. Meanwhile, the much larger Apple Vision Pro sells for {{prn:$3,499|three thousand four hundred ninety-nine dollars}}.
