@@ -1,0 +1,30 @@
+Title: Americans Will Trade Personal Data for Discounts
+Level: 6
+Date: 2026-12-09
+Fetched: 2026-12-09 17:10:32 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Digital data is big business. Companies called data brokers collect and analyze any personal information they can get online, selling their findings to other businesses so they can better sell us things.
+
+According to Grand View Research, this industry was worth almost {{prn:$280 billion | two hundred and eighty billion dollars}} in 2024, and is expected to be worth over {{prn:$300 billion | three hundred billion dollars}} this year, likely increasing to more than {{prn:$510 billion | five hundred and ten billion dollars}} by 2033.
+
+North America leads the data brokering market, accounting for 41% of revenues in 2024. Americans, however, don't love the idea of their data being sold — but they'll still share it for the right offer.
+
+Ipsos asked 1,000 US adults their opinions on data collection, including how and when they would be comfortable giving their data to a company.
+
+It found that 72% would give their email address to subscribe to a company's email newsletter if it offered them some kind of discount. This is an increase from the 67% who said they'd do so when asked the same question last year.
+
+This year's survey also found that 63% would give their phone number to sign up for text messages from a brand if it came with discounts, up from 55% in 2025.
+
+And the feeling seems to be, if you're going to give up your data anyway, why not get a discount in return for it? Eighty-six percent of participants said they believe companies are tracking and collecting their data all the time anyway.
+
+Only a little over half — 53% — said they feel they have a good understanding of what companies do with their personal data. This is a decrease compared with 2025, when 58% said they understood.
+
+However, the survey also found that 79% believe that they don't have enough control over how companies use their data — an increase from 76% last year.

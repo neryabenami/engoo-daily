@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-09 01:00:33 UTC
+Engoo Daily fetch started – 2026-12-09 17:10:28 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 138 articles
+[Business_Politics] already have 141 articles
   candidates found: 6
-  → L7  Takaichi Named World's Most Powerful Woman
-  → L6  Japanese Workers Want 10 Hours Less Overtime
-  → L6  Are Annual Performance Reviews a Waste of Time?
+  → L6  Americans Will Trade Personal Data for Discounts
+  → L4  Work Makes It Hard to Be a Good Parent — Survey
+  → L8  Fast Replies Boost Hiring Rates for Freelancers
 
-[Science_Technology] already have 138 articles
+[Science_Technology] already have 141 articles
   candidates found: 6
-  → L6  AI Makes Direct Payments from Account in UK Test
-  → L7  Video Games Could Reduce Loneliness, Says Study
-  → L6  How We Breathe May Affect How Quickly We Remember
+  → L7  Japan's Space Agency to Recruit New Astronauts
+  → L6  Delivery Robots: Very Convenient or Big Problem?
+  → L8  European Heat Wave: France Records Hottest Day
 
-[Health_Lifestyle] already have 138 articles
+[Health_Lifestyle] already have 141 articles
   candidates found: 6
-  → L8  Why Too Much Exercise May Be Bad for Sleep
-  → L7  Why Seeing a Sunset Is Good for You
-  → L7  Feeling Lonely a Bigger Health Risk than Being Alone
+  → L5  Screen Time Top Reason Young Adults in Japan Lose Sleep
+  → L7  Your Cat Could Make Your Stress Worse — Study 
+  → L6  Five-Minute Walks: Happy Workers, No Lost Productivity
 
-[Culture_Society] already have 138 articles
+[Culture_Society] already have 141 articles
   candidates found: 6
-  → L7  6 in 10 Americans Admit to Having Financial Secrets
-  → L4  US Dogs May Be Eating Better than Their Owners
-  → L6  New Museum Celebrates the World of Jellyfish
+  → L6  Record Number of Students Missing School in Japan
+  → L6  South Korea, US Are Japan's Top Fashion Influences
+  → L6  Laptops Now More Important for Students than Books
 
-[Travel_Experiences] already have 138 articles
+[Travel_Experiences] already have 141 articles
   candidates found: 6
-  → L7  Thailand Cuts Visa-Free Stays for 93 Countries
-  → L5  Japan Will Soon Have a Pokemon-Themed Airport
-  → L7  Record 274 People Climb Everest in a Single Day
+  → L7  French Restaurant Fined for Not Serving Free Water
+  → L5  New TikTok Feature Lets Users Book Holidays in App 
+  → L5  Osaka Castle Saw Record Visitor Numbers in 2025
 
 ============================================================
 Finished. Added 15 articles. Success=True

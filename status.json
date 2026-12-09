@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-09 01:00:33 UTC",
+  "started": "2026-12-09 17:10:28 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 138,
+      "existing": 141,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Takaichi Named World's Most Powerful Woman",
-          "level": 7,
-          "file": "Takaichi_Named_World's_Most_Powerful_Woman_level7.txt"
+          "title": "Americans Will Trade Personal Data for Discounts",
+          "level": 6,
+          "file": "Americans_Will_Trade_Personal_Data_for_Discounts_level6.txt"
         },
         {
-          "title": "Japanese Workers Want 10 Hours Less Overtime",
-          "level": 6,
-          "file": "Japanese_Workers_Want_10_Hours_Less_Overtime_level6.txt"
+          "title": "Work Makes It Hard to Be a Good Parent — Survey",
+          "level": 4,
+          "file": "Work_Makes_It_Hard_to_Be_a_Good_Parent_—_Survey_level4.txt"
         },
         {
-          "title": "Are Annual Performance Reviews a Waste of Time?",
-          "level": 6,
-          "file": "Are_Annual_Performance_Reviews_a_Waste_of_Time_level6.txt"
+          "title": "Fast Replies Boost Hiring Rates for Freelancers",
+          "level": 8,
+          "file": "Fast_Replies_Boost_Hiring_Rates_for_Freelancers_level8.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 138,
+      "existing": 141,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "AI Makes Direct Payments from Account in UK Test",
-          "level": 6,
-          "file": "AI_Makes_Direct_Payments_from_Account_in_UK_Test_level6.txt"
-        },
-        {
-          "title": "Video Games Could Reduce Loneliness, Says Study",
+          "title": "Japan's Space Agency to Recruit New Astronauts",
           "level": 7,
-          "file": "Video_Games_Could_Reduce_Loneliness,_Says_Study_level7.txt"
+          "file": "Japan's_Space_Agency_to_Recruit_New_Astronauts_level7.txt"
         },
         {
-          "title": "How We Breathe May Affect How Quickly We Remember",
+          "title": "Delivery Robots: Very Convenient or Big Problem?",
           "level": 6,
-          "file": "How_We_Breathe_May_Affect_How_Quickly_We_Remember_level6.txt"
+          "file": "Delivery_Robots_Very_Convenient_or_Big_Problem_level6.txt"
+        },
+        {
+          "title": "European Heat Wave: France Records Hottest Day",
+          "level": 8,
+          "file": "European_Heat_Wave_France_Records_Hottest_Day_level8.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 138,
+      "existing": 141,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Why Too Much Exercise May Be Bad for Sleep",
-          "level": 8,
-          "file": "Why_Too_Much_Exercise_May_Be_Bad_for_Sleep_level8.txt"
+          "title": "Screen Time Top Reason Young Adults in Japan Lose Sleep",
+          "level": 5,
+          "file": "Screen_Time_Top_Reason_Young_Adults_in_Japan_Lose_Sleep_level5.txt"
         },
         {
-          "title": "Why Seeing a Sunset Is Good for You",
+          "title": "Your Cat Could Make Your Stress Worse — Study ",
           "level": 7,
-          "file": "Why_Seeing_a_Sunset_Is_Good_for_You_level7.txt"
+          "file": "Your_Cat_Could_Make_Your_Stress_Worse_—_Study_level7.txt"
         },
         {
-          "title": "Feeling Lonely a Bigger Health Risk than Being Alone",
-          "level": 7,
-          "file": "Feeling_Lonely_a_Bigger_Health_Risk_than_Being_Alone_level7.txt"
+          "title": "Five-Minute Walks: Happy Workers, No Lost Productivity",
+          "level": 6,
+          "file": "Five-Minute_Walks_Happy_Workers,_No_Lost_Productivity_level6.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 138,
+      "existing": 141,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "6 in 10 Americans Admit to Having Financial Secrets",
-          "level": 7,
-          "file": "6_in_10_Americans_Admit_to_Having_Financial_Secrets_level7.txt"
-        },
-        {
-          "title": "US Dogs May Be Eating Better than Their Owners",
-          "level": 4,
-          "file": "US_Dogs_May_Be_Eating_Better_than_Their_Owners_level4.txt"
-        },
-        {
-          "title": "New Museum Celebrates the World of Jellyfish",
+          "title": "Record Number of Students Missing School in Japan",
           "level": 6,
-          "file": "New_Museum_Celebrates_the_World_of_Jellyfish_level6.txt"
+          "file": "Record_Number_of_Students_Missing_School_in_Japan_level6.txt"
+        },
+        {
+          "title": "South Korea, US Are Japan's Top Fashion Influences",
+          "level": 6,
+          "file": "South_Korea,_US_Are_Japan's_Top_Fashion_Influences_level6.txt"
+        },
+        {
+          "title": "Laptops Now More Important for Students than Books",
+          "level": 6,
+          "file": "Laptops_Now_More_Important_for_Students_than_Books_level6.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 138,
+      "existing": 141,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Thailand Cuts Visa-Free Stays for 93 Countries",
+          "title": "French Restaurant Fined for Not Serving Free Water",
           "level": 7,
-          "file": "Thailand_Cuts_Visa-Free_Stays_for_93_Countries_level7.txt"
+          "file": "French_Restaurant_Fined_for_Not_Serving_Free_Water_level7.txt"
         },
         {
-          "title": "Japan Will Soon Have a Pokemon-Themed Airport",
+          "title": "New TikTok Feature Lets Users Book Holidays in App ",
           "level": 5,
-          "file": "Japan_Will_Soon_Have_a_Pokemon-Themed_Airport_level5.txt"
+          "file": "New_TikTok_Feature_Lets_Users_Book_Holidays_in_App_level5.txt"
         },
         {
-          "title": "Record 274 People Climb Everest in a Single Day",
-          "level": 7,
-          "file": "Record_274_People_Climb_Everest_in_a_Single_Day_level7.txt"
+          "title": "Osaka Castle Saw Record Visitor Numbers in 2025",
+          "level": 5,
+          "file": "Osaka_Castle_Saw_Record_Visitor_Numbers_in_2025_level5.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-09 01:01:01 UTC"
+  "finished": "2026-12-09 17:10:54 UTC"
 }

@@ -1,0 +1,36 @@
+Title: Fast Replies Boost Hiring Rates for Freelancers
+Level: 8
+Date: 2026-07-06
+Fetched: 2026-12-09 17:10:33 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+With freelance work, you get to be your own boss. However, it also means finding your own clients — and answering them quickly!
+
+A study published in _Management Science_ has found that fast replies can make all the difference for freelancers trying to get work.
+
+The study used data from the website Fiverr, where businesses can hire freelance workers for everything from graphic design and writing tasks to music and voiceover work.
+
+The researchers looked at almost 12 million exchanges between freelancers and prospective employers from December 2022 to December 2024.
+
+They tracked exactly how many minutes went by before freelancers answered a potential client's first message, and whether or not the conversation converted into paid work.
+
+A pattern became clear — when freelancers replied within a minute, they were far more likely to get the job. A one-hour delay was linked to a 46% lower chance of being hired. And freelancers were 90% less likely to get the job if their response took a full day.
+
+The researchers wanted to make sure this wasn't unique to Fiverr, so they did three extra experiments with 3,600 participants.
+
+First, the participants were asked to imagine emailing caterers or doctors who they were told had different review ratings. Then they were told the service provider would answer either within an hour or a day, and asked how hirable they seemed.
+
+Regardless of rating or profession, doctors and caterers who would answer in an hour were consistently considered more hirable.
+
+Next, the researchers compared one-hour waits with two-day waits for an imagined photographer. This time, the one-hour responders were seen as more hirable, as well as warmer and more competent.
+
+Finally, they compared generic freelancer responses with more personal and specific ones to see if reply tone mattered. When participants {{prn:read|red}} more personal message samples, they rated these better — but response speed was still more important.
+
+"Speed is a signal. People see a quick response as a sign that you'll be attentive to their needs in the future, not just right now," said researcher Einav Hart.
