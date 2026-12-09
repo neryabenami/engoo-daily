@@ -1,0 +1,32 @@
+Title: AI Makes Direct Payments from Account in UK Test
+Level: 6
+Date: 2026-12-08
+Fetched: 2026-12-09 01:00:43 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Many of us already use AI to help us shop by finding the best prices and suggesting things to buy. And new technology is even making it possible for AI to do more than just suggest, and actually do the shopping for us.
+
+In September, Meta introduced an AI assistant called Muse, which can buy things online through a user's bank card.
+
+And in the UK, Lloyds Bank and payment company TrueLayer are testing technology that would remove the need for a bank card, giving AI direct access to a user's bank account.
+
+Lloyds and TrueLayer recently tested this technology by ordering food from pizza chain Papa John's.
+
+During the test, the AI assistant was told who the food was for, and what kinds of things the people having it could and could not eat. The AI assistant then suggested which pizzas to buy and how many to order.
+
+After the order was agreed, the assistant asked the bank to send money directly to Papa John's.
+
+It was the first time in the UK that an AI assistant paid a shop or restaurant directly from a customer's bank account without using a bank card. What's more, the customer didn't have to share their bank account number or password with the AI assistant.
+
+And while the AI assistant had permission to make payments, there were limits on how much money it could spend on each order, and on how much it could spend each month.
+
+TrueLayer's Francesco Simoneschi said this technology could change the way we shop.
+
+However, he also said it's still important for people to stay in control and check what their AI assistants are doing.

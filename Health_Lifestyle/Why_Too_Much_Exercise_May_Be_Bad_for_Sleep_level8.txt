@@ -1,0 +1,32 @@
+Title: Why Too Much Exercise May Be Bad for Sleep
+Level: 8
+Date: 2026-12-08
+Fetched: 2026-12-09 01:00:48 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Getting regular exercise may help you sleep better — so why is it that sometimes, working really hard in the gym can still result in people being wide awake late at night?
+
+A study published in _Neuroscience_ might have the answer. It looked at the effect of intense exercise on mice, finding that it can change their brain chemistry in a way that makes it hard to switch off.
+
+Researchers first trained mice to run on a treadmill. Then the researchers had trained mice run on a treadmill that was getting faster and faster — the highest speed they achieved was used to calculate a base speed to represent "intense exercise" for mice.
+
+They then did two experiments.
+
+In the first experiment, to understand the effects of acute intense exercise, they put trained mice on treadmills to run for as long as they could at 60% of the base speed.
+
+In the second experiment, mice did intense exercise over eight weeks, to simulate overtraining in human athletes.
+
+The overtraining mice started running at 60% of the base speed for 15 minutes — but this was gradually increased to 75% of their base speed for 75 minutes. And while they had 24 hours between sessions for the first seven weeks, they ran twice a day over the eighth week.
+
+The researchers examined the brains of the mice after both experiments. They measured levels of neurotransmitters like dopamine and serotonin, which are chemicals that carry signals around the body, as well as the proteins used in their production.
+
+Both after the acute intense exercise and the eight weeks of overtraining, dopamine levels in the mice's brains were increased. Dopamine is closely linked with feeling alert, and it stayed elevated even when the animals should have been resting.
+
+In fact, in the chronically over-exercising group, dopamine levels were still high 48 hours after their last workout. If the same effect can be confirmed in humans, it may explain how overtraining can disrupt our sleep too.

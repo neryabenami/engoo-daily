@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-08 14:46:07 UTC
+Engoo Daily fetch started – 2026-12-09 01:00:33 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 135 articles
+[Business_Politics] already have 138 articles
   candidates found: 6
-  → L6  Germany to Make It Harder for Workers to Call in Sick
-  → L7  Japan's First Ramen Shop Reopens in Asakusa
-  → L8  French Fast Fashion Bill Targets Shein, Temu
+  → L7  Takaichi Named World's Most Powerful Woman
+  → L6  Japanese Workers Want 10 Hours Less Overtime
+  → L6  Are Annual Performance Reviews a Waste of Time?
 
-[Science_Technology] already have 135 articles
+[Science_Technology] already have 138 articles
   candidates found: 6
-  → L7  Cars Are Getting Bigger and More Dangerous
-  → L6  Why Walking and Using Your Phone Is So Dangerous
-  → L6  Snapchat Unveils $2,200 AR Smart Glasses
+  → L6  AI Makes Direct Payments from Account in UK Test
+  → L7  Video Games Could Reduce Loneliness, Says Study
+  → L6  How We Breathe May Affect How Quickly We Remember
 
-[Health_Lifestyle] already have 135 articles
+[Health_Lifestyle] already have 138 articles
   candidates found: 6
-  → L6  Forget Detox Diets — Let the Body Detox Itself 
-  → L8  Three Fun, Tasty Ways to Get More Miso in Your Life!
-  → L5  How Children's Sleep Schedules Vary Around World
+  → L8  Why Too Much Exercise May Be Bad for Sleep
+  → L7  Why Seeing a Sunset Is Good for You
+  → L7  Feeling Lonely a Bigger Health Risk than Being Alone
 
-[Culture_Society] already have 135 articles
+[Culture_Society] already have 138 articles
   candidates found: 6
-  → L5  Burger King Japan's All-You-Can-Eat Challenge Is Back
-  → L7  UFO News Makes More Americans Believe in Aliens
-  → L6  Seoul to Introduce 'Right to Walk in Shade'
+  → L7  6 in 10 Americans Admit to Having Financial Secrets
+  → L4  US Dogs May Be Eating Better than Their Owners
+  → L6  New Museum Celebrates the World of Jellyfish
 
-[Travel_Experiences] already have 135 articles
+[Travel_Experiences] already have 138 articles
   candidates found: 6
-  → L6  How to Travel Last Minute for Less
-  → L5  Which European Countries Are Most Popular with Tourists?
-  → L7  Sensay: The Country Ruled by AI
+  → L7  Thailand Cuts Visa-Free Stays for 93 Countries
+  → L5  Japan Will Soon Have a Pokemon-Themed Airport
+  → L7  Record 274 People Climb Everest in a Single Day
 
 ============================================================
 Finished. Added 15 articles. Success=True
