@@ -1,0 +1,32 @@
+Title: AI Could Create 19 Million Jobs by 2032 — Report
+Level: 7
+Date: 2026-12-10
+Fetched: 2026-12-10 18:43:26 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+With AI becoming a bigger part of our working lives, many people are worried about losing their jobs. But a new report suggests there may be more job opportunities in the future, not fewer.
+
+According to the World Economic Forum's (WEF) _Future of Jobs Report 2027_, around {{prn:217 million | two hundred and seventeen million}} jobs could be created by 2032, while {{prn:128 million | one hundred and twenty eight million}} could disappear. That would mean an increase of 89 million jobs in total.
+
+Published in early December, the report is based on a survey of more than {{prn:1,500 | one thousand and five hundred}} companies across 55 economies, which together employ over 24 million people.
+
+AI alone is expected to create around 19 million jobs and replace about 18 million.
+
+And while some of the fastest-growing jobs will be in technology, the biggest increases in job numbers are expected in more traditional fields. The report predicts there will be 12 million more agricultural jobs, 10 million more jobs in construction and 8 million more jobs in nursing.
+
+Meanwhile, cashiers are expected to see the biggest decrease in job numbers, with around 11 million jobs disappearing. There will also likely be fewer jobs for administrative assistants, web developers and software testers.
+
+However, even with millions of new jobs available, workers may find it difficult to move into new careers. Employers expect 40% of the main skills people need at work to change by 2032.
+
+And while knowing how to use AI will become increasingly important, human skills such as creative thinking, teamwork and curiosity will also be highly valued, the report said.
+
+According to the report, 64 out of every 100 workers will need some form of training by 2032. However, 14 out of every 100 are unlikely to receive the training they need.
+
+"Employers and governments need to widen access to training, and they need to start now, because technology is changing the labor market at unprecedented speed," Sriram Gutta of the WEF said.

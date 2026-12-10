@@ -1,0 +1,36 @@
+Title: Software Failure Disrupts Flights Across Japan
+Level: 7
+Date: 2026-12-10
+Fetched: 2026-12-10 18:43:47 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+System failures at a global airline ticketing reservation provider caused disruption at airports across Japan on Wednesday, December 9, affecting thousands of passengers.
+
+Japan Airlines ({{prn:JAL| jaal,}}) and All Nippon Airways (ANA), Japan's two biggest airlines, were among several carriers affected by the issue. By Wednesday evening, JAL alone had canceled 116 domestic flights, affecting more than 14,000 passengers.
+
+The system failure affected security checks, boarding systems and reservations. JAL reported problems at more than 50 airports across Japan, including those in Tokyo, Osaka and Fukuoka.
+
+At JAL, the problems began around 12:30 p.m., causing flight delays as airport staff had to handle some tasks manually, including check-in. The airline said its systems were restored at 4:15 p.m.
+
+Japanese television showed passengers forming long lines at Tokyo's Haneda Airport as they waited to change their flights.
+
+The problems were caused by an issue at Amadeus, a Spanish software provider that serves more than 400 airlines around the world.
+
+Amadeus said the issue was caused by "an infrastructure configuration change."
+
+"It is not a cyberincident or security breach," Amadeus said. "We apologize for any inconvenience caused."
+
+The outage also affected Hong Kong International Airport, where passengers traveling with the city's main airline, Cathay Pacific, had to check in manually. Airport officials said systems were back to normal in the afternoon.
+
+In Japan, smaller airlines, including Skymark, Air Do, Solaseed Air and Star Flyer, experienced similar disruptions.
+
+And even after the systems were restored, flights continued to be delayed or canceled. JAL and {{prn:ANA | A-N-A}} offered affected passengers the option of changing their flights or receiving refunds.
+
+This was not the first time an Amadeus system failure had affected the two airlines. A similar problem in December 2025 disrupted their ticket booking services.
