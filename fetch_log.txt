@@ -1,37 +1,37 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-09 17:10:28 UTC
+Engoo Daily fetch started – 2026-12-10 01:00:32 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 141 articles
+[Business_Politics] already have 144 articles
   candidates found: 6
-  → L6  Americans Will Trade Personal Data for Discounts
-  → L4  Work Makes It Hard to Be a Good Parent — Survey
-  → L8  Fast Replies Boost Hiring Rates for Freelancers
+  → L5  One-Third of Workers Don't Talk During the Workday
+  → L5  Prices of 2,566 Food Items to Increase in Japan in July
+  → L8  Why the Japanese Yen Is at a 40-Year Low
 
-[Science_Technology] already have 141 articles
+[Science_Technology] already have 144 articles
   candidates found: 6
-  → L7  Japan's Space Agency to Recruit New Astronauts
-  → L6  Delivery Robots: Very Convenient or Big Problem?
-  → L8  European Heat Wave: France Records Hottest Day
+  → L8  Japan to Send 30,000 Researchers Abroad
+  → L7  Kagawa Professor Turns Leftover Udon into Paper
+  → L7  Antarctica Missing France-Sized Area of Sea Ice
 
-[Health_Lifestyle] already have 141 articles
+[Health_Lifestyle] already have 144 articles
   candidates found: 6
-  → L5  Screen Time Top Reason Young Adults in Japan Lose Sleep
-  → L7  Your Cat Could Make Your Stress Worse — Study 
-  → L6  Five-Minute Walks: Happy Workers, No Lost Productivity
+  → L4  The Best Foods to Eat Before Running
+  → L8  Why Too Little Sitting May Also Be Bad for Health
+  → L7  Bananas Could Be Ruining Your Fruit Smoothie
 
-[Culture_Society] already have 141 articles
+[Culture_Society] already have 144 articles
   candidates found: 6
-  → L6  Record Number of Students Missing School in Japan
-  → L6  South Korea, US Are Japan's Top Fashion Influences
-  → L6  Laptops Now More Important for Students than Books
+  → L6  Japanese People Spend Less Time and Money on Leisure
+  → L6  Most US Families Have One Parent in Charge of Dinner
+  → L6  Country Nicknames: 'Great White North' or 'Down Under'?
 
-[Travel_Experiences] already have 141 articles
+[Travel_Experiences] already have 144 articles
   candidates found: 6
-  → L7  French Restaurant Fined for Not Serving Free Water
-  → L5  New TikTok Feature Lets Users Book Holidays in App 
-  → L5  Osaka Castle Saw Record Visitor Numbers in 2025
+  → L7  Japanese Railway Lets Fans Create Train Melodies
+  → L6  Overtourism Hits Norway's Northern Islands
+  → L6  Iwate Launches Trading Cards to Boost Tourism
 
 ============================================================
 Finished. Added 15 articles. Success=True

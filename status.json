@@ -1,119 +1,119 @@
 {
-  "started": "2026-12-09 17:10:28 UTC",
+  "started": "2026-12-10 01:00:32 UTC",
   "ok": true,
   "total_added": 15,
   "topics": {
     "Business_Politics": {
-      "existing": 141,
+      "existing": 144,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Americans Will Trade Personal Data for Discounts",
-          "level": 6,
-          "file": "Americans_Will_Trade_Personal_Data_for_Discounts_level6.txt"
+          "title": "One-Third of Workers Don't Talk During the Workday",
+          "level": 5,
+          "file": "One-Third_of_Workers_Don't_Talk_During_the_Workday_level5.txt"
         },
         {
-          "title": "Work Makes It Hard to Be a Good Parent — Survey",
-          "level": 4,
-          "file": "Work_Makes_It_Hard_to_Be_a_Good_Parent_—_Survey_level4.txt"
+          "title": "Prices of 2,566 Food Items to Increase in Japan in July",
+          "level": 5,
+          "file": "Prices_of_2,566_Food_Items_to_Increase_in_Japan_in_July_level5.txt"
         },
         {
-          "title": "Fast Replies Boost Hiring Rates for Freelancers",
+          "title": "Why the Japanese Yen Is at a 40-Year Low",
           "level": 8,
-          "file": "Fast_Replies_Boost_Hiring_Rates_for_Freelancers_level8.txt"
+          "file": "Why_the_Japanese_Yen_Is_at_a_40-Year_Low_level8.txt"
         }
       ]
     },
     "Science_Technology": {
-      "existing": 141,
+      "existing": 144,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Japan's Space Agency to Recruit New Astronauts",
-          "level": 7,
-          "file": "Japan's_Space_Agency_to_Recruit_New_Astronauts_level7.txt"
-        },
-        {
-          "title": "Delivery Robots: Very Convenient or Big Problem?",
-          "level": 6,
-          "file": "Delivery_Robots_Very_Convenient_or_Big_Problem_level6.txt"
-        },
-        {
-          "title": "European Heat Wave: France Records Hottest Day",
+          "title": "Japan to Send 30,000 Researchers Abroad",
           "level": 8,
-          "file": "European_Heat_Wave_France_Records_Hottest_Day_level8.txt"
+          "file": "Japan_to_Send_30,000_Researchers_Abroad_level8.txt"
+        },
+        {
+          "title": "Kagawa Professor Turns Leftover Udon into Paper",
+          "level": 7,
+          "file": "Kagawa_Professor_Turns_Leftover_Udon_into_Paper_level7.txt"
+        },
+        {
+          "title": "Antarctica Missing France-Sized Area of Sea Ice",
+          "level": 7,
+          "file": "Antarctica_Missing_France-Sized_Area_of_Sea_Ice_level7.txt"
         }
       ]
     },
     "Health_Lifestyle": {
-      "existing": 141,
+      "existing": 144,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Screen Time Top Reason Young Adults in Japan Lose Sleep",
-          "level": 5,
-          "file": "Screen_Time_Top_Reason_Young_Adults_in_Japan_Lose_Sleep_level5.txt"
+          "title": "The Best Foods to Eat Before Running",
+          "level": 4,
+          "file": "The_Best_Foods_to_Eat_Before_Running_level4.txt"
         },
         {
-          "title": "Your Cat Could Make Your Stress Worse — Study ",
+          "title": "Why Too Little Sitting May Also Be Bad for Health",
+          "level": 8,
+          "file": "Why_Too_Little_Sitting_May_Also_Be_Bad_for_Health_level8.txt"
+        },
+        {
+          "title": "Bananas Could Be Ruining Your Fruit Smoothie",
           "level": 7,
-          "file": "Your_Cat_Could_Make_Your_Stress_Worse_—_Study_level7.txt"
-        },
-        {
-          "title": "Five-Minute Walks: Happy Workers, No Lost Productivity",
-          "level": 6,
-          "file": "Five-Minute_Walks_Happy_Workers,_No_Lost_Productivity_level6.txt"
+          "file": "Bananas_Could_Be_Ruining_Your_Fruit_Smoothie_level7.txt"
         }
       ]
     },
     "Culture_Society": {
-      "existing": 141,
+      "existing": 144,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "Record Number of Students Missing School in Japan",
+          "title": "Japanese People Spend Less Time and Money on Leisure",
           "level": 6,
-          "file": "Record_Number_of_Students_Missing_School_in_Japan_level6.txt"
+          "file": "Japanese_People_Spend_Less_Time_and_Money_on_Leisure_level6.txt"
         },
         {
-          "title": "South Korea, US Are Japan's Top Fashion Influences",
+          "title": "Most US Families Have One Parent in Charge of Dinner",
           "level": 6,
-          "file": "South_Korea,_US_Are_Japan's_Top_Fashion_Influences_level6.txt"
+          "file": "Most_US_Families_Have_One_Parent_in_Charge_of_Dinner_level6.txt"
         },
         {
-          "title": "Laptops Now More Important for Students than Books",
+          "title": "Country Nicknames: 'Great White North' or 'Down Under'?",
           "level": 6,
-          "file": "Laptops_Now_More_Important_for_Students_than_Books_level6.txt"
+          "file": "Country_Nicknames_'Great_White_North'_or_'Down_Under'_level6.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 141,
+      "existing": 144,
       "added": 3,
       "errors": [],
       "articles": [
         {
-          "title": "French Restaurant Fined for Not Serving Free Water",
+          "title": "Japanese Railway Lets Fans Create Train Melodies",
           "level": 7,
-          "file": "French_Restaurant_Fined_for_Not_Serving_Free_Water_level7.txt"
+          "file": "Japanese_Railway_Lets_Fans_Create_Train_Melodies_level7.txt"
         },
         {
-          "title": "New TikTok Feature Lets Users Book Holidays in App ",
-          "level": 5,
-          "file": "New_TikTok_Feature_Lets_Users_Book_Holidays_in_App_level5.txt"
+          "title": "Overtourism Hits Norway's Northern Islands",
+          "level": 6,
+          "file": "Overtourism_Hits_Norway's_Northern_Islands_level6.txt"
         },
         {
-          "title": "Osaka Castle Saw Record Visitor Numbers in 2025",
-          "level": 5,
-          "file": "Osaka_Castle_Saw_Record_Visitor_Numbers_in_2025_level5.txt"
+          "title": "Iwate Launches Trading Cards to Boost Tourism",
+          "level": 6,
+          "file": "Iwate_Launches_Trading_Cards_to_Boost_Tourism_level6.txt"
         }
       ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-09 17:10:54 UTC"
+  "finished": "2026-12-10 01:00:57 UTC"
 }
