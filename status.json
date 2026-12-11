@@ -1,119 +1,45 @@
 {
-  "started": "2026-12-10 18:43:22 UTC",
+  "started": "2026-12-11 01:00:45 UTC",
   "ok": true,
-  "total_added": 15,
+  "total_added": 1,
   "topics": {
     "Business_Politics": {
-      "existing": 147,
-      "added": 3,
+      "existing": 150,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "AI Could Create 19 Million Jobs by 2032 — Report",
-          "level": 7,
-          "file": "AI_Could_Create_19_Million_Jobs_by_2032_—_Report_level7.txt"
-        },
-        {
-          "title": "Which EU Country Is the Most Expensive to Live in?",
-          "level": 7,
-          "file": "Which_EU_Country_Is_the_Most_Expensive_to_Live_in_level7.txt"
-        },
-        {
-          "title": "Most Young Adults Want a Job that Helps Others",
-          "level": 5,
-          "file": "Most_Young_Adults_Want_a_Job_that_Helps_Others_level5.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
-      "existing": 147,
-      "added": 3,
+      "existing": 150,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "The Science Behind Why Rain Feels Good",
-          "level": 7,
-          "file": "The_Science_Behind_Why_Rain_Feels_Good_level7.txt"
-        },
-        {
-          "title": "Solar-Powered Boat Stops Plastic Reaching the Sea",
-          "level": 8,
-          "file": "Solar-Powered_Boat_Stops_Plastic_Reaching_the_Sea_level8.txt"
-        },
-        {
-          "title": "AI Saves Doctors Time, Reduces Mistakes — Survey",
-          "level": 7,
-          "file": "AI_Saves_Doctors_Time,_Reduces_Mistakes_—_Survey_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 147,
-      "added": 3,
+      "existing": 150,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "One in Five Americans Constantly Think About Food",
-          "level": 7,
-          "file": "One_in_Five_Americans_Constantly_Think_About_Food_level7.txt"
-        },
-        {
-          "title": "There's No Healthy Amount of Alcohol, Says US Study",
-          "level": 8,
-          "file": "There's_No_Healthy_Amount_of_Alcohol,_Says_US_Study_level8.txt"
-        },
-        {
-          "title": "Protein Craze Pushes Whey Prices up 50%",
-          "level": 8,
-          "file": "Protein_Craze_Pushes_Whey_Prices_up_50%_level8.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 147,
-      "added": 3,
+      "existing": 150,
+      "added": 1,
       "errors": [],
       "articles": [
         {
-          "title": "'Saku' and 'Himari' Top Japan's 2026 Baby Names",
-          "level": 5,
-          "file": "'Saku'_and_'Himari'_Top_Japan's_2026_Baby_Names_level5.txt"
-        },
-        {
-          "title": "Some US Colleges Now Offer 'Influencer' Degrees",
-          "level": 8,
-          "file": "Some_US_Colleges_Now_Offer_'Influencer'_Degrees_level8.txt"
-        },
-        {
-          "title": "Wild Tiger Population in Nepal Increases to 429",
-          "level": 7,
-          "file": "Wild_Tiger_Population_in_Nepal_Increases_to_429_level7.txt"
+          "title": "40% in US Say Kids Should Learn More Languages",
+          "level": 4,
+          "file": "40%_in_US_Say_Kids_Should_Learn_More_Languages_level4.txt"
         }
       ]
     },
     "Travel_Experiences": {
-      "existing": 147,
-      "added": 3,
+      "existing": 150,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "British Airways Launches Flights to Santa's Hometown",
-          "level": 6,
-          "file": "British_Airways_Launches_Flights_to_Santa's_Hometown_level6.txt"
-        },
-        {
-          "title": "Software Failure Disrupts Flights Across Japan",
-          "level": 7,
-          "file": "Software_Failure_Disrupts_Flights_Across_Japan_level7.txt"
-        },
-        {
-          "title": "Will Plane Fuel Problems Ruin Summer Holidays?",
-          "level": 6,
-          "file": "Will_Plane_Fuel_Problems_Ruin_Summer_Holidays_level6.txt"
-        }
-      ]
+      "articles": []
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-10 18:43:49 UTC"
+  "finished": "2026-12-11 01:01:04 UTC"
 }

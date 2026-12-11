@@ -1,38 +1,24 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-10 18:43:22 UTC
+Engoo Daily fetch started – 2026-12-11 01:00:45 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 147 articles
-  candidates found: 3
-  → L7  AI Could Create 19 Million Jobs by 2032 — Report
-  → L7  Which EU Country Is the Most Expensive to Live in?
-  → L5  Most Young Adults Want a Job that Helps Others
+[Business_Politics] already have 150 articles
+  candidates found: 0
 
-[Science_Technology] already have 147 articles
-  candidates found: 3
-  → L7  The Science Behind Why Rain Feels Good
-  → L8  Solar-Powered Boat Stops Plastic Reaching the Sea
-  → L7  AI Saves Doctors Time, Reduces Mistakes — Survey
+[Science_Technology] already have 150 articles
+  candidates found: 0
 
-[Health_Lifestyle] already have 147 articles
-  candidates found: 3
-  → L7  One in Five Americans Constantly Think About Food
-  → L8  There's No Healthy Amount of Alcohol, Says US Study
-  → L8  Protein Craze Pushes Whey Prices up 50%
+[Health_Lifestyle] already have 150 articles
+  candidates found: 0
 
-[Culture_Society] already have 147 articles
-  candidates found: 4
-  → L5  'Saku' and 'Himari' Top Japan's 2026 Baby Names
-  → L8  Some US Colleges Now Offer 'Influencer' Degrees
-  → L7  Wild Tiger Population in Nepal Increases to 429
+[Culture_Society] already have 150 articles
+  candidates found: 1
+  → L4  40% in US Say Kids Should Learn More Languages
 
-[Travel_Experiences] already have 147 articles
-  candidates found: 3
-  → L6  British Airways Launches Flights to Santa's Hometown
-  → L7  Software Failure Disrupts Flights Across Japan
-  → L6  Will Plane Fuel Problems Ruin Summer Holidays?
+[Travel_Experiences] already have 150 articles
+  candidates found: 0
 
 ============================================================
-Finished. Added 15 articles. Success=True
+Finished. Added 1 articles. Success=True
 ============================================================
