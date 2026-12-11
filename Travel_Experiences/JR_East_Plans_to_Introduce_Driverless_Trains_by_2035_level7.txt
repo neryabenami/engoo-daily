@@ -1,0 +1,32 @@
+Title: JR East Plans to Introduce Driverless Trains by 2035
+Level: 7
+Date: 2026-12-11
+Fetched: 2026-12-11 19:57:52 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+East Japan Railway (JR East) has announced plans to introduce driverless trains on two of its lines by around 2035, as the company looks for ways to deal with Japan's growing shortage of workers.
+
+The plans cover Tokyo's busy Yamanote Line and the Joetsu Shinkansen, which connects Tokyo and Niigata.
+
+According to the company, which announced the plans on December 8, this would be a world first for both regular urban railway lines and high-speed rail services.
+
+The trains will be able to start, change speed and stop at stations automatically. However, employees will still be on board to open and close doors, make announcements and deal with emergencies.
+
+JR East says the new technology could also help save energy and reduce delays.
+
+At the moment, train staff communicate with a dispatcher to make adjustments when there are delays or changes to the schedule. With the new technology, trains will automatically adjust the distance between them. Dispatchers will also be able to control trains remotely.
+
+JR East is also developing new technology to improve safety. On the Yamanote Line, a special camera at the front of trains will be used to spot objects on the tracks. If an object is detected, the train will automatically apply its brakes.
+
+Meanwhile, bullet trains will be able to make emergency stops if they detect unusual vibrations that could point to a problem with the train's wheels.
+
+The changes will be introduced in stages. JR East plans to introduce automatic driving technology on the Yamanote Line and parts of the Joetsu Shinkansen around 2028, although drivers will still be on board at first. By around 2035, the company aims to run passenger trains without drivers on both lines.
+
+In the future, the company hopes to operate Yamanote Line trains without any staff on board. It's also considering introducing driverless trains on the Tohoku and Hokuriku Shinkansen lines.
