@@ -1,31 +1,19 @@
 {
-  "started": "2026-12-11 19:57:31 UTC",
+  "started": "2026-12-12 01:00:31 UTC",
   "ok": true,
-  "total_added": 4,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
-      "existing": 150,
-      "added": 1,
+      "existing": 151,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Japan's Number of High Earners More than Doubles",
-          "level": 6,
-          "file": "Japan's_Number_of_High_Earners_More_than_Doubles_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
-      "existing": 150,
-      "added": 1,
+      "existing": 151,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Earlier Social Media Use Linked with Lower Test Scores",
-          "level": 6,
-          "file": "Earlier_Social_Media_Use_Linked_with_Lower_Test_Scores_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Health_Lifestyle": {
       "existing": 150,
@@ -34,30 +22,18 @@
       "articles": []
     },
     "Culture_Society": {
-      "existing": 151,
-      "added": 1,
+      "existing": 152,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Why Two Companies Rule Japan's Karaoke Industry",
-          "level": 7,
-          "file": "Why_Two_Companies_Rule_Japan's_Karaoke_Industry_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
-      "existing": 150,
-      "added": 1,
+      "existing": 151,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "JR East Plans to Introduce Driverless Trains by 2035",
-          "level": 7,
-          "file": "JR_East_Plans_to_Introduce_Driverless_Trains_by_2035_level7.txt"
-        }
-      ]
+      "articles": []
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-11 19:57:52 UTC"
+  "finished": "2026-12-12 01:00:50 UTC"
 }

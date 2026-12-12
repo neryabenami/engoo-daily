@@ -1,27 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-11 19:57:31 UTC
+Engoo Daily fetch started – 2026-12-12 01:00:31 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 150 articles
-  candidates found: 1
-  → L6  Japan's Number of High Earners More than Doubles
+[Business_Politics] already have 151 articles
+  candidates found: 0
 
-[Science_Technology] already have 150 articles
-  candidates found: 1
-  → L6  Earlier Social Media Use Linked with Lower Test Scores
+[Science_Technology] already have 151 articles
+  candidates found: 0
 
 [Health_Lifestyle] already have 150 articles
   candidates found: 0
 
-[Culture_Society] already have 151 articles
-  candidates found: 1
-  → L7  Why Two Companies Rule Japan's Karaoke Industry
+[Culture_Society] already have 152 articles
+  candidates found: 0
 
-[Travel_Experiences] already have 150 articles
-  candidates found: 1
-  → L7  JR East Plans to Introduce Driverless Trains by 2035
+[Travel_Experiences] already have 151 articles
+  candidates found: 0
 
 ============================================================
-Finished. Added 4 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
