@@ -1,5 +1,5 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-12 01:00:31 UTC
+Engoo Daily fetch started – 2026-12-12 18:44:38 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
@@ -7,17 +7,21 @@ Target: 3 new articles × 5 topics  (levels 4-9)
   candidates found: 0
 
 [Science_Technology] already have 151 articles
-  candidates found: 0
+  candidates found: 1
+  → L8  AI Project Recreates Memories at Risk of Being Lost
 
 [Health_Lifestyle] already have 150 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Nearly 1 in 4 Adults Around the World Meditate
 
 [Culture_Society] already have 152 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Japanese Calligraphy, Korean Paper Get UNESCO Listings
 
 [Travel_Experiences] already have 151 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  1 Million South Koreans Visited Japan in October
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 4 articles. Success=True
 ============================================================

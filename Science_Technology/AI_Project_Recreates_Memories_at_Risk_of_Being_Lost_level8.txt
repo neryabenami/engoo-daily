@@ -1,0 +1,32 @@
+Title: AI Project Recreates Memories at Risk of Being Lost
+Level: 8
+Date: 2026-12-12
+Fetched: 2026-12-12 18:44:47 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+One of the most difficult parts of living with dementia is how those suffering with it can even forget the people and things that are most important to them.
+
+One methodology used to try to improve the lives of people with memory loss is something called reminiscence therapy. It uses things like photos, meaningful objects, music and even familiar smells to try to help people try to remember their lives and who they are.
+
+And a project called Synthetic Memories is trying to support reminiscence therapy by recreating people's memories with AI.
+
+Run by Spanish creative studio Domestic Data Streamers, it works like this: across a one-hour session, an interviewer talks to a participant about their earliest and most important memories — particularly the ones that haven't been documented anywhere else.
+
+When they find a memory they want to keep, the interviewer and participant discuss it in more detail so it can be turned into an AI image.
+
+That image is then shared with the participant, with the hope that seeing it will help them remember even more details around that memory. Then the image is refined further with that extra information, so it can become as emotionally meaningful to the participant as possible.
+
+These images aren't meant to be perfect, but are intentionally designed to look dream-like, similar to how our memories actually feel.
+
+The project began in 2022, with the team interviewing their own grandparents, as well as nursing home residents living with dementia.
+
+The team is now working to research how effective these AI images are compared to other forms of reminiscence therapy, and how they might help with mental health. The team also says it's saving these memories in an online archive for research and education, and to preserve cultural heritage.
+
+To raise awareness of Alzheimer's disease, the most common cause of dementia, Synthetic Memories is now touring Europe with an exhibition called The Memory Radio Station, asking people with and without memory loss to share their memories and create AI images.

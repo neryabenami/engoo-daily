@@ -1,7 +1,7 @@
 {
-  "started": "2026-12-12 01:00:31 UTC",
+  "started": "2026-12-12 18:44:38 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 4,
   "topics": {
     "Business_Politics": {
       "existing": 151,
@@ -11,29 +11,53 @@
     },
     "Science_Technology": {
       "existing": 151,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "AI Project Recreates Memories at Risk of Being Lost",
+          "level": 8,
+          "file": "AI_Project_Recreates_Memories_at_Risk_of_Being_Lost_level8.txt"
+        }
+      ]
     },
     "Health_Lifestyle": {
       "existing": 150,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Nearly 1 in 4 Adults Around the World Meditate",
+          "level": 6,
+          "file": "Nearly_1_in_4_Adults_Around_the_World_Meditate_level6.txt"
+        }
+      ]
     },
     "Culture_Society": {
       "existing": 152,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Japanese Calligraphy, Korean Paper Get UNESCO Listings",
+          "level": 7,
+          "file": "Japanese_Calligraphy,_Korean_Paper_Get_UNESCO_Listings_level7.txt"
+        }
+      ]
     },
     "Travel_Experiences": {
       "existing": 151,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "1 Million South Koreans Visited Japan in October",
+          "level": 6,
+          "file": "1_Million_South_Koreans_Visited_Japan_in_October_level6.txt"
+        }
+      ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-12 01:00:50 UTC"
+  "finished": "2026-12-12 18:45:00 UTC"
 }
