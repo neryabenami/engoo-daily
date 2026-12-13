@@ -1,13 +1,19 @@
 {
-  "started": "2026-12-13 01:00:42 UTC",
+  "started": "2026-12-13 18:12:28 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 4,
   "topics": {
     "Business_Politics": {
       "existing": 151,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Gaslighting Common in American Workplaces, Survey Finds",
+          "level": 7,
+          "file": "Gaslighting_Common_in_American_Workplaces,_Survey_Finds_level7.txt"
+        }
+      ]
     },
     "Science_Technology": {
       "existing": 152,
@@ -17,15 +23,32 @@
     },
     "Health_Lifestyle": {
       "existing": 151,
-      "added": 0,
+      "added": 2,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Speaking More Languages May Keep Your Body Young",
+          "level": 8,
+          "file": "Speaking_More_Languages_May_Keep_Your_Body_Young_level8.txt"
+        },
+        {
+          "title": "Teenage Boys Spend 37 Hours a Week Gaming",
+          "level": 6,
+          "file": "Teenage_Boys_Spend_37_Hours_a_Week_Gaming_level6.txt"
+        }
+      ]
     },
     "Culture_Society": {
       "existing": 153,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Burger King Gets in on Japan's Christmas Chicken Tradition",
+          "level": 6,
+          "file": "Burger_King_Gets_in_on_Japan's_Christmas_Chicken_Tradition_level6.txt"
+        }
+      ]
     },
     "Travel_Experiences": {
       "existing": 152,
@@ -35,5 +58,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-13 01:01:00 UTC"
+  "finished": "2026-12-13 18:12:49 UTC"
 }

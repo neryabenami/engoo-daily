@@ -1,0 +1,36 @@
+Title: Speaking More Languages May Keep Your Body Young
+Level: 8
+Date: 2026-12-13
+Fetched: 2026-12-13 18:12:40 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+There are lots of practical reasons to speak more than one language — it can offer you work opportunities and make travel much easier, for example.
+
+It might also keep you young.
+
+A study published in _Nature Aging_ found that being able to speak more than one language might actually slow the biological processes of aging and protect against age-related decline.
+
+Researchers looked at data from over 86,000 people living across 27 European countries taken from national surveys.
+
+They used an advanced AI framework to calculate the differences between the actual number of years people had lived and their biological ages — which is the age someone seems to be based on their health and how well their body functions.
+
+The AI estimated people's biological ages by considering conditions like illnesses and sleep problems, and protective factors like education levels and physical activities.
+
+When the researchers compared these results to rates of multilingualism, they found that people from countries where people commonly speak at least one extra language are {{prn:2.17 | two point one seven}} times less likely to experience accelerated aging.
+
+Of course, all of the countries included in the research are relatively wealthy, which is also linked with healthier aging. However, even when the researchers accounted for societal and political factors, multilingualism was still shown to have an independent link with slower aging.
+
+The effect was accumulative too — meaning the more languages people spoke, the more protection they had against accelerated aging.
+
+The research couldn't prove exactly why this protective effect existed, but researcher Agustin Ibanez from Ireland's Trinity College Dublin said that multilingualism is good for brain health, which plays an important role in aging well.
+
+"Language learning and use engage core brain networks related to attention, memory, and executive control — as well as social interaction — mechanisms that may reinforce resilience throughout life," he said.
+
+The researchers also said their study suggests that public health policies should include language learning to encourage healthier aging.
