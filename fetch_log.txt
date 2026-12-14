@@ -1,27 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-13 18:12:28 UTC
+Engoo Daily fetch started – 2026-12-14 01:00:32 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 151 articles
-  candidates found: 1
-  → L7  Gaslighting Common in American Workplaces, Survey Finds
+[Business_Politics] already have 152 articles
+  candidates found: 0
 
 [Science_Technology] already have 152 articles
   candidates found: 0
 
-[Health_Lifestyle] already have 151 articles
-  candidates found: 2
-  → L8  Speaking More Languages May Keep Your Body Young
-  → L6  Teenage Boys Spend 37 Hours a Week Gaming
+[Health_Lifestyle] already have 153 articles
+  candidates found: 0
 
-[Culture_Society] already have 153 articles
-  candidates found: 1
-  → L6  Burger King Gets in on Japan's Christmas Chicken Tradition
+[Culture_Society] already have 154 articles
+  candidates found: 0
 
 [Travel_Experiences] already have 152 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 4 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
