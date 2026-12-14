@@ -1,0 +1,34 @@
+Title: Fake Positive Reviews Hurt Businesses More than Help
+Level: 7
+Date: 2026-12-14
+Fetched: 2026-12-14 19:52:18 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Good reviews can help a business build a strong reputation and public trust that attracts more customers.
+
+Money can't buy that kind of positive public opinion — though some businesses might be tempted to pay for fake online reviews!
+
+They should be warned, though: a paper from George Mason University in Virginia suggests that fake reviews can do a business more harm than good.
+
+Researchers looked at a huge set of data from review website Yelp from 2019 to 2023. On Yelp, when a business is found to be using fake reviews, it gets flagged with a "Consumer Alert" banner on all of its pages, usually for around 90 days.
+
+Using information from location data firm SafeGraph, the researchers looked at real-world foot traffic for businesses as they got different types of reviews. For some businesses, the researchers were able to check credit card transaction data over time as well.
+
+Putting all of this information together gave the researchers a strong picture of how businesses were affected by being flagged for fake reviews.
+
+In general, businesses with many four- and five-star reviews had 2.9% greater foot traffic compared to those with poorer reviews.
+
+However, once a business got a Consumer Alert banner, things changed. Almost immediately, foot traffic fell by 8% compared with similar businesses with real reviews. The same pattern was seen for credit card transactions.
+
+And any fall in foot traffic continued long after the 90-day Yelp punishment ended — even a year and a half later, those businesses were still feeling the effects.
+
+This may be because after businesses got flagged, they usually got fewer reviews — and those they got were often more negative, making it harder for them to rebuild their reputation.
+
+Study co-author Yi Cao said it's not known exactly how Yelp spots fake reviews, but it seems to use consumer reports, and may also check for language likely to have been written by AI.
