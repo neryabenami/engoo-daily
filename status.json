@@ -1,60 +1,31 @@
 {
-  "started": "2026-12-14 19:52:14 UTC",
+  "started": "2026-12-15 01:00:31 UTC",
   "ok": true,
-  "total_added": 5,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
-      "existing": 152,
-      "added": 1,
+      "existing": 153,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Fake Positive Reviews Hurt Businesses More than Help",
-          "level": 7,
-          "file": "Fake_Positive_Reviews_Hurt_Businesses_More_than_Help_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
-      "existing": 152,
-      "added": 2,
+      "existing": 154,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Research Says Music May Make Food Taste Better",
-          "level": 8,
-          "file": "Research_Says_Music_May_Make_Food_Taste_Better_level8.txt"
-        },
-        {
-          "title": "'Brain Stacking' Could Help You Put Down Your Phone",
-          "level": 6,
-          "file": "'Brain_Stacking'_Could_Help_You_Put_Down_Your_Phone_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 153,
-      "added": 1,
+      "existing": 154,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "A Full Fridge Could Mean More Food Waste — Study",
-          "level": 4,
-          "file": "A_Full_Fridge_Could_Mean_More_Food_Waste_—_Study_level4.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 154,
-      "added": 1,
+      "existing": 155,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Osoji: Japan's Tradition of End-of-Year Cleaning",
-          "level": 6,
-          "file": "Osoji_Japan's_Tradition_of_End-of-Year_Cleaning_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
       "existing": 152,
@@ -64,5 +35,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-14 19:52:36 UTC"
+  "finished": "2026-12-15 01:00:50 UTC"
 }

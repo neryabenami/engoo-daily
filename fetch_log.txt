@@ -1,28 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-14 19:52:14 UTC
+Engoo Daily fetch started – 2026-12-15 01:00:31 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 152 articles
-  candidates found: 1
-  → L7  Fake Positive Reviews Hurt Businesses More than Help
+[Business_Politics] already have 153 articles
+  candidates found: 0
 
-[Science_Technology] already have 152 articles
-  candidates found: 2
-  → L8  Research Says Music May Make Food Taste Better
-  → L6  'Brain Stacking' Could Help You Put Down Your Phone
+[Science_Technology] already have 154 articles
+  candidates found: 0
 
-[Health_Lifestyle] already have 153 articles
-  candidates found: 1
-  → L4  A Full Fridge Could Mean More Food Waste — Study
+[Health_Lifestyle] already have 154 articles
+  candidates found: 0
 
-[Culture_Society] already have 154 articles
-  candidates found: 1
-  → L6  Osoji: Japan's Tradition of End-of-Year Cleaning
+[Culture_Society] already have 155 articles
+  candidates found: 0
 
 [Travel_Experiences] already have 152 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 5 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
