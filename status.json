@@ -1,19 +1,36 @@
 {
-  "started": "2026-12-15 01:00:31 UTC",
+  "started": "2026-12-15 23:37:35 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 5,
   "topics": {
     "Business_Politics": {
       "existing": 153,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "EU Announces Plans to Test Digital Currency in 2027",
+          "level": 7,
+          "file": "EU_Announces_Plans_to_Test_Digital_Currency_in_2027_level7.txt"
+        }
+      ]
     },
     "Science_Technology": {
       "existing": 154,
-      "added": 0,
+      "added": 2,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Cocoa in Crisis: Why Chocolate Is Changing",
+          "level": 8,
+          "file": "Cocoa_in_Crisis_Why_Chocolate_Is_Changing_level8.txt"
+        },
+        {
+          "title": "Parents' Phone Use May Affect Children's Speech",
+          "level": 7,
+          "file": "Parents'_Phone_Use_May_Affect_Children's_Speech_level7.txt"
+        }
+      ]
     },
     "Health_Lifestyle": {
       "existing": 154,
@@ -23,17 +40,29 @@
     },
     "Culture_Society": {
       "existing": 155,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "US Study Finds What Makes a Top Teacher",
+          "level": 6,
+          "file": "US_Study_Finds_What_Makes_a_Top_Teacher_level6.txt"
+        }
+      ]
     },
     "Travel_Experiences": {
       "existing": 152,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Legoland Japan to Expand Its Ninja-Themed Area",
+          "level": 5,
+          "file": "Legoland_Japan_to_Expand_Its_Ninja-Themed_Area_level5.txt"
+        }
+      ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-15 01:00:50 UTC"
+  "finished": "2026-12-15 23:37:58 UTC"
 }

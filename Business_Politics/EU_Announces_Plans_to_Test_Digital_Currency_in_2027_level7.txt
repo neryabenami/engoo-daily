@@ -1,0 +1,28 @@
+Title: EU Announces Plans to Test Digital Currency in 2027
+Level: 7
+Date: 2026-12-15
+Fetched: 2026-12-15 23:37:39 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+The European Union (EU) has announced that it has reached a political agreement on creating a digital euro. It will be tested in 2027, with the goal of being fully launched in 2029.
+
+European countries are far from alone in exploring this kind of central bank digital currency, also known as a CBDC. These are different from cryptocurrencies, another kind of digital currency, in that they are issued by a government-backed central bank, which in the EU's case is the European Central Bank.
+
+Three countries have already fully launched their own CBDC — Nigeria, the Bahamas and Jamaica. China is also currently running the world's largest CBDC pilot project as it tests its digital yuan. By December of last year, China had processed transactions worth $2.3 trillion with it.
+
+The EU, made up of 27 European countries, sees its digital euro as a way to simplify online payments across all member states.
+
+It explained that as things are now, European countries have to use a lot of  international services to deal with card payments, which means data gets processed and stored through non-EU infrastructure. Service fees are also set outside of the EU.
+
+The EU says its digital euro will be a simple and secure way for citizens to pay for things across the region. Users will have a digital wallet they will be able to fund and top up easily using their regular bank accounts. And while it is all virtual, the wallets will work offline too.
+
+Basic services like storing, sending and receiving digital euros directly between EU digital wallets will be free for users, although third-party payment service providers may charge fees.
+
+The digital euro won't replace cash, though, with the EU also announcing plans to protect the role of physical money. New laws will actually ban most businesses from not accepting cash, and EU member countries will need to ensure access to it.
