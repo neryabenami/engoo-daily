@@ -1,28 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-15 23:37:35 UTC
+Engoo Daily fetch started – 2026-12-16 01:00:43 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 153 articles
-  candidates found: 1
-  → L7  EU Announces Plans to Test Digital Currency in 2027
+[Business_Politics] already have 154 articles
+  candidates found: 0
 
-[Science_Technology] already have 154 articles
-  candidates found: 2
-  → L8  Cocoa in Crisis: Why Chocolate Is Changing
-  → L7  Parents' Phone Use May Affect Children's Speech
+[Science_Technology] already have 156 articles
+  candidates found: 0
 
 [Health_Lifestyle] already have 154 articles
   candidates found: 0
 
-[Culture_Society] already have 155 articles
-  candidates found: 1
-  → L6  US Study Finds What Makes a Top Teacher
+[Culture_Society] already have 156 articles
+  candidates found: 0
 
-[Travel_Experiences] already have 152 articles
-  candidates found: 1
-  → L5  Legoland Japan to Expand Its Ninja-Themed Area
+[Travel_Experiences] already have 153 articles
+  candidates found: 0
 
 ============================================================
-Finished. Added 5 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
