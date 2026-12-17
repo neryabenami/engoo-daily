@@ -1,23 +1,28 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-16 14:43:04 UTC
+Engoo Daily fetch started – 2026-12-17 01:00:37 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 154 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Netflix Plans to Invest More in Japanese Content
 
 [Science_Technology] already have 156 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Humans May Have Collected Souvenirs 500,000 Years Ago
 
 [Health_Lifestyle] already have 154 articles
-  candidates found: 0
+  candidates found: 2
+  → L8  People Are the Key, Say Happiness Researchers
+  → L6  Temperature, Not Darkness, May Help Us Sleep Better
 
 [Culture_Society] already have 156 articles
   candidates found: 0
 
 [Travel_Experiences] already have 153 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Japan's World Heritage Sites Popular for Weddings
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 5 articles. Success=True
 ============================================================

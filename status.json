@@ -1,25 +1,48 @@
 {
-  "started": "2026-12-16 14:43:04 UTC",
+  "started": "2026-12-17 01:00:37 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 5,
   "topics": {
     "Business_Politics": {
       "existing": 154,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Netflix Plans to Invest More in Japanese Content",
+          "level": 6,
+          "file": "Netflix_Plans_to_Invest_More_in_Japanese_Content_level6.txt"
+        }
+      ]
     },
     "Science_Technology": {
       "existing": 156,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Humans May Have Collected Souvenirs 500,000 Years Ago",
+          "level": 6,
+          "file": "Humans_May_Have_Collected_Souvenirs_500,000_Years_Ago_level6.txt"
+        }
+      ]
     },
     "Health_Lifestyle": {
       "existing": 154,
-      "added": 0,
+      "added": 2,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "People Are the Key, Say Happiness Researchers",
+          "level": 8,
+          "file": "People_Are_the_Key,_Say_Happiness_Researchers_level8.txt"
+        },
+        {
+          "title": "Temperature, Not Darkness, May Help Us Sleep Better",
+          "level": 6,
+          "file": "Temperature,_Not_Darkness,_May_Help_Us_Sleep_Better_level6.txt"
+        }
+      ]
     },
     "Culture_Society": {
       "existing": 156,
@@ -29,11 +52,17 @@
     },
     "Travel_Experiences": {
       "existing": 153,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Japan's World Heritage Sites Popular for Weddings",
+          "level": 7,
+          "file": "Japan's_World_Heritage_Sites_Popular_for_Weddings_level7.txt"
+        }
+      ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-16 14:43:23 UTC"
+  "finished": "2026-12-17 01:00:59 UTC"
 }
