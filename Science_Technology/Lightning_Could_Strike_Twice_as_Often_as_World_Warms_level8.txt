@@ -1,0 +1,34 @@
+Title: Lightning Could Strike Twice as Often as World Warms
+Level: 8
+Date: 2026-12-17
+Fetched: 2026-12-18 01:00:37 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Last November in Turkey, the United Nations climate summit acknowledged that the world is now unlikely to achieve the goal of limiting global warming to 1.5 degrees Celsius, an objective set in the 2015 Paris Agreement.
+
+Rising global temperatures mean more volatile weather, including an increased risk of storms and floods, as well as increased fires and droughts. Research in the journal _Earth's Future_ suggests that lightning strikes could more than double too.
+
+Researchers used machine learning to look at historical weather data, including temperature, rainfall and humidity, to predict lightning frequency.
+
+The researchers specifically looked at "cloud-to-ground" lightning — the dangerous bolts of electricity that strike the ground or buildings, potentially causing wildfires and damaging infrastructure.
+
+This kind of lightning kills several thousand people each year, as well as destroying hundreds of millions of trees.
+
+The study found that global cloud-to-ground lightning increased by 11% during the 20th century. The machine learning model also predicted that with continued climate change and high greenhouse gas emissions, these lightning strikes could increase by between 76% and {{prn:140% | one hundred and forty percent}} by the end of this century.
+
+Lightning is the result of a specific mix of warm and cold temperatures coming together. When air near the surface of the Earth warms up, it rises and disturbs the cold atmosphere above. When this happens, tiny ice crystals start to collide with each other, exchanging small electrical charges.
+
+These positively charged, tiny ice crystals rise, while heavier, negatively charged ice crystals stay below, creating an electric field. As soon as that field gets big enough, it becomes lightning.
+
+Rising global temperatures could cause more air to rise and start pushing ice crystals around — and we already know lightning is more common at the hottest time of day in warm climates.
+
+However, the researchers also acknowledge that a warmer climate could mean fewer ice crystals in the atmosphere, which would make it harder for lightning to form.
+
+Still, despite this uncertainty, their results suggest a greater need to plan for the risks of increased lightning.

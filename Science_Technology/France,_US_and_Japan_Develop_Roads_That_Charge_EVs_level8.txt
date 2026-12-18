@@ -1,0 +1,32 @@
+Title: France, US and Japan Develop Roads That Charge EVs
+Level: 8
+Date: 2026-12-17
+Fetched: 2026-12-18 01:00:38 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+One of the challenges of owning an electric vehicle is having to stop to charge the battery, especially on a longer journey. But what if you could charge while moving?
+
+Companies in France, the US and Japan are working on technology to make this possible.
+
+The technology relies on electromagnetic induction — the same concept used by wireless chargers for smartphones and electric toothbrushes. Basically, a current flowing through a coil creates a magnetic field, and this field will induce a current in a second coil placed nearby.
+
+Copper coils are installed under a road, while similar coils are fitted to the underside of vehicles, allowing electricity to be transferred wirelessly from the coils in the road to the coils in the car. Sensors detect approaching vehicles, and the road coils are only activated when a compatible vehicle passes over them.
+
+In France, a 1.5-kilometer stretch of highway southwest of Paris has already been equipped with the technology. The system can reportedly provide power at a similar rate to some fast-charging stations.
+
+A similar project is underway on a new road near Orlando, Florida.
+
+Meanwhile, Japanese carmaker Honda is working with construction company Taisei to develop a cheaper and easier-to-install system using thin strips of copper instead of specialized copper wires. The companies plan to begin installing the technology along a 300-meter stretch of the Tateyama Expressway in Chiba prefecture in early 2027.
+
+However, building electric roads is expensive, with costs potentially reaching several million dollars per kilometer. The equipment must also be able to survive years of heavy traffic.
+
+The technology is therefore more likely to be installed along short sections of busy roads than across entire road networks.
+
+Businesses that operate electric trucks, buses and vans across regular routes would particularly benefit from the technology. And larger vehicles can be fitted with more coils, allowing them to receive more power. Charging while driving could also allow these vehicles to use smaller and lighter batteries, making them cheaper to build and operate.
