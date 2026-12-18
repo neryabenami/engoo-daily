@@ -1,28 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-18 01:00:29 UTC
+Engoo Daily fetch started – 2026-12-18 09:56:18 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 155 articles
   candidates found: 0
 
-[Science_Technology] already have 157 articles
-  candidates found: 2
-  → L8  Lightning Could Strike Twice as Often as World Warms
-  → L8  France, US and Japan Develop Roads That Charge EVs
+[Science_Technology] already have 159 articles
+  candidates found: 0
 
 [Health_Lifestyle] already have 156 articles
   candidates found: 0
 
-[Culture_Society] already have 156 articles
-  candidates found: 2
-  → L7  'Guilty Pleasure Food' Is Japan's Dish of the Year
-  → L5  The Bad Habits Americans Want to Break in 2027
+[Culture_Society] already have 158 articles
+  candidates found: 0
 
-[Travel_Experiences] already have 154 articles
-  candidates found: 1
-  → L6  Hotel Room Rates in Japan Hit Record High
+[Travel_Experiences] already have 155 articles
+  candidates found: 0
 
 ============================================================
-Finished. Added 5 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
