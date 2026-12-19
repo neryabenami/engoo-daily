@@ -1,7 +1,7 @@
 {
-  "started": "2026-12-19 01:00:35 UTC",
+  "started": "2026-12-19 09:31:28 UTC",
   "ok": true,
-  "total_added": 4,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
       "existing": 155,
@@ -10,45 +10,22 @@
       "articles": []
     },
     "Science_Technology": {
-      "existing": 159,
-      "added": 2,
+      "existing": 161,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Japan Considers Introducing Social Media Age Checks",
-          "level": 7,
-          "file": "Japan_Considers_Introducing_Social_Media_Age_Checks_level7.txt"
-        },
-        {
-          "title": "This Smart Mirror Helps You Pick a Hairstyle!",
-          "level": 6,
-          "file": "This_Smart_Mirror_Helps_You_Pick_a_Hairstyle!_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 156,
-      "added": 1,
+      "existing": 157,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "More Walks Better for Blood Sugar than Long Walks",
-          "level": 8,
-          "file": "More_Walks_Better_for_Blood_Sugar_than_Long_Walks_level8.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 158,
-      "added": 1,
+      "existing": 159,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "_Arashi_ Is Japan's Kanji of the Year",
-          "level": 6,
-          "file": "_Arashi__Is_Japan's_Kanji_of_the_Year_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
       "existing": 155,
@@ -58,5 +35,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-19 01:00:57 UTC"
+  "finished": "2026-12-19 09:31:47 UTC"
 }

@@ -1,27 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-19 01:00:35 UTC
+Engoo Daily fetch started – 2026-12-19 09:31:28 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 155 articles
   candidates found: 0
 
-[Science_Technology] already have 159 articles
-  candidates found: 2
-  → L7  Japan Considers Introducing Social Media Age Checks
-  → L6  This Smart Mirror Helps You Pick a Hairstyle!
+[Science_Technology] already have 161 articles
+  candidates found: 0
 
-[Health_Lifestyle] already have 156 articles
-  candidates found: 1
-  → L8  More Walks Better for Blood Sugar than Long Walks
+[Health_Lifestyle] already have 157 articles
+  candidates found: 0
 
-[Culture_Society] already have 158 articles
-  candidates found: 1
-  → L6  _Arashi_ Is Japan's Kanji of the Year
+[Culture_Society] already have 159 articles
+  candidates found: 0
 
 [Travel_Experiences] already have 155 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 4 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
