@@ -1,0 +1,32 @@
+Title: This Smart Mirror Helps You Pick a Hairstyle!
+Level: 6
+Date: 2026-12-18
+Fetched: 2026-12-19 01:00:44 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Have you ever been to a hair salon or barbershop and come out with a hairstyle that wasn't quite what you were imagining? You might have tried to explain what you wanted, but somehow the hairstylist got the wrong idea.
+
+It's a common problem. So a company in Japan has created a smart mirror that can help people clearly communicate what they want.
+
+The smart mirror is called {{prn: ECILA| eshila}}, and it was created by the company Takara Belmont. First released in 2023, it's now being used in hair salons and barbershops in 44 of Japan's 47 prefectures.
+
+This is how it works.
+
+A camera attached to the {{prn: ECILA| eshila}} mirror first takes a photograph of a customer's face. AI then analyzes the photograph before displaying suggested images of hairstyles on the mirror.
+
+Customers can see their own face put into a catalog image of a hairstyle, so they can see if it suits them or not. Information on hair products that might be suitable for them is displayed on the mirror too.
+
+This lets customers who might normally be afraid to try a new hairstyle see how they would look with it in advance. That could make it easier for them to decide on a brand new image for themselves!
+
+The {{prn: ECILA| eshila}} can also be connected to a customer's smartphone so they have a record of their hairstyles on each visit to the salon.
+
+Hiroki Asano, who works at the Ikoru hair salon in Tokyo's Shibuya ward, told the _Mainichi Shimbun_ that the {{prn: ECILA| eshila}} makes it easier for stylists to suggest new hairstyles, and that customers like the smart mirror.
+
+He said it had also helped the salon keep customers because they don't get tired of getting the same, safe hairstyle every time!
