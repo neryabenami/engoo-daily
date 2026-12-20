@@ -1,0 +1,32 @@
+Title: Study Explores Why Some Toddlers Know More Words  
+Level: 7
+Date: 2026-12-19
+Fetched: 2026-12-20 01:00:52 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+While most toddlers will start to speak between the ages of 12 months and 18 months, the exact speed at which they learn and start to use new words varies.
+
+A study in _Cognitive Development_ has looked more closely at why this is, finding a link between the speed at which children process both familiar and new language and how many words they are able to say.
+
+The researchers worked with {{prn:166 | one hundred and sixty six}} children aged 15 months to 27 months, who were shown pairs of pictures on a screen.
+
+A recording then asked them to find one of the two objects, and eye tracking technology measured how quickly they looked at the right one — which showed how fast they were processing the language.
+
+Some of the words were very common and likely familiar to young children, while others were more difficult and new to them.
+
+By having this mix of words, the researchers could see how quickly the children were processing familiar language, and also how well they could handle new words and link them to objects.
+
+Having new words come up more than once also let the researchers measure how well the children were remembering them.
+
+This experiment found that children who processed words more quickly were generally better at understanding language, and had an easier time linking new words to unfamiliar objects.
+
+When the researchers compared these results to parent-provided reports on how many words the children were able to say, they found that a faster language processing speed was also linked with a larger vocabulary.
+
+Explaining the study's value, Larissa Samuelson from the University of East Anglia in England said, "By identifying how children process and learn language in their first years of life, we hope to better understand why some youngsters thrive linguistically, potentially paving the way for earlier support for those who fall behind."
