@@ -1,19 +1,13 @@
 {
-  "started": "2026-12-20 01:00:35 UTC",
+  "started": "2026-12-20 09:39:41 UTC",
   "ok": true,
-  "total_added": 4,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
-      "existing": 155,
-      "added": 1,
+      "existing": 156,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Taiwan, Japan Lead Asia for Civic Freedoms ",
-          "level": 7,
-          "file": "Taiwan,_Japan_Lead_Asia_for_Civic_Freedoms_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
       "existing": 161,
@@ -22,33 +16,16 @@
       "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 157,
-      "added": 1,
+      "existing": 158,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "South Korea's Saunas Are New Youth Hotspot",
-          "level": 6,
-          "file": "South_Korea's_Saunas_Are_New_Youth_Hotspot_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 159,
-      "added": 2,
+      "existing": 161,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Study Explores Why Some Toddlers Know More Words  ",
-          "level": 7,
-          "file": "Study_Explores_Why_Some_Toddlers_Know_More_Words_level7.txt"
-        },
-        {
-          "title": "Survey Finds the Most Common Christmas Mishaps",
-          "level": 5,
-          "file": "Survey_Finds_the_Most_Common_Christmas_Mishaps_level5.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
       "existing": 155,
@@ -58,5 +35,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-20 01:00:57 UTC"
+  "finished": "2026-12-20 09:39:59 UTC"
 }

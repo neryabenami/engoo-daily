@@ -1,27 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-20 01:00:35 UTC
+Engoo Daily fetch started – 2026-12-20 09:39:41 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 155 articles
-  candidates found: 1
-  → L7  Taiwan, Japan Lead Asia for Civic Freedoms 
+[Business_Politics] already have 156 articles
+  candidates found: 0
 
 [Science_Technology] already have 161 articles
   candidates found: 0
 
-[Health_Lifestyle] already have 157 articles
-  candidates found: 1
-  → L6  South Korea's Saunas Are New Youth Hotspot
+[Health_Lifestyle] already have 158 articles
+  candidates found: 0
 
-[Culture_Society] already have 159 articles
-  candidates found: 2
-  → L7  Study Explores Why Some Toddlers Know More Words  
-  → L5  Survey Finds the Most Common Christmas Mishaps
+[Culture_Society] already have 161 articles
+  candidates found: 0
 
 [Travel_Experiences] already have 155 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 4 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
