@@ -1,27 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-21 01:00:34 UTC
+Engoo Daily fetch started – 2026-12-21 11:00:18 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 156 articles
-  candidates found: 1
-  → L6  Employees Think 9-to-5 Workday Will Soon Be Obsolete
+[Business_Politics] already have 157 articles
+  candidates found: 0
 
 [Science_Technology] already have 161 articles
   candidates found: 0
 
-[Health_Lifestyle] already have 158 articles
-  candidates found: 1
-  → L7  Energy Drinks Make Comeback Among US Teens
+[Health_Lifestyle] already have 159 articles
+  candidates found: 0
 
-[Culture_Society] already have 161 articles
-  candidates found: 1
-  → L6  'Cat Island' in Japan Faces an Uncertain Future
+[Culture_Society] already have 162 articles
+  candidates found: 0
 
-[Travel_Experiences] already have 155 articles
-  candidates found: 1
-  → L8  From Letters to Booklets: The History of the Passport
+[Travel_Experiences] already have 156 articles
+  candidates found: 0
 
 ============================================================
-Finished. Added 4 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================

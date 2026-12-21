@@ -1,19 +1,13 @@
 {
-  "started": "2026-12-21 01:00:34 UTC",
+  "started": "2026-12-21 11:00:18 UTC",
   "ok": true,
-  "total_added": 4,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
-      "existing": 156,
-      "added": 1,
+      "existing": 157,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete",
-          "level": 6,
-          "file": "Employees_Think_9-to-5_Workday_Will_Soon_Be_Obsolete_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
       "existing": 161,
@@ -22,42 +16,24 @@
       "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 158,
-      "added": 1,
+      "existing": 159,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Energy Drinks Make Comeback Among US Teens",
-          "level": 7,
-          "file": "Energy_Drinks_Make_Comeback_Among_US_Teens_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 161,
-      "added": 1,
+      "existing": 162,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "'Cat Island' in Japan Faces an Uncertain Future",
-          "level": 6,
-          "file": "'Cat_Island'_in_Japan_Faces_an_Uncertain_Future_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
-      "existing": 155,
-      "added": 1,
+      "existing": 156,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "From Letters to Booklets: The History of the Passport",
-          "level": 8,
-          "file": "From_Letters_to_Booklets_The_History_of_the_Passport_level8.txt"
-        }
-      ]
+      "articles": []
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-21 01:00:56 UTC"
+  "finished": "2026-12-21 11:00:37 UTC"
 }
