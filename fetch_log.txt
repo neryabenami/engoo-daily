@@ -1,5 +1,5 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-21 11:00:18 UTC
+Engoo Daily fetch started – 2026-12-22 01:00:36 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
@@ -10,14 +10,19 @@ Target: 3 new articles × 5 topics  (levels 4-9)
   candidates found: 0
 
 [Health_Lifestyle] already have 159 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Brits Use Social Media Posts and Memes to Feel Better
 
 [Culture_Society] already have 162 articles
-  candidates found: 0
+  candidates found: 2
+  → L6  New 'Frameless' Cinema to Open in Tokyo
+  → L6  Hokusai's _Great Wave_ Print Sells for Record $2.9 Million
 
 [Travel_Experiences] already have 156 articles
-  candidates found: 0
+  candidates found: 2
+  → L4  75% of Travelers Visited a New Place in 2026
+  → L7  Eat, Drink and Be Merry at These Christmas Markets
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 5 articles. Success=True
 ============================================================
