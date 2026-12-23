@@ -1,0 +1,34 @@
+Title: AI Users Worry They'll Stop Thinking for Themselves
+Level: 6
+Date: 2026-12-22
+Fetched: 2026-12-23 01:00:47 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+A new survey by AI company Anthropic has found that many AI users worry about becoming too reliant on it.
+
+The company interviewed around 490,000 users of its AI chatbot, Claude, across 180 countries about their experiences with AI and how they see its future.
+
+Although participants weren't specifically asked about relying too much on AI, more than 215,000 — or almost 44% — mentioned this themselves.
+
+Of these, 62% had already seen signs of overreliance on AI in themselves, others or both, while 38% worried it could happen in the future.
+
+Many were afraid they would stop thinking for themselves.
+
+"I've stopped thinking," said one participant in Japan. "At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask."
+
+When asked which areas of life they wanted to protect from AI, the most common answers were jobs, friendships and the arts.
+
+Some worried about people losing their jobs to AI, while others were afraid that people might start turning to AI instead of other people for friendship and support.
+
+When it came to the arts, many felt that human feelings and experiences were an important part of creative work — something AI couldn't replace.
+
+As one participant said, "What makes art art is that it is human."
+
+So while AI can make our lives easier, perhaps learning when not to use it is just as important as learning how to use it.

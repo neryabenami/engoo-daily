@@ -1,23 +1,28 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-22 10:37:51 UTC
+Engoo Daily fetch started – 2026-12-23 01:00:38 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 157 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Japan's Bottled Green Tea Relying on Imports
 
 [Science_Technology] already have 161 articles
-  candidates found: 0
+  candidates found: 2
+  → L6  AI Users Worry They'll Stop Thinking for Themselves
+  → L7  Role Matters More than Breed in Dog Personalities
 
 [Health_Lifestyle] already have 160 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Americans Expect to Lose 6 Days to Winter Illnesses
 
 [Culture_Society] already have 164 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Free 24-Hour Hotline Offers Christmas Carols Sung Live
 
 [Travel_Experiences] already have 158 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 5 articles. Success=True
 ============================================================

@@ -1,31 +1,60 @@
 {
-  "started": "2026-12-22 10:37:51 UTC",
+  "started": "2026-12-23 01:00:38 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 5,
   "topics": {
     "Business_Politics": {
       "existing": 157,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Japan's Bottled Green Tea Relying on Imports",
+          "level": 7,
+          "file": "Japan's_Bottled_Green_Tea_Relying_on_Imports_level7.txt"
+        }
+      ]
     },
     "Science_Technology": {
       "existing": 161,
-      "added": 0,
+      "added": 2,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "AI Users Worry They'll Stop Thinking for Themselves",
+          "level": 6,
+          "file": "AI_Users_Worry_They'll_Stop_Thinking_for_Themselves_level6.txt"
+        },
+        {
+          "title": "Role Matters More than Breed in Dog Personalities",
+          "level": 7,
+          "file": "Role_Matters_More_than_Breed_in_Dog_Personalities_level7.txt"
+        }
+      ]
     },
     "Health_Lifestyle": {
       "existing": 160,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Americans Expect to Lose 6 Days to Winter Illnesses",
+          "level": 6,
+          "file": "Americans_Expect_to_Lose_6_Days_to_Winter_Illnesses_level6.txt"
+        }
+      ]
     },
     "Culture_Society": {
       "existing": 164,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Free 24-Hour Hotline Offers Christmas Carols Sung Live",
+          "level": 7,
+          "file": "Free_24-Hour_Hotline_Offers_Christmas_Carols_Sung_Live_level7.txt"
+        }
+      ]
     },
     "Travel_Experiences": {
       "existing": 158,
@@ -35,5 +64,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-22 10:38:09 UTC"
+  "finished": "2026-12-23 01:01:00 UTC"
 }
