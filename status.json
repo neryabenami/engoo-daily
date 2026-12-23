@@ -1,60 +1,31 @@
 {
-  "started": "2026-12-23 01:00:38 UTC",
+  "started": "2026-12-23 10:39:06 UTC",
   "ok": true,
-  "total_added": 5,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
-      "existing": 157,
-      "added": 1,
+      "existing": 158,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Japan's Bottled Green Tea Relying on Imports",
-          "level": 7,
-          "file": "Japan's_Bottled_Green_Tea_Relying_on_Imports_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
-      "existing": 161,
-      "added": 2,
+      "existing": 163,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "AI Users Worry They'll Stop Thinking for Themselves",
-          "level": 6,
-          "file": "AI_Users_Worry_They'll_Stop_Thinking_for_Themselves_level6.txt"
-        },
-        {
-          "title": "Role Matters More than Breed in Dog Personalities",
-          "level": 7,
-          "file": "Role_Matters_More_than_Breed_in_Dog_Personalities_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 160,
-      "added": 1,
+      "existing": 161,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Americans Expect to Lose 6 Days to Winter Illnesses",
-          "level": 6,
-          "file": "Americans_Expect_to_Lose_6_Days_to_Winter_Illnesses_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 164,
-      "added": 1,
+      "existing": 165,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Free 24-Hour Hotline Offers Christmas Carols Sung Live",
-          "level": 7,
-          "file": "Free_24-Hour_Hotline_Offers_Christmas_Carols_Sung_Live_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
       "existing": 158,
@@ -64,5 +35,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-23 01:01:00 UTC"
+  "finished": "2026-12-23 10:39:25 UTC"
 }
