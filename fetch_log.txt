@@ -1,23 +1,28 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-23 10:39:06 UTC
+Engoo Daily fetch started – 2026-12-24 01:00:37 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 158 articles
-  candidates found: 0
+  candidates found: 1
+  → L5  Japanese Toys Grow More Popular With Adults Abroad
 
 [Science_Technology] already have 163 articles
   candidates found: 0
 
 [Health_Lifestyle] already have 161 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Sewing, Cooking, DIY: Americans Want More Skills
 
 [Culture_Society] already have 165 articles
-  candidates found: 0
+  candidates found: 2
+  → L8  Hollywood Actor and Director Clint Eastwood Dies at 96
+  → L6  The History of Christmas Turkeys
 
 [Travel_Experiences] already have 158 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Korea's 'Luxury Tourists' Spend 30 Times the Average
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 5 articles. Success=True
 ============================================================
