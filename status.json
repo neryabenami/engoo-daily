@@ -1,19 +1,13 @@
 {
-  "started": "2026-12-24 01:00:37 UTC",
+  "started": "2026-12-24 10:47:31 UTC",
   "ok": true,
-  "total_added": 5,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
-      "existing": 158,
-      "added": 1,
+      "existing": 159,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Japanese Toys Grow More Popular With Adults Abroad",
-          "level": 5,
-          "file": "Japanese_Toys_Grow_More_Popular_With_Adults_Abroad_level5.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
       "existing": 163,
@@ -22,47 +16,24 @@
       "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 161,
-      "added": 1,
+      "existing": 162,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Sewing, Cooking, DIY: Americans Want More Skills",
-          "level": 7,
-          "file": "Sewing,_Cooking,_DIY_Americans_Want_More_Skills_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 165,
-      "added": 2,
+      "existing": 167,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Hollywood Actor and Director Clint Eastwood Dies at 96",
-          "level": 8,
-          "file": "Hollywood_Actor_and_Director_Clint_Eastwood_Dies_at_96_level8.txt"
-        },
-        {
-          "title": "The History of Christmas Turkeys",
-          "level": 6,
-          "file": "The_History_of_Christmas_Turkeys_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
-      "existing": 158,
-      "added": 1,
+      "existing": 159,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Korea's 'Luxury Tourists' Spend 30 Times the Average",
-          "level": 6,
-          "file": "Korea's_'Luxury_Tourists'_Spend_30_Times_the_Average_level6.txt"
-        }
-      ]
+      "articles": []
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-24 01:01:00 UTC"
+  "finished": "2026-12-24 10:47:49 UTC"
 }
