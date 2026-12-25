@@ -1,10 +1,11 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-24 10:47:31 UTC
+Engoo Daily fetch started – 2026-12-25 01:00:39 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 159 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  US Workers Would Prefer Cash over Holiday Parties
 
 [Science_Technology] already have 163 articles
   candidates found: 0
@@ -13,11 +14,15 @@ Target: 3 new articles × 5 topics  (levels 4-9)
   candidates found: 0
 
 [Culture_Society] already have 167 articles
-  candidates found: 0
+  candidates found: 3
+  → L6  The Story of Christmas Candy Canes
+  → L7  Japan's Bonsai Growers Struggle to Stop Thieves
+  → L7  The Science of First Impressions: What Matters Most?
 
 [Travel_Experiences] already have 159 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Australian Football: In a League of Its Own
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 5 articles. Success=True
 ============================================================

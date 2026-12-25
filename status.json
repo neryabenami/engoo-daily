@@ -1,13 +1,19 @@
 {
-  "started": "2026-12-24 10:47:31 UTC",
+  "started": "2026-12-25 01:00:39 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 5,
   "topics": {
     "Business_Politics": {
       "existing": 159,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "US Workers Would Prefer Cash over Holiday Parties",
+          "level": 6,
+          "file": "US_Workers_Would_Prefer_Cash_over_Holiday_Parties_level6.txt"
+        }
+      ]
     },
     "Science_Technology": {
       "existing": 163,
@@ -23,17 +29,39 @@
     },
     "Culture_Society": {
       "existing": 167,
-      "added": 0,
+      "added": 3,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "The Story of Christmas Candy Canes",
+          "level": 6,
+          "file": "The_Story_of_Christmas_Candy_Canes_level6.txt"
+        },
+        {
+          "title": "Japan's Bonsai Growers Struggle to Stop Thieves",
+          "level": 7,
+          "file": "Japan's_Bonsai_Growers_Struggle_to_Stop_Thieves_level7.txt"
+        },
+        {
+          "title": "The Science of First Impressions: What Matters Most?",
+          "level": 7,
+          "file": "The_Science_of_First_Impressions_What_Matters_Most_level7.txt"
+        }
+      ]
     },
     "Travel_Experiences": {
       "existing": 159,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Australian Football: In a League of Its Own",
+          "level": 7,
+          "file": "Australian_Football_In_a_League_of_Its_Own_level7.txt"
+        }
+      ]
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-24 10:47:49 UTC"
+  "finished": "2026-12-25 01:00:58 UTC"
 }
