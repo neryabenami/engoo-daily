@@ -1,7 +1,7 @@
 {
-  "started": "2026-12-26 01:00:53 UTC",
+  "started": "2026-12-26 10:28:15 UTC",
   "ok": true,
-  "total_added": 4,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
       "existing": 160,
@@ -10,21 +10,10 @@
       "articles": []
     },
     "Science_Technology": {
-      "existing": 163,
-      "added": 2,
+      "existing": 165,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "S. Koreans' Love of Short Videos Continues to Grow",
-          "level": 5,
-          "file": "S._Koreans'_Love_of_Short_Videos_Continues_to_Grow_level5.txt"
-        },
-        {
-          "title": "Can Robotaxis Replace Tokyo's Human Drivers?",
-          "level": 7,
-          "file": "Can_Robotaxis_Replace_Tokyo's_Human_Drivers_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Health_Lifestyle": {
       "existing": 162,
@@ -33,30 +22,18 @@
       "articles": []
     },
     "Culture_Society": {
-      "existing": 170,
-      "added": 1,
+      "existing": 171,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Sicily to Pay Young People 500 Euros a Month to Stay",
-          "level": 6,
-          "file": "Sicily_to_Pay_Young_People_500_Euros_a_Month_to_Stay_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
-      "existing": 160,
-      "added": 1,
+      "existing": 161,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Travel Tips for a More Authentic Experience",
-          "level": 7,
-          "file": "Travel_Tips_for_a_More_Authentic_Experience_level7.txt"
-        }
-      ]
+      "articles": []
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-26 01:01:14 UTC"
+  "finished": "2026-12-26 10:28:33 UTC"
 }
