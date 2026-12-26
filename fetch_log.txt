@@ -1,5 +1,5 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-25 10:56:53 UTC
+Engoo Daily fetch started – 2026-12-26 01:00:53 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
@@ -7,17 +7,21 @@ Target: 3 new articles × 5 topics  (levels 4-9)
   candidates found: 0
 
 [Science_Technology] already have 163 articles
-  candidates found: 0
+  candidates found: 2
+  → L5  S. Koreans' Love of Short Videos Continues to Grow
+  → L7  Can Robotaxis Replace Tokyo's Human Drivers?
 
 [Health_Lifestyle] already have 162 articles
   candidates found: 0
 
 [Culture_Society] already have 170 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Sicily to Pay Young People 500 Euros a Month to Stay
 
 [Travel_Experiences] already have 160 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Travel Tips for a More Authentic Experience
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 4 articles. Success=True
 ============================================================

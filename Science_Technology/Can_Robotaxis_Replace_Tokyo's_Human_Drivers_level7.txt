@@ -1,0 +1,32 @@
+Title: Can Robotaxis Replace Tokyo's Human Drivers?
+Level: 7
+Date: 2026-12-25
+Fetched: 2026-12-26 01:01:01 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Self-driving taxis were once considered a subject for science fiction. But thanks to the rapid development of AI, they are now becoming a reality.
+
+Fully self-driving taxis, or "robotaxis," have begun to appear in cities around the world — and next year, that driverless future is coming to Tokyo.
+
+US company Waymo is working with Japanese taxi company Nihon Kotsu to bring Japan's first driverless taxi service to Tokyo in 2027. Could this be the beginning of the end for Tokyo's human taxi drivers?
+
+One question most people will have when they consider taking a robotaxi is: How safe are they compared to a human-driven car?
+
+Well, independent research on Waymo robotaxis has actually found that they are in crashes 68% less often than human drivers.
+
+That sounds pretty safe. But it's important to realize that this research compared the robotaxis to all human drivers — including the bad ones! And some experts say to really check how safe they are, robotaxis should be compared to good drivers, like professional taxi drivers.
+
+But even if robotaxis are safe, taxi drivers themselves say robotaxis cannot replace the human part of a taxi ride. An experienced taxi driver knows not only their local routes, but also how to communicate with their passengers.
+
+Sometimes a passenger might be late for a meeting or for a train, and the driver needs to think quickly, using their local knowledge, about how to get them to their destination in a hurry. That might not be easy for an unmanned taxi to do.
+
+A human taxi driver can also help a flustered passenger relax by telling them they will get there on time.
+
+In a recent article in _The Japan Times_, Takayuki Ryu, a taxi driver in Tokyo, said, "I believe there will still be a place for taxis driven by humans. Only people can communicate with passengers and respond to their specific needs in a flexible, personalized way."
