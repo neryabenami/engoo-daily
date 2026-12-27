@@ -1,31 +1,55 @@
 {
-  "started": "2026-12-26 10:28:15 UTC",
+  "started": "2026-12-27 01:00:37 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 4,
   "topics": {
     "Business_Politics": {
       "existing": 160,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Japanese Town Launches 'Rent-a-Mayor' Program",
+          "level": 6,
+          "file": "Japanese_Town_Launches_'Rent-a-Mayor'_Program_level6.txt"
+        }
+      ]
     },
     "Science_Technology": {
       "existing": 165,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Climate Change May Mean Worse — but Cheaper — Coffee",
+          "level": 8,
+          "file": "Climate_Change_May_Mean_Worse_—_but_Cheaper_—_Coffee_level8.txt"
+        }
+      ]
     },
     "Health_Lifestyle": {
       "existing": 162,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "More Magnesium, Better Sleep? Not Necessarily",
+          "level": 8,
+          "file": "More_Magnesium,_Better_Sleep_Not_Necessarily_level8.txt"
+        }
+      ]
     },
     "Culture_Society": {
       "existing": 171,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Americans Say Japan Is the Best Country for Quality of Life",
+          "level": 6,
+          "file": "Americans_Say_Japan_Is_the_Best_Country_for_Quality_of_Life_level6.txt"
+        }
+      ]
     },
     "Travel_Experiences": {
       "existing": 161,
@@ -35,5 +59,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-26 10:28:33 UTC"
+  "finished": "2026-12-27 01:00:58 UTC"
 }

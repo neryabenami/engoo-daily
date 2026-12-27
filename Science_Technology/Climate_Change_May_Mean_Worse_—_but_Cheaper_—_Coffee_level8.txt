@@ -1,0 +1,34 @@
+Title: Climate Change May Mean Worse — but Cheaper — Coffee
+Level: 8
+Date: 2026-12-26
+Fetched: 2026-12-27 01:00:45 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Climate change could affect the quality of premium coffee, lowering its cost — and that's bad news for the farmers that produce it.
+
+A study in _Frontiers in Plant Science_ looked at how climate change could affect the "sensory quality" of coffee beans in Guatemala, where some of the world's best beans are grown.
+
+"Sensory quality" refers to coffee beans' taste and smell, and even the texture — or "mouth feel" — of a brewed cup. It's graded out of 100, and this grade plays an important role in how coffee is priced.
+
+Researchers collected data for coffee produced between 2015 and 2021 at 17 farms around Antigua, a region in Guatemala's central mountains.
+
+Coffee growing in Antigua employs around 125,000 people at more than 3,000 farms, making it an important source of income for the region.
+
+Thanks to its volcanic soils and usually favorable climate, coffee grown in Antigua fetches a high price too — an average of 88% higher than anywhere else in the country.
+
+The researchers also looked at weather data for the region from 2015 to 2021, looking for things like temperature extremes, rain levels, water evaporation rates, and the severity of summer droughts. They combined this with the farm data to map the relationship between coffee quality and weather.
+
+They found that coffee quality saw the worst declines when nighttime temperatures rose above the average, and during droughts.
+
+They also found that coffee quality in the region had been declining, with prices dropping along with the quality. Farms had an average 85.1 quality score in 2015, which fell to 84.2 in 2021. Over the same period, coffee prices dropped by 13.6%, going from $5.51 per kilogram to $4.76 per kilogram.
+
+The researchers also modeled what would happen if persistent climate change leads to an increase of 2 or 4 degrees Celsius in average temperatures compared with preindustrial levels.
+
+In either scenario, coffee is likely to experience a significant decrease in quality and price — putting farmers in Antigua and other coffee growing regions at serious economic risk.

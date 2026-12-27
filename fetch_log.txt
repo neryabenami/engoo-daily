@@ -1,23 +1,27 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-26 10:28:15 UTC
+Engoo Daily fetch started – 2026-12-27 01:00:37 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 160 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Japanese Town Launches 'Rent-a-Mayor' Program
 
 [Science_Technology] already have 165 articles
-  candidates found: 0
+  candidates found: 1
+  → L8  Climate Change May Mean Worse — but Cheaper — Coffee
 
 [Health_Lifestyle] already have 162 articles
-  candidates found: 0
+  candidates found: 1
+  → L8  More Magnesium, Better Sleep? Not Necessarily
 
 [Culture_Society] already have 171 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Americans Say Japan Is the Best Country for Quality of Life
 
 [Travel_Experiences] already have 161 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 4 articles. Success=True
 ============================================================
