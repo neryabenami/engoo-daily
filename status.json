@@ -1,19 +1,13 @@
 {
-  "started": "2026-12-28 01:00:36 UTC",
+  "started": "2026-12-28 12:05:37 UTC",
   "ok": true,
-  "total_added": 4,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
-      "existing": 161,
-      "added": 1,
+      "existing": 162,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Be Direct, No Emoji: What to Avoid in Work Emails",
-          "level": 8,
-          "file": "Be_Direct,_No_Emoji_What_to_Avoid_in_Work_Emails_level8.txt"
-        }
-      ]
+      "articles": []
     },
     "Science_Technology": {
       "existing": 166,
@@ -28,35 +22,18 @@
       "articles": []
     },
     "Culture_Society": {
-      "existing": 172,
-      "added": 1,
+      "existing": 173,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Most Americans Say Life Is Only 'Fine'",
-          "level": 7,
-          "file": "Most_Americans_Say_Life_Is_Only_'Fine'_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
-      "existing": 161,
-      "added": 2,
+      "existing": 163,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Bangkok Named World's Best City for a Workation",
-          "level": 5,
-          "file": "Bangkok_Named_World's_Best_City_for_a_Workation_level5.txt"
-        },
-        {
-          "title": "Top Tips to Take the Stress Out of Airports",
-          "level": 6,
-          "file": "Top_Tips_to_Take_the_Stress_Out_of_Airports_level6.txt"
-        }
-      ]
+      "articles": []
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-28 01:00:58 UTC"
+  "finished": "2026-12-28 12:05:57 UTC"
 }
