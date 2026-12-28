@@ -1,10 +1,11 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-27 10:36:51 UTC
+Engoo Daily fetch started – 2026-12-28 01:00:36 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 161 articles
-  candidates found: 0
+  candidates found: 1
+  → L8  Be Direct, No Emoji: What to Avoid in Work Emails
 
 [Science_Technology] already have 166 articles
   candidates found: 0
@@ -13,11 +14,14 @@ Target: 3 new articles × 5 topics  (levels 4-9)
   candidates found: 0
 
 [Culture_Society] already have 172 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Most Americans Say Life Is Only 'Fine'
 
 [Travel_Experiences] already have 161 articles
-  candidates found: 0
+  candidates found: 2
+  → L5  Bangkok Named World's Best City for a Workation
+  → L6  Top Tips to Take the Stress Out of Airports
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 4 articles. Success=True
 ============================================================
