@@ -1,28 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-29 01:00:38 UTC
+Engoo Daily fetch started – 2026-12-29 11:28:09 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 162 articles
   candidates found: 0
 
-[Science_Technology] already have 166 articles
-  candidates found: 2
-  → L7  Kodak to Start Producing Microfilm Again 
-  → L4  Average Person Has 22,000 Photos on Their Devices
+[Science_Technology] already have 168 articles
+  candidates found: 0
 
-[Health_Lifestyle] already have 163 articles
-  candidates found: 1
-  → L7  Colorful, Cheap and Tasty: Lovely Lentil Recipes
+[Health_Lifestyle] already have 164 articles
+  candidates found: 0
 
-[Culture_Society] already have 173 articles
-  candidates found: 1
-  → L6  1 in 3 Americans Embarrassed by Their Music Taste
+[Culture_Society] already have 174 articles
+  candidates found: 0
 
-[Travel_Experiences] already have 163 articles
-  candidates found: 1
-  → L5  Spain Set to Pass 100 Million Foreign Tourists in 2026
+[Travel_Experiences] already have 164 articles
+  candidates found: 0
 
 ============================================================
-Finished. Added 5 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================

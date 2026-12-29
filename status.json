@@ -1,7 +1,7 @@
 {
-  "started": "2026-12-29 01:00:38 UTC",
+  "started": "2026-12-29 11:28:09 UTC",
   "ok": true,
-  "total_added": 5,
+  "total_added": 0,
   "topics": {
     "Business_Politics": {
       "existing": 162,
@@ -10,59 +10,30 @@
       "articles": []
     },
     "Science_Technology": {
-      "existing": 166,
-      "added": 2,
+      "existing": 168,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Kodak to Start Producing Microfilm Again ",
-          "level": 7,
-          "file": "Kodak_to_Start_Producing_Microfilm_Again_level7.txt"
-        },
-        {
-          "title": "Average Person Has 22,000 Photos on Their Devices",
-          "level": 4,
-          "file": "Average_Person_Has_22,000_Photos_on_Their_Devices_level4.txt"
-        }
-      ]
+      "articles": []
     },
     "Health_Lifestyle": {
-      "existing": 163,
-      "added": 1,
+      "existing": 164,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Colorful, Cheap and Tasty: Lovely Lentil Recipes",
-          "level": 7,
-          "file": "Colorful,_Cheap_and_Tasty_Lovely_Lentil_Recipes_level7.txt"
-        }
-      ]
+      "articles": []
     },
     "Culture_Society": {
-      "existing": 173,
-      "added": 1,
+      "existing": 174,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "1 in 3 Americans Embarrassed by Their Music Taste",
-          "level": 6,
-          "file": "1_in_3_Americans_Embarrassed_by_Their_Music_Taste_level6.txt"
-        }
-      ]
+      "articles": []
     },
     "Travel_Experiences": {
-      "existing": 163,
-      "added": 1,
+      "existing": 164,
+      "added": 0,
       "errors": [],
-      "articles": [
-        {
-          "title": "Spain Set to Pass 100 Million Foreign Tourists in 2026",
-          "level": 5,
-          "file": "Spain_Set_to_Pass_100_Million_Foreign_Tourists_in_2026_level5.txt"
-        }
-      ]
+      "articles": []
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-29 01:01:00 UTC"
+  "finished": "2026-12-29 11:28:28 UTC"
 }
