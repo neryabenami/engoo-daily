@@ -1,28 +1,23 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-30 01:00:38 UTC
+Engoo Daily fetch started – 2026-12-30 11:04:43 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
-[Business_Politics] already have 162 articles
-  candidates found: 1
-  → L7  Workers Want Balance More than Money, Says Survey
+[Business_Politics] already have 163 articles
+  candidates found: 0
 
-[Science_Technology] already have 168 articles
-  candidates found: 1
-  → L8  Research from Japan Makes Recyclable Plastic from CO2
+[Science_Technology] already have 169 articles
+  candidates found: 0
 
-[Health_Lifestyle] already have 164 articles
-  candidates found: 2
-  → L6  Spending Time with Others Fights Fatigue
-  → L7  Nuts from Trees May Lower Diabetes Risk
+[Health_Lifestyle] already have 166 articles
+  candidates found: 0
 
-[Culture_Society] already have 174 articles
-  candidates found: 1
-  → L5  Fewer S. Korean Teens Undecided About Their Future
+[Culture_Society] already have 175 articles
+  candidates found: 0
 
 [Travel_Experiences] already have 164 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 5 articles. Success=True
+Finished. Added 0 articles. Success=True
 ============================================================
