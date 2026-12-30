@@ -1,31 +1,60 @@
 {
-  "started": "2026-12-29 11:28:09 UTC",
+  "started": "2026-12-30 01:00:38 UTC",
   "ok": true,
-  "total_added": 0,
+  "total_added": 5,
   "topics": {
     "Business_Politics": {
       "existing": 162,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Workers Want Balance More than Money, Says Survey",
+          "level": 7,
+          "file": "Workers_Want_Balance_More_than_Money,_Says_Survey_level7.txt"
+        }
+      ]
     },
     "Science_Technology": {
       "existing": 168,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Research from Japan Makes Recyclable Plastic from CO2",
+          "level": 8,
+          "file": "Research_from_Japan_Makes_Recyclable_Plastic_from_CO2_level8.txt"
+        }
+      ]
     },
     "Health_Lifestyle": {
       "existing": 164,
-      "added": 0,
+      "added": 2,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Spending Time with Others Fights Fatigue",
+          "level": 6,
+          "file": "Spending_Time_with_Others_Fights_Fatigue_level6.txt"
+        },
+        {
+          "title": "Nuts from Trees May Lower Diabetes Risk",
+          "level": 7,
+          "file": "Nuts_from_Trees_May_Lower_Diabetes_Risk_level7.txt"
+        }
+      ]
     },
     "Culture_Society": {
       "existing": 174,
-      "added": 0,
+      "added": 1,
       "errors": [],
-      "articles": []
+      "articles": [
+        {
+          "title": "Fewer S. Korean Teens Undecided About Their Future",
+          "level": 5,
+          "file": "Fewer_S._Korean_Teens_Undecided_About_Their_Future_level5.txt"
+        }
+      ]
     },
     "Travel_Experiences": {
       "existing": 164,
@@ -35,5 +64,5 @@
     }
   },
   "fatal_error": null,
-  "finished": "2026-12-29 11:28:28 UTC"
+  "finished": "2026-12-30 01:00:59 UTC"
 }

@@ -1,0 +1,28 @@
+Title: Research from Japan Makes Recyclable Plastic from CO2
+Level: 8
+Date: 2026-12-29
+Fetched: 2026-12-30 01:00:47 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Researchers in Japan have found a way to create a new type of plastic using carbon dioxide. The researchers, who are based at the University of Tokyo and the Riken Center for Emergent Matter Science in Saitama, have created a plastic that is both recyclable and an effective means for carbon capture and storage.
+
+We've known how to make plastic from carbon dioxide for decades. But it normally requires high pressure, special catalysts and heat, and the carbon dioxide needs to be pure.
+
+However, the research team in Japan has found a way to make plastic at room temperature, under normal atmospheric pressure, without a catalyst — and they can even use diluted carbon dioxide from the air.
+
+The researchers have found that a mixture of organic compounds called amines and guanidines can produce plastic when exposed to carbon dioxide. Importantly, the molecular structure of this plastic is strong and stable, but it can also be broken down into its component parts using a special chemical solution. This means it can be recycled.
+
+By varying the types of amines and guanidines used, the scientists found they could also create several different plastics.
+
+One of these plastics was particularly interesting because, while it remains soft under normal conditions, when it receives a sudden impact it immediately becomes hard. This means it could be used for protective equipment, and the researchers have made a video showing how a thin layer of the plastic can even protect a tomato from a hammer blow!
+
+Plastic produced through this newly developed method can be recycled by putting it into a chemical solution that releases the original amine-guanidine mixture. However, the carbon dioxide that has been captured is not released, but remains stored in byproduct calcium carbonate — the same compound found in things like marble and eggshells. This calcium carbonate can then be reused in concrete, paint, or even medicine for indigestion!
+
+The original amine-guanidine mixture can then be used again to capture more carbon dioxide and make more recyclable plastic.
