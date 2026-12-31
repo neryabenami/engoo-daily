@@ -1,23 +1,28 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-30 11:04:43 UTC
+Engoo Daily fetch started – 2026-12-31 01:00:38 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 163 articles
-  candidates found: 0
+  candidates found: 1
+  → L8  Japan's Labor Productivity Lowest Since 1970
 
 [Science_Technology] already have 169 articles
-  candidates found: 0
+  candidates found: 1
+  → L7  Most UK Adults Uncomfortable with Smart Glasses
 
 [Health_Lifestyle] already have 166 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Housework, Mondays Are Americans' Top Energy Drainers
 
 [Culture_Society] already have 175 articles
-  candidates found: 0
+  candidates found: 2
+  → L6  Japan's Crane Games Offering Groceries as Prizes
+  → L6  New Year, New Goals: Does Age Make a Difference?
 
 [Travel_Experiences] already have 164 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 5 articles. Success=True
 ============================================================

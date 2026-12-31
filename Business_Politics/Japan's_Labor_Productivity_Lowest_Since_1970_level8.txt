@@ -1,0 +1,32 @@
+Title: Japan's Labor Productivity Lowest Since 1970
+Level: 8
+Date: 2026-12-30
+Fetched: 2026-12-31 01:00:42 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+In 2025, Japan's hourly labor productivity dropped to 31st among the 38 countries of the Organization for Economic Cooperation and Development (OECD), according to a report published on December 23. This is the lowest ranking Japan has had since such data was first recorded in 1970.
+
+Labor productivity compares the value of a country's produced goods and services with the amount of labor needed to produce them.
+
+The Japan Productivity Center (JPC) looked at data from the OECD to compare Japan's productivity with that of other countries.
+
+According to the JPC, Japan's labor productivity in 2025 was {{prn:6,072 | six thousand seventytoo}}yen — or {{prn:$62.50 | sixty two fifty dollars}} — per hour. That put Japan just below Poland, which is in 30th place, with labor productivity at {{prn:$62.60 | sixtytoo sixty dollars}} per hour.
+
+South Korea was in 29th place, with labor productivity at {{prn:$62.80 | sixtytoo eighty dollars}} per hour.
+
+Conversions to US dollars were adjusted for purchasing power parity. That means they reflect the relative cost of goods and services in each country as compared to their cost in other countries — not the regular exchange rate.
+
+When looking at annual productivity per worker, Japan ranked 32nd, at {{prn:9.84 | nine point eightfour}} million yen, or {{prn:$101,385 | one hundred and one thousand three hundred and eighty five dollars}}  — another record low.
+
+The report said Japan's fall in the ranking has been partly caused by the weak yen, which has damaged the country's trade terms, as well as strong economic growth in countries that have similar levels of productivity to Japan.
+
+However, Japan came 13th for labor productivity growth, at 2.6%, which was the highest among the Group of Seven advanced economies.
+
+Yasuhiro Kiuchi, a researcher at the JPC, told _The Japan Times_ that although Japan's productivity is rising, it still needs to catch up with other G7 countries. He suggested that Japan needs to encourage technological innovation, and that workers need more opportunities to use new technologies.
