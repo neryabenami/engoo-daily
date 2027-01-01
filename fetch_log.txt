@@ -1,23 +1,28 @@
 ============================================================
-Engoo Daily fetch started – 2026-12-31 11:24:45 UTC
+Engoo Daily fetch started – 2027-01-01 01:00:31 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
 [Business_Politics] already have 164 articles
-  candidates found: 0
+  candidates found: 1
+  → L8  Why Some People Can't Stop Working 
 
 [Science_Technology] already have 170 articles
   candidates found: 0
 
 [Health_Lifestyle] already have 167 articles
-  candidates found: 0
+  candidates found: 2
+  → L6  Just 1% of People Are Eating Enough Fruit — Study
+  → L7  Cats and Owners Share Hormonal Bond — Study
 
 [Culture_Society] already have 177 articles
-  candidates found: 0
+  candidates found: 1
+  → L8  What Your Favorite Movies Say About Your Personality
 
 [Travel_Experiences] already have 164 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Taipei Is Japan's Top Year-End Travel Destination
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 5 articles. Success=True
 ============================================================
