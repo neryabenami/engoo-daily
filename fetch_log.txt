@@ -1,5 +1,5 @@
 ============================================================
-Engoo Daily fetch started – 2027-01-01 11:37:46 UTC
+Engoo Daily fetch started – 2027-01-02 01:00:30 UTC
 Target: 3 new articles × 5 topics  (levels 4-9)
 ============================================================
 
@@ -10,14 +10,18 @@ Target: 3 new articles × 5 topics  (levels 4-9)
   candidates found: 0
 
 [Health_Lifestyle] already have 169 articles
-  candidates found: 0
+  candidates found: 3
+  → L6  UK Life Expectancy Increases to Record High 
+  → L7  Birds Boost Happiness More than Higher Income — Study
+  → L7  AI Makes Meals Healthier, Cheaper with Just 3 Swaps
 
 [Culture_Society] already have 178 articles
-  candidates found: 0
+  candidates found: 1
+  → L6  Ghibli Composer Calls for Change in Classical Music
 
 [Travel_Experiences] already have 165 articles
   candidates found: 0
 
 ============================================================
-Finished. Added 0 articles. Success=True
+Finished. Added 4 articles. Success=True
 ============================================================

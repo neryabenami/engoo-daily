@@ -1,0 +1,32 @@
+Title: AI Makes Meals Healthier, Cheaper with Just 3 Swaps
+Level: 7
+Date: 2027-01-01
+Fetched: 2027-01-02 01:00:40 UTC
+
+============================================================
+VOCABULARY
+----------------------------------------
+( 6 vocabulary items in the original lesson )
+
+
+ARTICLE
+----------------------------------------
+Eating a healthier diet doesn't need to mean changing the way you eat completely. It also doesn't have to mean spending more money! Small changes to your everyday meals can mean better nutrition at a lower cost — and AI can help.
+
+Researchers from the University of California, Davis, have developed an AI system that can make normal meals both healthier and more affordable by swapping up to three ingredients.
+
+Their research was published in _PLOS Digital Health_, and used data from more than 135,000 meals reported by over 55,000 adults in the What We Eat in America national survey.
+
+The researchers used this data to identify common eating habits across breakfast, lunch and dinner, and trained an AI model to produce realistic example meals based on those patterns.
+
+The team then used AI to see if replacing between one and three ingredients in each meal could improve their nutritional value while lowering their cost.
+
+The AI was successful. When it replaced just one to three ingredients in the meals, their nutritional quality improved by an average of around 10%. At the same time, it was able to reduce the cost of each meal by 22% to 34%.
+
+Among the most common recommendations were adding more vegetables and things like beans to meals, and replacing processed foods and high-sodium ingredients.
+
+The AI model has not been tested by real users yet, but the researchers say their results show that the technology could be used to make it easier for people to improve their diets through easy changes to familiar foods.
+
+They wrote that a lot of diet recommendation tools ask people to change too much at once, which may be confusing and hard to do.
+
+"Our study shows that it is possible to translate dietary standards into practical meal-level changes by identifying a small number of ingredient substitutions that can make meals healthier and cost-effective," they said.
